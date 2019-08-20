@@ -29,4 +29,5 @@ https://developer.amazon.com/de/docs/devconsole/about-the-developer-console.html
 https://developer.amazon.com/alexa/console/ask 
 https://developer.amazon.com/de/docs/flashbriefing/steps-to-create-a-flash-briefing-skill.html
 https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html
+https://aws.amazon.com/de/lambda/pricing/
 
