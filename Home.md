@@ -21,7 +21,7 @@ Recherche über Alexa Skill kit.
 * Der Code kann in mehreren Programmiersprachen wie Python, Java oder C++ geschrieben werden und mit dem Editor Lambda ausgeführt werden.
 * Dieser Code kann dann Alexa beigebracht werden und abgefragt werden.
 
-
+To Do : Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
 
 
 ## Webseiten
@@ -30,4 +30,4 @@ https://developer.amazon.com/alexa/console/ask
 https://developer.amazon.com/de/docs/flashbriefing/steps-to-create-a-flash-briefing-skill.html
 https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html
 https://aws.amazon.com/de/lambda/pricing/
-
+https://developer.amazon.com/de/docs/devconsole/build-your-skill.html
