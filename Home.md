@@ -6,6 +6,11 @@
   * [14.08.2019](#14.08)
   * [15.08.2019](#14.08)
   * [20.08.2019](#14.08)
+* [September](#2)
+  * [03.09.2019](#03.09)
+  * [04.09.2019](#04.09)
+  * [05.09.2019](#04.09)
+***
 
 ## August<a name="1"></a>
 ### Dienstag, 13.08.2019<a name="13.08"></a>
@@ -31,6 +36,17 @@ Recherche über Alexa Skill kit.
 
 ### Mitwoch, 21.08.2019<a name="21.08"></a>
 Erstellen eines Amazon Develop accounts
+
+### Donnerstag, 22.08.2019<a name="22.08"></a>
+
+### Dienstag, 27.08.2019<a name="27.08"></a>
+### Mittwoch, 28.08.2019<a name="28.08"></a>
+### Donnerstag, 29.08.2019<a name="29.08"></a>
+***
+## September<a name="2"></a>
+### Dienstag, 03.09.2019<a name="03.09"></a>
+### Mittwoch, 04.09.2019<a name="04.09"></a>
+### Donnerstag, 05.09.2019<a name="04.09"></a>
 
 ## Gedankenstützen
 
