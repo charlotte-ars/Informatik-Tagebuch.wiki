@@ -39,7 +39,7 @@ Erstellen eines Amazon Develop accounts
 Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
  </details>  <hr>
 <details>
-<summary> webseiten </summary> 
+<summary> Webseiten </summary> 
 
 https://developer.amazon.com/de/docs/devconsole/about-the-developer-console.html
 https://developer.amazon.com/alexa/console/ask 
@@ -51,3 +51,5 @@ https://www.codecademy.com/learn/learn-alexa/modules/learn-alexa-skills-kit
 https://developer.amazon.com/de/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln !!!!!!
 https://entwickler.de/online/iot/alexa-skill-579756370.html
  </details>  <hr>
+
+#### [Zum Anfang](#Inhaltsverzeichnis)
