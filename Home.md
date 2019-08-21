@@ -1,5 +1,8 @@
 
 # Informatik-Tagebuch
+## Inhaltsverzeichnis
+[August](#1)
+## August<a name="1"></a>
 ## Dienstag, 13.08.2019
 Erste Einführung in Projekte.
 (Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und unseren zukünftigen möglichen Projekte gegeben mithilfe der Beispiele aus dem vorherigen Jahr. Den restlichen Teil der Stunde haben wir uns vor den Computern zusammengesetzt und konnten nochmal für uns die Projekte aus dem letzten Jahr angucken und uns inspirieren lassen.)
@@ -32,3 +35,4 @@ https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-s
 https://aws.amazon.com/de/lambda/pricing/
 https://developer.amazon.com/de/docs/devconsole/build-your-skill.html
 https://www.codecademy.com/learn/learn-alexa/modules/learn-alexa-skills-kit
+https://developer.amazon.com/de/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln !!!!!!
