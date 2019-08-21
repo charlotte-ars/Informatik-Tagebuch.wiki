@@ -1,28 +1,36 @@
 
 # Informatik-Tagebuch
 ## Inhaltsverzeichnis
-[August](#1)
+* [August](#1)
+  * [13.08.2019](#13.08)
+  * [14.08.2019](#14.08)
+  * [15.08.2019](#14.08)
+  * [20.08.2019](#14.08)
+
 ## August<a name="1"></a>
-## Dienstag, 13.08.2019
+### Dienstag, 13.08.2019<a name="13.08"></a>
 Erste Einführung in Projekte.
 (Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und unseren zukünftigen möglichen Projekte gegeben mithilfe der Beispiele aus dem vorherigen Jahr. Den restlichen Teil der Stunde haben wir uns vor den Computern zusammengesetzt und konnten nochmal für uns die Projekte aus dem letzten Jahr angucken und uns inspirieren lassen.)
 
-## Mittwoch, 14.08.2019
+### Mittwoch, 14.08.2019<a name="14.08"></a>
 Erstellen eines Github Accounts und Beginn des Tagebuch Eintrages.
 
-## Donnerstag, 15.08.2019
+### Donnerstag, 15.08.2019<a name="15.08"></a>
 Ideensammlung zu Projekten.
 1. Programm erstellen, dass auf Fragen explizit antwortet. Die Fragen und Antworten würden jedoch vorgegeben werden.
 Bei weiterer Recherche haben wir herausgefunden, dass Google seine Bibliothek ( Api) zu Verfügung gestellt hat und man diese als Basis für eine Spracherkennung nutzen kann.
 Diese Spracherkennung könnte man mit Alexa machen und ein eigenen Skill programmieren. Zudem gäbe es die Möglichkeit eine Spracherkennung auf einem Rasperry Pi zu bauen und programmieren. Wenn die Spracherkennung keine realistische und machbare Aufgabe bis zum Abgabetermin ist, könnte man stattdessen mithilfe von NFC chips oder QR-Codes eine Anwesenheitskontrolle simulieren.
 
-## Dienstag, 20.08.2019
+### Dienstag, 20.08.2019<a name="20.08"></a>
 Recherche über Alexa Skill kit.
 1. Was wollen wir machen?
 2. Wie baut man einen Skill?
 *Man baucht einen Amazon Account.
 * Der Code kann in mehreren Programmiersprachen wie Python, Java oder C++ geschrieben werden und mit dem Editor Lambda ausgeführt werden.
 * Dieser Code kann dann Alexa beigebracht werden und abgefragt werden.
+
+### Mitwoch, 21.08.2019<a name="21.08"></a>
+Erstellen eines Amazon Develop accounts
 
 To Do : Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
 
