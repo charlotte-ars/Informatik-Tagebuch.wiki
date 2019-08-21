@@ -32,10 +32,15 @@ Recherche über Alexa Skill kit.
 ### Mitwoch, 21.08.2019<a name="21.08"></a>
 Erstellen eines Amazon Develop accounts
 
-To Do : Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
+## Gedankenstützen
 
+<details>
+<summary> To Do </summary> 
+Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
+ </details>  <hr>
+<details>
+<summary> webseiten </summary> 
 
-## Webseiten
 https://developer.amazon.com/de/docs/devconsole/about-the-developer-console.html
 https://developer.amazon.com/alexa/console/ask 
 https://developer.amazon.com/de/docs/flashbriefing/steps-to-create-a-flash-briefing-skill.html
@@ -45,3 +50,4 @@ https://developer.amazon.com/de/docs/devconsole/build-your-skill.html
 https://www.codecademy.com/learn/learn-alexa/modules/learn-alexa-skills-kit
 https://developer.amazon.com/de/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln !!!!!!
 https://entwickler.de/online/iot/alexa-skill-579756370.html
+ </details>  <hr>
