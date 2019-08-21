@@ -28,11 +28,11 @@ Diese Spracherkennung könnte man mit Alexa machen und ein eigenen Skill program
 
 ### Dienstag, 20.08.2019<a name="20.08"></a>
 Recherche über Alexa Skill kit.
-1. Was wollen wir machen?
-2. Wie baut man einen Skill?
-*Man baucht einen Amazon Account.
-* Der Code kann in mehreren Programmiersprachen wie Python, Java oder C++ geschrieben werden und mit dem Editor Lambda ausgeführt werden.
-* Dieser Code kann dann Alexa beigebracht werden und abgefragt werden.
+* Was wollen wir machen?
+* Wie baut man einen Skill?
+  * Man baucht einen Amazon Account.
+  * Der Code kann in mehreren Programmiersprachen wie Python, Java oder C++ geschrieben werden und mit dem Editor Lambda ausgeführt werden.
+  * Dieser Code kann dann Alexa beigebracht werden und abgefragt werden.
 
 ### Mitwoch, 21.08.2019<a name="21.08"></a>
 Erstellen eines Amazon Develop accounts
