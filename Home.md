@@ -54,10 +54,10 @@ Tutorials zu Alexa developer console und angefangen diese anzuwenden
 
 <details>
 <summary> To Do </summary> 
-*Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
-*Git Hub in Ordnung bringen, Texte schreiben, Bilder einfügen
-*Tutorial durcharbeiten
-*Ideenfinden
+* Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
+* Git Hub in Ordnung bringen, Texte schreiben, Bilder einfügen
+* Tutorial durcharbeiten
+* Ideenfinden
 
  </details>  <hr>
 <details>
