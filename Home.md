@@ -6,6 +6,8 @@
   * [14.08.2019](#14.08)
   * [15.08.2019](#14.08)
   * [20.08.2019](#14.08)
+  * [21.08.2019](#14.08) 
+  * [22.08.2019](#14.08)
 * [September](#2)
   * [03.09.2019](#03.09)
   * [04.09.2019](#04.09)
@@ -36,9 +38,9 @@ Recherche über Alexa Skill kit.
 
 ### Mitwoch, 21.08.2019<a name="21.08"></a>
 Erstellen eines Amazon Develop accounts
-
+Einfügen eines Inhaltsverzeichnisses in Github und Strukturierung des Tagebuches
 ### Donnerstag, 22.08.2019<a name="22.08"></a>
-
+Tutorials zu Alexa developer console und angefangen diese anzuwenden
 ### Dienstag, 27.08.2019<a name="27.08"></a>
 ### Mittwoch, 28.08.2019<a name="28.08"></a>
 ### Donnerstag, 29.08.2019<a name="29.08"></a>
@@ -52,7 +54,11 @@ Erstellen eines Amazon Develop accounts
 
 <details>
 <summary> To Do </summary> 
-Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
+*Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
+*Git Hub in Ordnung bringen, Texte schreiben
+*Tutorial durcharbeiten
+*Ideenfinden
+
  </details>  <hr>
 <details>
 <summary> Webseiten </summary> 
