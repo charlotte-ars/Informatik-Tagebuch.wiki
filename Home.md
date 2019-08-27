@@ -41,6 +41,8 @@ Erstellen eines Amazon Develop accounts
 Einfügen eines Inhaltsverzeichnisses in Github und Strukturierung des Tagebuches
 ### Donnerstag, 22.08.2019<a name="22.08"></a>
 Tutorials zu Alexa developer console und angefangen diese anzuwenden
+![bild](https://user-images.githubusercontent.com/54102142/63764097-5c5a1c80-c8c6-11e9-9c1e-2f763ca3e9ec.png)
+
 ### Dienstag, 27.08.2019<a name="27.08"></a>
 ### Mittwoch, 28.08.2019<a name="28.08"></a>
 ### Donnerstag, 29.08.2019<a name="29.08"></a>
