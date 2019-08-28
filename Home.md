@@ -46,6 +46,8 @@ Tutorials zu Alexa developer console und angefangen diese anzuwenden
 ### Dienstag, 27.08.2019<a name="27.08"></a>
 Einfügen eines Bildes eines auf der Github Seite. Fortsetzen des Tutorials und gleichzeitig anwenden auf der developer console.
 ### Mittwoch, 28.08.2019<a name="28.08"></a>
+Weitergearbteitet an dem Tutorial skill PetMAtch. Zurechtfinden im Code und in der developer console. Erstellen von eigener Eigenschaften namens slot type im Code.
+![image](https://user-images.githubusercontent.com/54102142/63846130-73167700-c98b-11e9-877f-fd490657d40c.png)
 ### Donnerstag, 29.08.2019<a name="29.08"></a>
 ***
 ## September<a name="2"></a>
