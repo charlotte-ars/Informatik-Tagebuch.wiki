@@ -62,6 +62,12 @@ Was könnte man Alexa fragen?
 * Tiere etc
   * Welches Tier passt zu mir?
 * Stundenplan - Umsetzung möglich?
+
+Recherche über die Ertsellung eines LAmbda Accounts. Möglichkeit zur Anmeldung ohne Kreditkartenhinterlegung?
+Planung der letzten beiden Schritte der Erstellung des Tutorial-Skills.
+* Code in AWS-Lamda zu einem Alexa kompatiblen Code umwandeln
+* Test in Developer Console durchführen
+* Mit einer Alexa App auf dem Handy aufrufen und ausprobieren.
 ***
 ## September<a name="2"></a>
 ### Dienstag, 03.09.2019<a name="03.09"></a>
@@ -72,10 +78,10 @@ Was könnte man Alexa fragen?
 
 <details>
 <summary> To Do </summary> 
-* Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
-* Git Hub in Ordnung bringen, Texte schreiben, Bilder einfügen
-* Tutorial durcharbeiten
-* Ideenfinden
+ Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
+ Git Hub in Ordnung bringen, Texte schreiben, Bilder einfügen
+ Tutorial durcharbeiten
+ Ideenfinden
 
  </details>  <hr>
 <details>
