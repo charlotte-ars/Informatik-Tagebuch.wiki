@@ -52,6 +52,16 @@ Einfügen eines Bildes eines auf der Github Seite. Fortsetzen des Tutorials und 
 Weitergearbteitet an dem Tutorial skill PetMAtch. Zurechtfinden im Code und in der developer console. Erstellen von eigener Eigenschaften namens slot type im Code.
 ![image](https://user-images.githubusercontent.com/54102142/63846130-73167700-c98b-11e9-877f-fd490657d40c.png)
 ### Donnerstag, 29.08.2019<a name="29.08"></a>
+Was könnte man Alexa fragen?
+* Geographie
+  * **Etwas über eine Stadt z.B. Hamburg**
+  * Eine Tatsache über mehrere Städte oder Länder (Hauptstädte, Straßen...)
+* Gastronomie
+  * Speisekarte abfragen
+  * Preise abfragen
+* Tiere etc
+  * Welches Tier passt zu mir?
+* Stundenplan - Umsetzung möglich?
 ***
 ## September<a name="2"></a>
 ### Dienstag, 03.09.2019<a name="03.09"></a>
@@ -80,7 +90,8 @@ https://developer.amazon.com/de/docs/devconsole/build-your-skill.html
 https://www.codecademy.com/learn/learn-alexa/modules/learn-alexa-skills-kit
 https://developer.amazon.com/de/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln !!!!!!
 https://entwickler.de/online/iot/alexa-skill-579756370.html 
-https://youtu.be/BB3wwxgqPOU
+https://youtu.be/BB3wwxgqPOU 
+https://www.informatik-aktuell.de/betrieb/server/serverless-mit-alexa-skills-mit-aws-lambda-entwickeln.html
  </details>  <hr>
 
 
