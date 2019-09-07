@@ -81,12 +81,16 @@ Planung der letzten beiden Schritte der Erstellung des Tutorial-Skills.
 ## September<a name="2"></a>
 ### Dienstag, 03.09.2019<a name="03.09"></a>
 Informatik-Unterricht ist ausgefallen.
+Zuhause weitere Recherche durchgeführt. Als Hilfestellung  ein Tutorial aus youtube. Dies versuche ich genau nachzuspielen aber dafür brauche ich einen Lambda Account. Erstellung eines Lambda Accounts nächste Informatik stunde. Dafür habe ich Die Schritte nach dem Erstellen des Lambda Accounts herausgearbeitet. Und man benötigt keine Kreditkartenhinterlegung zur Anmeldung.
+Den Skillinator wird genutzt um den Code aus dem Jason Editor in den Interactions MOdel Code für Lambda zu übersetzen. 
+[https://www.youtube.com/watch?v=p9vC7Pt-Yno](https://www.youtube.com/watch?v=p9vC7Pt-Yno)
 ### Mittwoch, 04.09.2019<a name="04.09"></a>
 Informatik-Unterricht ist ausgefallen.
 ### Donnerstag, 05.09.2019<a name="04.09"></a>
 Informatik-Unterricht ist ausgefallen.
 
 ### Dienstag, 10.09.2019<a name="10.09"></a>
+Erstellen eines Lambda Accounts?!
 ### Mittwoch, 11.09.2019<a name="11.09"></a>
 ### Donnerstag, 12.09.2019<a name="12.09"></a>
 
@@ -123,6 +127,7 @@ https://developer.amazon.com/de/alexa-skills-kit/tutorials/den-ersten-alexa-skil
 https://entwickler.de/online/iot/alexa-skill-579756370.html 
 https://youtu.be/BB3wwxgqPOU 
 https://www.informatik-aktuell.de/betrieb/server/serverless-mit-alexa-skills-mit-aws-lambda-entwickeln.html
+https://www.youtube.com/watch?v=p9vC7Pt-Yno
  </details>  <hr>
 
 
