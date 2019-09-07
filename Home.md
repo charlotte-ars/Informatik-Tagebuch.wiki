@@ -80,8 +80,24 @@ Planung der letzten beiden Schritte der Erstellung des Tutorial-Skills.
 ***
 ## September<a name="2"></a>
 ### Dienstag, 03.09.2019<a name="03.09"></a>
+Informatik-Unterricht ist ausgefallen.
 ### Mittwoch, 04.09.2019<a name="04.09"></a>
+Informatik-Unterricht ist ausgefallen.
 ### Donnerstag, 05.09.2019<a name="04.09"></a>
+Informatik-Unterricht ist ausgefallen.
+
+### Dienstag, 10.09.2019<a name="10.09"></a>
+### Mittwoch, 11.09.2019<a name="11.09"></a>
+### Donnerstag, 12.09.2019<a name="12.09"></a>
+
+### Dienstag, 17.09.2019<a name="17.09"></a>
+Auf Studienfahrt
+### Mittwoch, 18.09.2019<a name="18.09"></a>
+Studienfahrt
+### Donnerstag, 19.09.2019<a name="19.09"></a>
+Studienfahrt
+
+
 
 ## Gedankenstützen
 
