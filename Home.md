@@ -93,6 +93,8 @@ Informatik-Unterricht ist ausgefallen.
 Erstellen eines Lambda Accounts?!
 ### Mittwoch, 11.09.2019<a name="11.09"></a>
 ![image](https://user-images.githubusercontent.com/54102142/64688480-b6450f80-d48c-11e9-90a9-8ee7a3909ade.png)
+![image](https://user-images.githubusercontent.com/54102142/64688648-18057980-d48d-11e9-9557-5236b8de25c7.png)
+An diesem Punkt scheitert es im Moment!!! Problemlösung wird aufs Wochenende verschoben 
 ### Donnerstag, 12.09.2019<a name="12.09"></a>
 
 ### Dienstag, 17.09.2019<a name="17.09"></a>
