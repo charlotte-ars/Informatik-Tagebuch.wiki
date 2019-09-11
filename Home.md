@@ -92,6 +92,7 @@ Informatik-Unterricht ist ausgefallen.
 ### Dienstag, 10.09.2019<a name="10.09"></a>
 Erstellen eines Lambda Accounts?!
 ### Mittwoch, 11.09.2019<a name="11.09"></a>
+![image](https://user-images.githubusercontent.com/54102142/64688480-b6450f80-d48c-11e9-90a9-8ee7a3909ade.png)
 ### Donnerstag, 12.09.2019<a name="12.09"></a>
 
 ### Dienstag, 17.09.2019<a name="17.09"></a>
