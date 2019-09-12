@@ -51,12 +51,17 @@ Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns eine
 
 ### Mittwoch, 14.08.2019<a name="14.08"></a>
 Erstellen eines Github Accounts und Beginn des Tagebuch Eintrages. Wir haben uns dazu entschieden beide einen Github Account zu erstellen. So haben wir die Möglichkeit frei und individuell an unseren und zukünftigen Projekten zu arbeiten. Daraufhin haben wir ein Projekt und Wiki Account erstellt und die andere dazu eingeladen. So könne wir jederzeit unabhängig voneinander Änderungen vornehmen.
+![image](https://user-images.githubusercontent.com/54102142/64766100-bf45e780-d545-11e9-9a31-4b7f5f9aa783.png)
 
 ### Donnerstag, 15.08.2019<a name="15.08"></a>
-Ideensammlung zu Projekten.
-1. Programm erstellen, dass auf Fragen explizit antwortet. Die Fragen und Antworten würden jedoch vorgegeben werden.
-Bei weiterer Recherche haben wir herausgefunden, dass Google seine Bibliothek ( Api) zu Verfügung gestellt hat und man diese als Basis für eine Spracherkennung nutzen kann.
-Diese Spracherkennung könnte man mit Alexa machen und ein eigenen Skill programmieren. Zudem gäbe es die Möglichkeit eine Spracherkennung auf einem Rasperry Pi zu bauen und programmieren. Wenn die Spracherkennung keine realistische und machbare Aufgabe bis zum Abgabetermin ist, könnte man stattdessen mithilfe von NFC chips oder QR-Codes eine Anwesenheitskontrolle simulieren.
+Zuhause haben wir uns schon mit der Frage eines Projektes auseinandergesetzt.
+Die ersten Ideen sind...
+* ein Programm erstellen, dass auf Fragen explizit antwortet. Die Fragen und Antworten würden vorgegeben werden.
+* eine Anwesenheitskontrolle simulieren
+ 
+Bei weiterer Recherche haben wir herausgefunden, dass Google seine Bibliothek zu Verfügung stellt und man diese als Basis für eine Spracherkennung nutzen kann. Diese könnte man aber auch mit Alexa realisieren und ein eigenen Skill programmieren. Zudem gäbe es die Möglichkeit eine Spracherkennung auf einem Rasperry Pi zu bauen und programmieren. 
+
+Die Anwesenheitskontrolle würden wir simulieren, indem wir jedem Schüler einen individuellen NFC chips oder QR-Codes zuweisen. Auf den NFC Chips oder QR-Codes ist der Name des Schülers gespeichert. 
 
 ### Dienstag, 20.08.2019<a name="20.08"></a>
 Recherche über Alexa Skill kit.
