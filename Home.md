@@ -16,7 +16,7 @@
  </details>  <hr>
 
 <details>
-<summary> Spetember </summary> 
+<summary> September </summary> 
 
   * [03.09.2019](#03.09)
   * [04.09.2019](#04.09)
