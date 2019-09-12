@@ -46,11 +46,11 @@
 
 ## August<a name="1"></a>
 ### Dienstag, 13.08.2019<a name="13.08"></a>
-Erste Einführung in Projekte.
-(Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und unseren zukünftigen möglichen Projekte gegeben mithilfe der Beispiele aus dem vorherigen Jahr. Den restlichen Teil der Stunde haben wir uns vor den Computern zusammengesetzt und konnten nochmal für uns die Projekte aus dem letzten Jahr angucken und uns inspirieren lassen.)
+
+Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und hat uns Beispielprojekte aus den vorherigen Jahren zu Inspiration gezeigt. Außerdem haben wir uns mit Github beschäftigt, wo wir in Zukunft unser Stundenprotokoll verwalten werden. Den Account für Github werden wir nächste Stunde erstellen.
 
 ### Mittwoch, 14.08.2019<a name="14.08"></a>
-Erstellen eines Github Accounts und Beginn des Tagebuch Eintrages.
+Erstellen eines Github Accounts und Beginn des Tagebuch Eintrages. Wir haben uns dazu entschieden beide einen Github Account zu erstellen. So haben wir die Möglichkeit frei und individuell an unseren und zukünftigen Projekten zu arbeiten. Daraufhin haben wir ein Projekt und Wiki Account erstellt und die andere dazu eingeladen. So könne wir jederzeit unabhängig voneinander Änderungen vornehmen.
 
 ### Donnerstag, 15.08.2019<a name="15.08"></a>
 Ideensammlung zu Projekten.
