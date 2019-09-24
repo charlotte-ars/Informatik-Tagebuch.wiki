@@ -126,6 +126,8 @@ Auf Studienfahrt
 Studienfahrt
 ### Donnerstag, 19.09.2019<a name="19.09"></a>
 Studienfahrt
+### Dienstag, 24.09.2019<a name="24.09"></a>
+Nach der Studienfahrt haben wir heute an aws Lambda weitergearbeitet. Wir haben alle Daten eingegeben und den Account fertig erstellt und verifiziert. Nun muss der Account nur noch freigeschalten werden. Dies kann laut der Internetseite bis zu 24 Stunden dauern. Wenn das stimmt, können  wir in der nächsten Stunde morgen das erste mal unseren Code, in die für Alexa verständliche Sprache, umwandeln.
 
 
 
