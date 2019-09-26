@@ -131,7 +131,7 @@ Nach der Studienfahrt haben wir heute an aws Lambda weitergearbeitet. Wir haben 
 ### Mittwoch, 25.09.2019<a name="25.09"></a>
 Heute haben wir das erste Mal uns aktiv mit der Funktion von AWS-Lambda beschäftigt. Wir haben eine AWS-Funktion erstellt, mit der es uns möglich war den Code für Alexa verständlich zu machen. In unseren Recherchen über den Alexa Skill, wurde oft der Blueprint code [...] genutzt. Dieser war für uns nicht verfügbar. Aus diesem Grund haben wir einen Serverlessfunktion benutzt. Das AWS-Lambda dient als API (Schnittstelle), die über einen Endpoint mit der Alexa Developer Console verknüpft wird. Am Ende der Stunde wurde der Endpoint jedoch nicht erkannt und uns wurde eine Fehlermeldung angezeigt.
 ### Donnerstag, 26.09.2019<a name="26.09"></a>
-
+Wir haben unsere Fehlermeldung von letzter Stunde lösen können, indem wir unseren Standort von Frankfurt auf Irland verändert haben und somit eine Skill ID eintragen konnte womit sich die Alexa console und aws kennen.
 
 
 
