@@ -127,7 +127,12 @@ Studienfahrt
 ### Donnerstag, 19.09.2019<a name="19.09"></a>
 Studienfahrt
 ### Dienstag, 24.09.2019<a name="24.09"></a>
-Nach der Studienfahrt haben wir heute an aws Lambda weitergearbeitet. Wir haben alle Daten eingegeben und den Account fertig erstellt und verifiziert. Nun muss der Account nur noch freigeschalten werden. Dies kann laut der Internetseite bis zu 24 Stunden dauern. Wenn das stimmt, können  wir in der nächsten Stunde morgen das erste mal unseren Code, in die für Alexa verständliche Sprache, umwandeln.
+Nach der Studienfahrt haben wir heute an aws Lambda weitergearbeitet. Wir haben alle Daten eingegeben und den Account fertig erstellt und verifiziert. Nun muss der Account nur noch freigeschalten werden. Dies kann laut der Internetseite bis zu 24 Stunden dauern. Wenn das stimmt, können  wir in der nächsten Stunde morgen das erste Mal unseren Code, in die für Alexa verständliche Sprache, umwandeln.
+### Mittwoch, 25.09.2019<a name="25.09"></a>
+Heute haben wir das erste Mal uns aktiv mit der Funktion von AWS-Lambda beschäftigt. Wir haben eine AWS-Funktion erstellt, mit der es uns möglich war den Code für Alexa verständlich zu machen. In unseren Recherchen über den Alexa Skill, wurde oft der Blueprint code [...] genutzt. Dieser war für uns nicht verfügbar. Aus diesem Grund haben wir einen Serverlessfunktion benutzt. Das AWS-Lambda dient als API (Schnittstelle), die über einen Endpoint mit der Alexa Developer Console verknüpft wird. Am Ende der Stunde wurde der Endpoint jedoch nicht erkannt und uns wurde eine Fehlermeldung angezeigt.
+### Donnerstag, 26.09.2019<a name="26.09"></a>
+
+
 
 
 
