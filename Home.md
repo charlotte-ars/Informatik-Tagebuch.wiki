@@ -158,8 +158,10 @@ https://developer.amazon.com/de/docs/devconsole/build-your-skill.html
 https://www.codecademy.com/learn/learn-alexa/modules/learn-alexa-skills-kit
 https://developer.amazon.com/de/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln !!!!!!
 https://entwickler.de/online/iot/alexa-skill-579756370.html 
+
 https://youtu.be/BB3wwxgqPOU 
 https://www.informatik-aktuell.de/betrieb/server/serverless-mit-alexa-skills-mit-aws-lambda-entwickeln.html
+
 https://www.youtube.com/watch?v=p9vC7Pt-Yno
  </details>  <hr>
 
