@@ -135,8 +135,8 @@ Wir haben unsere Fehlermeldung von letzter Stunde lösen können, indem wir unse
 ### Dienstag, 01.10.2019<a name="01.10"></a>
 Wir haben den AWS-Endpoint in die Alexa Console eintragen können. Es gibt jedoch in der Console die Möglichkeit den Code zu ändern. Dabei wird dann anscheinend die Verbindung zu AWS unterbrochen. Wir müssen uns weiterhin mit dem Code beschhäftigen um ihn zu verstehen und dann Antworten Alexa vorgeben. Das wird ein Projekt, mitdem wir uns in den nächsten Stunden und in den Herbstferien beschäftigen.
 ### Mittwoch, 02.10.2019<a name="02.10"></a>
-
-
+Mit der Änderung unseres Code generators haben wir es geschafft
+https://s3.amazonaws.com/webappvui/skillcode/v2/index.html
 
 ## Gedankenstützen
 
