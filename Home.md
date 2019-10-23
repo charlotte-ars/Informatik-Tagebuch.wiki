@@ -44,6 +44,17 @@
  *[31.10.2019](#31.10)
  </details>  <hr>
 
+<details>
+<summary> November </summary> 
+ *[05.11.2019](#05.11)
+ *[06.11.2019](#06.11)
+ *[07.11.2019](#07.11)
+ *[12.11.2019](#12.11)
+ *[13.11.2019](#13.11)
+ *[14.11.2019](#14.11)
+ *[15.11.2019](#15.11)
+ </details>  <hr>
+
 ## August<a name="1"></a>
 ### Dienstag, 13.08.2019<a name="13.08"></a>
 
@@ -136,7 +147,14 @@ Wir haben unsere Fehlermeldung von letzter Stunde lösen können, indem wir unse
 Wir haben den AWS-Endpoint in die Alexa Console eintragen können. Es gibt jedoch in der Console die Möglichkeit den Code zu ändern. Dabei wird dann anscheinend die Verbindung zu AWS unterbrochen. Wir müssen uns weiterhin mit dem Code beschhäftigen um ihn zu verstehen und dann Antworten Alexa vorgeben. Das wird ein Projekt, mitdem wir uns in den nächsten Stunden und in den Herbstferien beschäftigen.
 ### Mittwoch, 02.10.2019<a name="02.10"></a>
 Mit der Änderung unseres Code generators haben wir es geschafft
-https://s3.amazonaws.com/webappvui/skillcode/v2/index.html
+https://s3.amazonaws.com/webappvui/skillcode/v2/index.html#
+### Herbstferien 
+
+### Dienstag, 22.10.2019<a name="22.10"></a>
+Durch Computerkomplikationen konnten wir heute verspätet anfangen. Der Computer am dem wir arbeiten hatte keine Internetverbindung. Dieses Problem konnte nur durch das Herunterfahren gelöst werden. Wir haben uns über den Fortschritt in den Ferien gegenseitig informiert.
+
+### Mittwoch, 23.10.2019<a name="23.10"></a>
+
 
 ## Gedankenstützen
 
