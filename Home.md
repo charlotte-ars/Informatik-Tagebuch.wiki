@@ -151,11 +151,13 @@ https://s3.amazonaws.com/webappvui/skillcode/v2/index.html#
 ### Herbstferien 
 
 ### Dienstag, 22.10.2019<a name="22.10"></a>
-Durch Computerkomplikationen konnten wir heute verspätet anfangen. Der Computer am dem wir arbeiten hatte keine Internetverbindung. Dieses Problem konnte nur durch das Herunterfahren gelöst werden. Wir haben uns über den Fortschritt in den Ferien gegenseitig informiert.
+Durch Computerkomplikationen konnten wir heute verspätet anfangen. Der Computer am dem wir arbeiten hatte keine Internetverbindung. Dieses Problem konnte nur durch das Herunterfahren gelöst werden. Wir haben uns über den Fortschritt in den Ferien gegenseitig informiert und dann die Basics, die unsere skill schon kann, ausprobiert.
 
 ### Mittwoch, 23.10.2019<a name="23.10"></a>
+Wir wollten eigentlich unseren Skill heute umfangreicher machen und slots einfügen. dafür jedoch müsste man einen komplett neuen handler Input erstellen. In unseren Lernvideos wurde es aber nie gezeigt und wir kennen uns zum jetzigen Zeitpunkt nicht genug mit der Programmiersprache und dem Code aus um dies zu erstellen. Also haben wir schnell einen neuen Skill erstellt und ihn von Anfang an etwas komplexer gemacht. 
 
-
+### Donnerstag , 24.10.2019<a name="24.10"></a>
+Heute wollen wir unseren neuen skill in AWS Lambda einfügen.
 ## Gedankenstützen
 
 <details>
