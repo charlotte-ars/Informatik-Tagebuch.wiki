@@ -160,6 +160,11 @@ Wir wollten eigentlich unseren Skill heute umfangreicher machen und slots einfü
 
 ### Donnerstag , 24.10.2019<a name="24.10"></a>
 Heute wollen wir unseren neuen skill in AWS Lambda einfügen.
+
+
+### Dienstag , 29.10.2019<a name="29.10"></a>
+Im Code Node Java Script bei AWS LAmbda weitergearbeitet. Problemlösung an den slots zuhause weiter überlegen und recherchieren. 
+
 ## Gedankenstützen
 
 <details>
