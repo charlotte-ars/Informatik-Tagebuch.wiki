@@ -148,12 +148,14 @@ Wir haben unsere Fehlermeldung von letzter Stunde lösen können, indem wir unse
 ### Dienstag, 01.10.2019<a name="01.10"></a>
 Wir haben den AWS-Endpoint in die Alexa Console eintragen können. Es gibt jedoch in der Console die Möglichkeit den Code zu ändern. Dabei wird dann anscheinend die Verbindung zu AWS unterbrochen. Wir müssen uns weiterhin mit dem Code beschhäftigen um ihn zu verstehen und dann Antworten Alexa vorgeben. Das wird ein Projekt, mitdem wir uns in den nächsten Stunden und in den Herbstferien beschäftigen.
 ### Mittwoch, 02.10.2019<a name="02.10"></a>
-Mit der Änderung unseres Code generators haben wir es geschafft
+Mit der Änderung unseres Code generators haben wir es geschafft. 
 https://s3.amazonaws.com/webappvui/skillcode/v2/index.html#
+
 ### Herbstferien 
+Durch die Änderung des Generators können wir in den Herbstferien problemlos mit unserem Skill fortführen. Wir können jetzt Skills erstellen und mit AWS Lambda verbinden und so Frage und Antworten programmieren. Parallel haben wir uns nach einer Funktion informiert, die den Speiseplan auf der Stormarnschule Webseite abliest. Wir nehmen uns vor zu Hause an so einer Funktion zu arbeiten, die in Nodejs geschrieben wird. In der Schule arbeiten wir an unseren Antworten des Skills weiter.
 
 ### Dienstag, 22.10.2019<a name="22.10"></a>
-Durch Computerkomplikationen konnten wir heute verspätet anfangen. Der Computer am dem wir arbeiten hatte keine Internetverbindung. Dieses Problem konnte nur durch das Herunterfahren gelöst werden. Wir haben uns über den Fortschritt in den Ferien gegenseitig informiert und dann die Basics, die unsere skill schon kann, ausprobiert.
+Durch Computerkomplikationen konnten wir heute verspätet anfangen. Der Computer am dem wir arbeiten hatte keine Internetverbindung. Dieses Problem konnte nur durch das Herunterfahren gelöst werden. Wir haben uns über den Fortschritt in den Ferien gegenseitig informiert und dann die Basics, die unsere Skill schon kann, ausprobiert.
 
 ### Mittwoch, 23.10.2019<a name="23.10"></a>
 Wir wollten eigentlich unseren Skill heute umfangreicher machen und slots einfügen. dafür jedoch müsste man einen komplett neuen handler Input erstellen. In unseren Lernvideos wurde es aber nie gezeigt und wir kennen uns zum jetzigen Zeitpunkt nicht genug mit der Programmiersprache und dem Code aus um dies zu erstellen. Also haben wir schnell einen neuen Skill erstellt und ihn von Anfang an etwas komplexer gemacht. 
@@ -163,11 +165,11 @@ Heute wollen wir unseren neuen skill in AWS Lambda einfügen.
 
 
 ### Dienstag , 29.10.2019<a name="29.10"></a>
-Im Code Node Java Script bei AWS LAmbda weitergearbeitet. Problemlösung an den slots zuhause weiter überlegen und recherchieren. 
+Im Code Node Java Script bei AWS Lambda weitergearbeitet. Problemlösung an den slots zuhause weiter überlegen und recherchieren. 
 
 ### Freitag , 01.11.2019<a name="01.11"></a>
-Fertigstellen der Funktion für den Alexa Cafeteria Speiseplan Skill. Mithilfe von NodeJS auf dem Computer haben wir die Funktion zum Ablesen des Speiseplans auf der Stormarnschule Webseite fertig programmiert und sie funktioniert. Jetzt knnen wir von Montag bis Sonntag fragen,was es zu essen in der Cafeteria gibt.
-Jetzt müssen wir nur noch an dem HelpIntent arbeiten (?) und ob man den Skill auch an anderen Geräten testen kann.
+Fertigstellen der Funktion für den Alexa Cafeteria Speiseplan Skill. Mithilfe von NodeJS auf dem Computer haben wir die Funktion zum Ablesen des Speiseplans auf der Stormarnschule Webseite fertig programmiert und sie funktioniert. Jetzt können wir von Montag bis Sonntag fragen,was es zu essen in der Cafeteria gibt.
+Jetzt müssen wir nur in den nächsten Informatikstunden noch an dem HelpIntent arbeiten (?) und ob man den Skill auch an anderen Geräten testen kann.
 
 ## Gedankenstützen
 
