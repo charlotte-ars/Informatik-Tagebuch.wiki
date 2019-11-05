@@ -48,6 +48,7 @@
 <details>
 <summary> November </summary> 
 
+  * [01.11.2019](#01.11)
   * [05.11.2019](#05.11)
   * [06.11.2019](#06.11)
   * [07.11.2019](#07.11)
@@ -171,6 +172,10 @@ Im Code Node Java Script bei AWS Lambda weitergearbeitet. Problemlösung an den 
 Fertigstellen der Funktion für den Alexa Cafeteria Speiseplan Skill. Mithilfe von NodeJS auf dem Computer haben wir die Funktion zum Ablesen des Speiseplans auf der Stormarnschule Webseite fertig programmiert und sie funktioniert. Jetzt können wir von Montag bis Sonntag fragen,was es zu essen in der Cafeteria gibt.
 Jetzt müssen wir nur in den nächsten Informatikstunden noch an dem HelpIntent arbeiten (?) und ob man den Skill auch an anderen Geräten testen kann.
 
+### Dienstag , 05.11.2019<a name="05.11"></a>
+Heute haben wir unsere Planung für die letzten paar Stunden bis zur Abgabe gemacht. Dabei haben wir uns Lösungsansätze überlegt/beschäftigt, damit Herr Buhl auf unsere Funktionen und Skills zugreifen kann. 
+
+### Mittwoch, 06.11.2019<a name="06.11"></a>
 ## Gedankenstützen
 
 <details>
