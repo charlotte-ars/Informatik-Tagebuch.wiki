@@ -176,6 +176,9 @@ Jetzt müssen wir nur in den nächsten Informatikstunden noch an dem HelpIntent 
 Heute haben wir unsere Planung für die letzten paar Stunden bis zur Abgabe gemacht. Dabei haben wir uns Lösungsansätze überlegt/beschäftigt, damit Herr Buhl auf unsere Funktionen und Skills zugreifen kann. 
 
 ### Mittwoch, 06.11.2019<a name="06.11"></a>
+Eventuelle Möglichkeit den Alexa Skill über Amazon shopping app auf dein Handy laden und die App hat Alexa mit integriert. 
+ Man könnte dann schul kalender aufrufen? oder nur mit hochgeladenen skill auf...
+https://www.youtube.com/watch?v=bBx91TJRx4k oder mit der App reverse 
 ## Gedankenstützen
 
 <details>
