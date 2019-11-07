@@ -181,8 +181,8 @@ https://www.youtube.com/watch?v=bBx91TJRx4k oder als Alternative mit der App rev
 Das Problem dabei ist, dass die Alexa Skills dafür veröffentlicht werden müssten, da wir Daten der Stormarnschule nutzen, sind wir hier ohne Zustimmung nicht berechtigt und haben uns aus Vorsicht vor Datenschutzverletzung dazu entschieden dies nicht vorzunehmen.
 ### Donnerstag, 07.11.2019<a name="07.11"></a>
 Heute haben wir uns wieder mit unserem Kalender Alexa Skill beschäftigt. Der Klausuren handler haben wir einschließlich slots fertig gestellt. Jetzt fehlt nur noch die Fertigstellung des Ferien Handler und dann sind wir mit unserem zweiten Alexa Skill fertig. 
-
-##FAZIT
+Zuhause haben wir dann auch das Problem mit unserem Ferien Handler beseitigt und dann zusätzlich noch Kommentare in den Quelltext eingefügt um zu Kennzeichen wo Quelltext von anderen Programmieren steht. 
+## FAZIT
 Alexa Cafeteria Speiseplan :+1: 
 Der Alexa Cafeteria Speiseplan gibt den Speiseplan auf der stormarnschul webseite wieder. 
 
