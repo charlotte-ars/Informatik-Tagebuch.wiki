@@ -179,6 +179,16 @@ Heute haben wir unsere Planung für die letzten paar Stunden bis zur Abgabe gema
 Eventuelle Möglichkeit den Alexa Skill über Amazon shopping app auf dein Handy zu laden und die App hat Alexa mit integriert. 
 https://www.youtube.com/watch?v=bBx91TJRx4k oder als Alternative mit der App reverse ausprobieren.
 Das Problem dabei ist, dass die Alexa Skills dafür veröffentlicht werden müssten, da wir Daten der Stormarnschule nutzen, sind wir hier ohne Zustimmung nicht berechtigt und haben uns aus Vorsicht vor Datenschutzverletzung dazu entschieden dies nicht vorzunehmen.
+### Donnerstag, 07.11.2019<a name="07.11"></a>
+Heute haben wir uns wieder mit unserem Kalender Alexa Skill beschäftigt. Der Klausuren handler haben wir einschließlich slots fertig gestellt. Jetzt fehlt nur noch die Fertigstellung des Ferien Handler und dann sind wir mit unserem zweiten Alexa Skill fertig. 
+
+##FAZIT
+Alexa Cafeteria Speiseplan :+1: 
+Der Alexa Cafeteria Speiseplan gibt den Speiseplan auf der stormarnschul webseite wieder. 
+
+Kalender:
+Zeigt..an. 
+
 ## Gedankenstützen
 
 <details>
