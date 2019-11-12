@@ -61,24 +61,36 @@
 ## August<a name="1"></a>
 ### Dienstag, 13.08.2019<a name="13.08"></a>
 
-Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und hat uns Beispielprojekte aus den vorherigen Jahren zu Inspiration gezeigt. Außerdem haben wir uns mit Github beschäftigt, wo wir in Zukunft unser Stundenprotokoll verwalten werden. Den Account für Github werden wir nächste Stunde erstellen.
+Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und hat uns Beispielprojekte aus den vorherigen Jahren zur Inspiration gezeigt. Außerdem haben wir uns mit Github beschäftigt, wo wir in Zukunft unser Stundenprotokoll verwalten werden. Den Account für Github werden wir nächste Stunde erstellen.
 
 ### Mittwoch, 14.08.2019<a name="14.08"></a>
-Erstellen eines Github Accounts und Beginn des Tagebuch Eintrages. Wir haben uns dazu entschieden beide einen Github Account zu erstellen. So haben wir die Möglichkeit frei und individuell an unseren und zukünftigen Projekten zu arbeiten. Daraufhin haben wir ein Projekt und Wiki Account erstellt und die andere dazu eingeladen. So könne wir jederzeit unabhängig voneinander Änderungen vornehmen.
+Am Anfang der Stunde haben wir beide uns einen eigenen Github Account erstellt und haben unseren ersten Stundenprotokolleintrag geschrieben. Wir haben uns dazu entschieden beide einen Github Account zu erstellen. So haben wir die Möglichkeit frei und individuell an unseren und zukünftigen Projekten zu arbeiten. Wir haben uns dazu entschieden, auf dem Account von Charlotte das Stundenprotokoll zu schreiben und später auf Antonias Account unsere Projektbeschreibung zu verfassen. Damit wir aber beide an dem Protokoll schreiben können haben wir durch die Funktion "Collaborator" uns gegenseitig eingeladen. So könne wir jederzeit unabhängig voneinander Änderungen vornehmen.
+***
 ![image](https://user-images.githubusercontent.com/54102142/64766100-bf45e780-d545-11e9-9a31-4b7f5f9aa783.png)
+***
 
 ### Donnerstag, 15.08.2019<a name="15.08"></a>
-Zuhause haben wir uns schon mit der Frage eines Projektes auseinandergesetzt.
+Zuhause haben wir uns schon mit der Frage nach einem Projektes auseinandergesetzt.
 Die ersten Ideen sind...
-* ein Programm erstellen, dass auf Fragen explizit antwortet. Die Fragen und Antworten würden vorgegeben werden.
-* eine Anwesenheitskontrolle simulieren
+* ein Programm zu erstellen, dass auf Fragen explizit antwortet. Dabei würden wir die Fragen und Antworten vorgegeben.
+* ein Programm zu schreiben, um somit eine Anwesenheitskontrolle zu simulieren.
  
-Bei weiterer Recherche haben wir herausgefunden, dass Google seine Bibliothek zu Verfügung stellt und man diese als Basis für eine Spracherkennung nutzen kann. Diese könnte man aber auch mit Alexa realisieren und ein eigenen Skill programmieren. Zudem gäbe es die Möglichkeit eine Spracherkennung auf einem Rasperry Pi zu bauen und programmieren. 
+Es besteht die Möglichkeit eine Spracherkennung auf einem Rasperry Pi zu bauen und programmieren. Dabei würde man die Spracherkennungsdienst von Google nutzen und diese als Basis für einen eigene Spracherkennung.
+
+https://tutorials-raspberrypi.de/raspberry-pi-sprachsteuerung-selbst-bauen/
+
+Diese könnte man aber auch mit Alexa realisieren und einen eigenen Skill programmieren. Dabei bietet Alexa mehrere Hilfen, wie z.B die Amazon Developer Console oder deren Amazon Web Services (AWS). 
+
+https://developer.amazon.com/de-DE/alexa/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln
 
 Die Anwesenheitskontrolle würden wir simulieren, indem wir jedem Schüler einen individuellen NFC chips oder QR-Codes zuweisen. Auf den NFC Chips oder QR-Codes ist der Name des Schülers gespeichert. 
 
 ### Dienstag, 20.08.2019<a name="20.08"></a>
-Recherche über Alexa Skill kit.
+Wir haben uns nach weiteren Recherchen dazu entschieden, dass wir einen Alexa Skill bauen möchten. Zum einen, da wir das Thema rund um Spracherkennung sehr interssant finden. Zum anderen...
+
+Um einen eigenen Skill zu bauen, brauchen wir das Alexa Skill Kit. Dies wird bereitgestellt von Amamzon auf der Amazon Developer Seite. Dabei haben wir uns mit folgenden Fragen beschäftigt:
+
+Recherche über Alexa Skill Kit:
 * Was wollen wir machen?
 * Wie baut man einen Skill?
   * Man baucht einen Amazon Account.
@@ -86,7 +98,7 @@ Recherche über Alexa Skill kit.
   * Dieser Code kann dann Alexa beigebracht werden und abgefragt werden.
 
 ### Mitwoch, 21.08.2019<a name="21.08"></a>
-Erstellen eines Amazon Develop accounts
+Erstellen eines Amazon Develop Accounts
 Einfügen eines Inhaltsverzeichnisses in Github und Strukturierung des Tagebuches
 ### Donnerstag, 22.08.2019<a name="22.08"></a>
 Tutorials zu Alexa developer console und angefangen diese anzuwenden
