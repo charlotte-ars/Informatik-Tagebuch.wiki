@@ -98,8 +98,8 @@ Recherche über Alexa Skill Kit:
   * Dieser Code kann dann Alexa beigebracht werden und abgefragt werden.
 
 ### Mitwoch, 21.08.2019<a name="21.08"></a>
-Erstellen eines Amazon Develop Accounts
-Einfügen eines Inhaltsverzeichnisses in Github und Strukturierung des Tagebuches
+Der nächste Schritt ist die Erstellung eines Amazon Developer Accounts. Dabei mussten wir uns einen Amazon Account machen und haben somit jetzt Zugriff auf viele Amazon Services. Unter anderem auch auf die Amazon Developer Console.
+Außerdem haben wir uns mit Github beschäftigt und ein Inhaltsverzeichnis eingefügt und somit auch den Stundenblock stukturiert.Einfügen eines Inhaltsverzeichnisses in Github und Strukturierung des Tagebuches
 ### Donnerstag, 22.08.2019<a name="22.08"></a>
 Tutorials zu Alexa developer console und angefangen diese anzuwenden
 ![bild](https://user-images.githubusercontent.com/54102142/63764097-5c5a1c80-c8c6-11e9-9c1e-2f763ca3e9ec.png)
