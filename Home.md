@@ -59,8 +59,8 @@
  </details>  <hr>
 
 ## August<a name="1"></a>
-### Dienstag, 13.08.2019<a name="13.08"></a>
 
+### Dienstag, 13.08.2019<a name="13.08"></a>
 Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und hat uns Beispielprojekte aus den vorherigen Jahren zur Inspiration gezeigt. Außerdem haben wir uns mit GitHub beschäftigt, wo wir in Zukunft unser Stundenprotokoll verwalten werden. Den Account für GitHub werden wir nächste Stunde erstellen.
 
 ### Mittwoch, 14.08.2019<a name="14.08"></a>
@@ -86,12 +86,15 @@ https://developer.amazon.com/de-DE/alexa/alexa-skills-kit/tutorials/den-ersten-a
 Die Anwesenheitskontrolle würden wir simulieren, indem wir jedem Schüler einen individuellen NFC-chips oder QR-Codes zuweisen. Auf den NFC-Chips oder QR-Codes ist der Name des Schülers gespeichert. 
 
 ### Dienstag, 20.08.2019<a name="20.08"></a>
-Wir haben uns nach weiteren Recherchen dazu entschieden, dass wir einen Alexa Skill bauen möchten. Zum einen, da wir das Thema rund um Spracherkennung sehr interessant finden. Zum anderen...
+Wir haben uns nach weiteren Recherchen dazu entschieden, dass wir einen Alexa Skill bauen möchten. Zum einen, da wir das Thema rund um Spracherkennung sehr interessant finden. Zum anderen bietet Amazon eine benutzerfreundliche, übersichtliche Plattform (die Amazon Developer Console), die hoffentlich zur erfolgreichen Realisierung des Projektes beiträgt.
 
-Um einen eigenen Skill zu bauen, brauchen wir das Alexa Skill Kit. Dies wird bereitgestellt von Amazon auf der Amazon Developer Seite. Dabei haben wir uns mit folgenden Fragen beschäftigt:
+Bevor wir mit dem Entwickeln eines eigenen Skills anfangen können, müssen wir uns mit folgenden Fragen beschäftigen:
 
 Recherche über Alexa Skill Kit:
-* Was wollen wir machen?
+* Was wollen für eine Art Skill wollen wir machen?
+  * Smart Home Skill -> Skill der mit einem Smart-Home Gerät verbunden ist.
+  * Flash Briefing -> Alexa informiert dich über neue Nachrichten. Mit dem Skill kann diese Funktion ausgeweitet werden.
+  * Video -> Man fragt Alexa z.B. nach einem Horrorfilm und Alexa schlägt welche vor.
 * Wie baut man einen Skill?
   * Man baucht einen Amazon Account.
   * Der Code kann in mehreren Programmiersprachen wie Python, Java oder C++ geschrieben werden und mit dem Editor Lambda ausgeführt werden.
