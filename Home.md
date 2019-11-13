@@ -137,12 +137,12 @@ Um später einen eigenen Skill zu erstellen müssen wir uns mit der Frage besch�
   * Speiseplan der Cafeteria
   * Ferienzeiten
 
-Während der Arbeit mit der Alexa Developer Console ist uns aufgefallen, dass wir noch einen AWS-Account brauchen. 
-Recherche über die Ertsellung eines LAmbda Accounts. Möglichkeit zur Anmeldung ohne Kreditkartenhinterlegung?
-Planung der letzten beiden Schritte der Erstellung des Tutorial-Skills.
+Während der Arbeit mit der Alexa Developer Console ist uns aufgefallen, dass wir noch einen AWS-Account brauchen. Die Nutzung von AWS (Amazon Web Services) ist für den Privatkunden kostenlos, da man nicht über die Freigrenze kommt. Jedoch muss man eine Kreditkarte hinterlegen, damit Amazon eine Sicherheit hat. Wir wollen aber trotzdem erst einmal nach eine Möglichkeit gesucht, die Kreditkartenhinterlegung zu umgehen.
+Ohne einen AWS-Account könne wir aber nicht das Tutorial abschließen und uns fehlen die letzten beiden Schritte zur Fertigstellung unseres ersten Alexa Skills.
+Die letzten beiden Schritte sind:
 * Code in AWS-Lamda zu einem Alexa kompatiblen Code umwandeln
 * Test in Developer Console durchführen
-* Mit einer Alexa App auf dem Handy aufrufen und ausprobieren.
+
 ***
 ## September<a name="2"></a>
 ### Dienstag, 03.09.2019<a name="03.09"></a>
