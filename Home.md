@@ -61,10 +61,10 @@
 ## August<a name="1"></a>
 ### Dienstag, 13.08.2019<a name="13.08"></a>
 
-Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und hat uns Beispielprojekte aus den vorherigen Jahren zur Inspiration gezeigt. Außerdem haben wir uns mit Github beschäftigt, wo wir in Zukunft unser Stundenprotokoll verwalten werden. Den Account für Github werden wir nächste Stunde erstellen.
+Heute war die erste Unterrichtsstunde im Fach Informatik. Herr Buhl hat uns einen kleinen Überblick über das Fach und hat uns Beispielprojekte aus den vorherigen Jahren zur Inspiration gezeigt. Außerdem haben wir uns mit GitHub beschäftigt, wo wir in Zukunft unser Stundenprotokoll verwalten werden. Den Account für GitHub werden wir nächste Stunde erstellen.
 
 ### Mittwoch, 14.08.2019<a name="14.08"></a>
-Am Anfang der Stunde haben wir beide uns einen eigenen Github Account erstellt und haben unseren ersten Stundenprotokolleintrag geschrieben. Wir haben uns dazu entschieden beide einen Github Account zu erstellen. So haben wir die Möglichkeit frei und individuell an unseren und zukünftigen Projekten zu arbeiten. Wir haben uns dazu entschieden, auf dem Account von Charlotte das Stundenprotokoll zu schreiben und später auf Antonias Account unsere Projektbeschreibung zu verfassen. Damit wir aber beide an dem Protokoll schreiben können haben wir durch die Funktion "Collaborator" uns gegenseitig eingeladen. So könne wir jederzeit unabhängig voneinander Änderungen vornehmen.
+Am Anfang der Stunde haben wir beide uns einen eigenen GitHub Account erstellt und haben unseren ersten Stundenprotokolleintrag geschrieben. Wir haben uns dazu entschieden beide einen GitHub Account zu erstellen. So haben wir die Möglichkeit frei und individuell an unseren und zukünftigen Projekten zu arbeiten. Wir haben uns dazu entschieden, auf dem Account von Charlotte das Stundenprotokoll zu schreiben und später auf Antonias Account unsere Projektbeschreibung zu verfassen. Damit wir aber beide an dem Protokoll schreiben können haben wir durch die Funktion "Collaborator" uns gegenseitig eingeladen. So könne wir jederzeit unabhängig voneinander Änderungen vornehmen.
 ***
 ![image](https://user-images.githubusercontent.com/54102142/64766100-bf45e780-d545-11e9-9a31-4b7f5f9aa783.png)
 ***
@@ -79,16 +79,16 @@ Es besteht die Möglichkeit eine Spracherkennung auf einem Rasperry Pi zu bauen 
 
 https://tutorials-raspberrypi.de/raspberry-pi-sprachsteuerung-selbst-bauen/
 
-Diese könnte man aber auch mit Alexa realisieren und einen eigenen Skill programmieren. Dabei bietet Alexa mehrere Hilfen, wie z.B die Amazon Developer Console oder deren Amazon Web Services (AWS). 
+Diese könnte man aber auch mit Alexa realisieren und einen eigenen Skill programmieren. Dabei bietet Alexa mehrere Hilfen, wie z.B. die Amazon Developer Console oder deren Amazon Web Services (AWS). 
 
 https://developer.amazon.com/de-DE/alexa/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln
 
-Die Anwesenheitskontrolle würden wir simulieren, indem wir jedem Schüler einen individuellen NFC chips oder QR-Codes zuweisen. Auf den NFC Chips oder QR-Codes ist der Name des Schülers gespeichert. 
+Die Anwesenheitskontrolle würden wir simulieren, indem wir jedem Schüler einen individuellen NFC-chips oder QR-Codes zuweisen. Auf den NFC-Chips oder QR-Codes ist der Name des Schülers gespeichert. 
 
 ### Dienstag, 20.08.2019<a name="20.08"></a>
-Wir haben uns nach weiteren Recherchen dazu entschieden, dass wir einen Alexa Skill bauen möchten. Zum einen, da wir das Thema rund um Spracherkennung sehr interssant finden. Zum anderen...
+Wir haben uns nach weiteren Recherchen dazu entschieden, dass wir einen Alexa Skill bauen möchten. Zum einen, da wir das Thema rund um Spracherkennung sehr interessant finden. Zum anderen...
 
-Um einen eigenen Skill zu bauen, brauchen wir das Alexa Skill Kit. Dies wird bereitgestellt von Amamzon auf der Amazon Developer Seite. Dabei haben wir uns mit folgenden Fragen beschäftigt:
+Um einen eigenen Skill zu bauen, brauchen wir das Alexa Skill Kit. Dies wird bereitgestellt von Amazon auf der Amazon Developer Seite. Dabei haben wir uns mit folgenden Fragen beschäftigt:
 
 Recherche über Alexa Skill Kit:
 * Was wollen wir machen?
@@ -97,15 +97,18 @@ Recherche über Alexa Skill Kit:
   * Der Code kann in mehreren Programmiersprachen wie Python, Java oder C++ geschrieben werden und mit dem Editor Lambda ausgeführt werden.
   * Dieser Code kann dann Alexa beigebracht werden und abgefragt werden.
 
-### Mitwoch, 21.08.2019<a name="21.08"></a>
-Der nächste Schritt ist die Erstellung eines Amazon Developer Accounts. Dabei mussten wir uns einen Amazon Account machen und haben somit jetzt Zugriff auf viele Amazon Services. Unter anderem auch auf die Amazon Developer Console.
-Außerdem haben wir uns mit Github beschäftigt und ein Inhaltsverzeichnis eingefügt und somit auch den Stundenblock stukturiert.Einfügen eines Inhaltsverzeichnisses in Github und Strukturierung des Tagebuches
+### Mittwoch, 21.08.2019<a name="21.08"></a>
+Der nächste Schritt ist die Erstellung eines Amazon Developer Accounts. Dabei mussten wir uns einen Amazon Account machen und haben somit jetzt Zugriff auf viele Amazon Services,unter anderem auch auf die Amazon Developer Console.
+Außerdem haben wir uns mit GitHub beschäftigt, ein Inhaltsverzeichnis eingefügt und somit auch den Stundenblog strukturiert. 
+
 ### Donnerstag, 22.08.2019<a name="22.08"></a>
 Tutorials zu Alexa developer console und angefangen diese anzuwenden
+***
 ![bild](https://user-images.githubusercontent.com/54102142/63764097-5c5a1c80-c8c6-11e9-9c1e-2f763ca3e9ec.png)
+***
 
 ### Dienstag, 27.08.2019<a name="27.08"></a>
-Einfügen eines Bildes eines auf der Github Seite. Fortsetzen des Tutorials und gleichzeitig anwenden auf der developer console.
+Einfügen eines Bildes eines auf der GitHub Seite. Fortsetzen des Tutorials und gleichzeitig anwenden auf der developer console.
 ### Mittwoch, 28.08.2019<a name="28.08"></a>
 Weitergearbteitet an dem Tutorial skill PetMAtch. Zurechtfinden im Code und in der developer console. Erstellen von eigener Eigenschaften namens slot type im Code.
 ![image](https://user-images.githubusercontent.com/54102142/63846130-73167700-c98b-11e9-877f-fd490657d40c.png)
