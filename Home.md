@@ -169,9 +169,12 @@ Nach der Studienfahrt haben wir heute an AWS Lambda weitergearbeitet. Wir haben 
 Heute haben wir das erste Mal uns aktiv mit der Funktion von AWS-Lambda beschäftigt. Wir haben eine AWS-Funktion erstellt, mit der es uns möglich war den Code für Alexa verständlich zu machen. In unseren Recherchen über den Alexa Skill, wurde oft der Blueprint code [...] genutzt. Dieser war für uns nicht verfügbar. Aus diesem Grund haben wir das Serverloses App-Repository durchsucht und dann den alexa-skills-kit-nodejs-factskill benutzt. Dieser wurde bereitgestellt von Alexa Skills Kit. Das AWS-Lambda dient als API (Schnittstelle), die über einen Endpoint mit der Alexa Developer Console verknüpft wird. Am Ende der Stunde wurde der Endpoint jedoch nicht erkannt und uns wurde eine Fehlermeldung angezeigt.
 
 ### Donnerstag, 26.09.2019<a name="26.09"></a>
-Wir haben unsere Fehlermeldung von letzter Stunde lösen können, indem wir unseren Standort von Frankfurt auf Irland verändert haben und somit eine Skill ID eintragen konnte womit sich die Alexa console und aws kennen.
+Wir haben unsere Fehlermeldung von letzter Stunde lösen können, indem wir unseren Standort von Frankfurt auf Irland verändert haben und somit eine Skill-ID eintragen konnte womit sich die Alexa Console und AWS verbinden / verifizieren.
+
 ### Dienstag, 01.10.2019<a name="01.10"></a>
-Wir haben den AWS-Endpoint in die Alexa Console eintragen können. Es gibt jedoch in der Console die Möglichkeit den Code zu ändern. Dabei wird dann anscheinend die Verbindung zu AWS unterbrochen. Wir müssen uns weiterhin mit dem Code beschhäftigen um ihn zu verstehen und dann Antworten Alexa vorgeben. Das wird ein Projekt, mitdem wir uns in den nächsten Stunden und in den Herbstferien beschäftigen.
+Wir haben den AWS-Endpoint in die Alexa Console eintragen können. Es gibt jedoch in der Console die Möglichkeit den Code zu ändern. Dabei wird dann anscheinend die Verbindung zu AWS unterbrochen.
+Außerdem müssen wir uns weiterhin mit dem Code beschäftigen, um Strukturen zu verstehen und dann in der Zukunft auch Veränderungen in diesem vornehmen zu können. Dann werden wir auch Alexa Antworten vorgeben können. Das wird ein langfristige Hausaufgabe, mit der wir uns in den nächsten Stunden und in den Herbstferien beschäftigen werden.
+
 ### Mittwoch, 02.10.2019<a name="02.10"></a>
 Mit der Änderung unseres Code generators haben wir es geschafft. 
 https://s3.amazonaws.com/webappvui/skillcode/v2/index.html#
