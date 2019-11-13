@@ -193,25 +193,27 @@ Wir wollten eigentlich unseren Skill heute umfangreicher machen und Slots einfü
 Heute wollen wir unseren neuen Skill in AWS Lambda einfügen. Dabei müssen wir weder den Code aus dem JSON Editor in die Codesprache Node JavaScript "übersetzen" lassen und dann die Verbindungen über den Endpoint und die Skill-ID herstellen, wie wir es schon bei dem letzten Skill gemacht haben.
 
 ### Dienstag , 29.10.2019<a name="29.10"></a>
-Heute haben wir im Code bei AWS Lambda weitergearbeitet. Wir wissen noch nicht wie wir bei Node JavaScript die Antworten für unsere einzelnen Slots festlegen können. Für Zuhause nehmen wir uns vor nocheinmal zu recherchieren, um vielleicht so den Code besser zu verstehen und dann das Problem zu lösen.
+Heute haben wir im Code bei AWS Lambda weitergearbeitet. Wir wissen noch nicht wie wir bei Node JavaScript die Antworten für unsere einzelnen Slots festlegen können. Für Zuhause nehmen wir uns vor noch einmal zu recherchieren, um vielleicht so den Code besser zu verstehen und dann das Problem zu lösen.
 
 ### Freitag , 01.11.2019<a name="01.11"></a>
-Fertigstellen der Funktion für den Alexa Cafeteria Speiseplan Skill. Mithilfe von NodeJS auf dem Computer haben wir die Funktion zum Ablesen des Speiseplans auf der Stormarnschule Webseite fertig programmiert und sie funktioniert. Jetzt können wir von Montag bis Sonntag fragen,was es zu essen in der Cafeteria gibt.
+Zuhause haben wir die Funktion für den Alexa Cafeteria Speiseplan Skill fertiggestellt. Mithilfe von NodeJS auf dem Computer haben wir die Funktion zum Ablesen des Speiseplans auf der Stormarnschule Webseite fertig programmiert und sie funktioniert. Jetzt können wir von Montag bis Sonntag fragen, was es zu Essen in der Cafeteria gibt.
 Jetzt müssen wir nur in den nächsten Informatikstunden noch an dem HelpIntent arbeiten (?) und ob man den Skill auch an anderen Geräten testen kann.
 
-### Dienstag , 05.11.2019<a name="05.11"></a>
-Heute haben wir unsere Planung für die letzten paar Stunden bis zur Abgabe gemacht. Dabei haben wir uns Lösungsansätze überlegt/beschäftigt, damit Herr Buhl auf unsere Funktionen und Skills zugreifen kann. 
+### Dienstag, 05.11.2019<a name="05.11"></a>
+Heute haben wir unsere Planung für die letzten paar Stunden bis zur Abgabe gemacht. Dabei haben wir uns Lösungsansätze überlegt/beschäftigt, damit Herr Buhl auf unsere Funktionen und Skills zugreifen kann, da die Programme natürlich alle Passwort geschützt sind. Wir haben dann an dem Lehrercomputer im C1 unseren Account und die zugehörigen Passwörter gespeichert, damit wir bei der Abgabe nur Links und kleine Anmerkungen schicken müssen.
 
 ### Mittwoch, 06.11.2019<a name="06.11"></a>
-Eventuelle Möglichkeit den Alexa Skill über Amazon shopping app auf dein Handy zu laden und die App hat Alexa mit integriert. 
-https://www.youtube.com/watch?v=bBx91TJRx4k oder als Alternative mit der App reverse ausprobieren.
-Das Problem dabei ist, dass die Alexa Skills dafür veröffentlicht werden müssten, da wir Daten der Stormarnschule nutzen, sind wir hier ohne Zustimmung nicht berechtigt und haben uns aus Vorsicht vor Datenschutzverletzung dazu entschieden dies nicht vorzunehmen.
+Wir haben uns noch einmal damit beschäftigt, wie man den Skill auch im Alltag nutzen könnte und nicht nur über die Testfunktion in der Alexa Developer Console. Es besteht eventuell die Möglichkeit den Alexa Skill über die Amazon Shopping App auf unser Handy zu laden(die App hat Alexa integriert), indem man sich mit dem Amazon Account einlogt, mit dem wir auch die Developer Console benutzen. (Quelle: https://www.youtube.com/watch?v=bBx91TJRx4k) 
+Als eine Alternative könnte man auch die App reverse ausprobieren.
+Das Problem dabei ist, dass die Alexa Skills dafür veröffentlicht werden müssten. Da wir aber Daten der Stormarnschule nutzen, sind wir hier ohne Zustimmung nicht berechtigt diese Daten zu nutzen und haben uns aus Vorsicht vor Datenschutzverletzung dazu entschieden dies nicht zu machen.
+
 ### Donnerstag, 07.11.2019<a name="07.11"></a>
-Heute haben wir uns wieder mit unserem Kalender Alexa Skill beschäftigt. Der Klausuren handler haben wir einschließlich slots fertig gestellt. Jetzt fehlt nur noch die Fertigstellung des Ferien Handler und dann sind wir mit unserem zweiten Alexa Skill fertig. 
-Zuhause haben wir dann auch das Problem mit unserem Ferien Handler beseitigt und dann zusätzlich noch Kommentare in den Quelltext eingefügt um zu Kennzeichen wo Quelltext von anderen Programmieren steht. 
+Heute haben wir uns wieder mit unserem Kalender Alexa Skill beschäftigt. Der Klausuren handler haben wir einschließlich Slots fertig gestellt. Jetzt fehlt nur noch die Fertigstellung des Ferien Handler und dann sind wir mit unserem zweiten Alexa Skill fertig. 
+Zuhause haben wir dann auch das Problem mit unserem Ferien Handler beseitigt und haben noch zusätzlich Kommentare in den Quelltext eingefügt um zu kennzeichen, wo wir Quelltext von anderen Programmieren übernommen haben. 
+
 ## FAZIT
 Alexa Cafeteria Speiseplan :+1: 
-Der Alexa Cafeteria Speiseplan gibt den Speiseplan auf der stormarnschul webseite wieder. 
+Der Alexa Cafeteria Speiseplan gibt den Speiseplan auf der Stormarnschul Webseite wieder. 
 
 Kalender:
 Zeigt..an. 
