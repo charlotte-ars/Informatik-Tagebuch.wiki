@@ -93,8 +93,9 @@ Bevor wir mit dem Entwickeln eines eigenen Skills anfangen können, müssen wir 
 Recherche über Alexa Skill Kit:
 * Was wollen für eine Art Skill wollen wir machen?
   * Smart Home Skill -> Skill der mit einem Smart-Home Gerät verbunden ist.
-  * Flash Briefing -> Alexa informiert dich über neue Nachrichten. Mit dem Skill kann diese Funktion ausgeweitet werden.
-  * Video -> Man fragt Alexa z.B. nach einem Horrorfilm und Alexa schlägt welche vor.
+  * Flash Briefing Skill-> Alexa informiert dich über neue Nachrichten. Mit dem Skill kann diese Funktion ausgeweitet werden.
+  * Video Skill -> Man fragt Alexa z.B. nach einem Horrorfilm und Alexa schlägt welche vor.
+  * Custom Skill -> Man kann alleine entscheiden was für eine Art Skill man programmieren will. Gerade geeignet als Frage-Antwort Skill
 * Wie baut man einen Skill?
   * Man baucht einen Amazon Account.
   * Der Code kann in mehreren Programmiersprachen wie Python, Java oder C++ geschrieben werden und mit dem Editor Lambda ausgeführt werden.
@@ -105,16 +106,20 @@ Der nächste Schritt ist die Erstellung eines Amazon Developer Accounts. Dabei m
 Außerdem haben wir uns mit GitHub beschäftigt, ein Inhaltsverzeichnis eingefügt und somit auch den Stundenblog strukturiert. 
 
 ### Donnerstag, 22.08.2019<a name="22.08"></a>
-Tutorials zu Alexa developer console und angefangen diese anzuwenden
+Um einen Überblick über die verschiedenen Funktionen zu bekommen haben wir uns die Tutorials, die die Alexa Developer Console zu Verfügung gestellt hat, angeschaut und versucht diese anzuwenden.
 ***
 ![bild](https://user-images.githubusercontent.com/54102142/63764097-5c5a1c80-c8c6-11e9-9c1e-2f763ca3e9ec.png)
 ***
 
 ### Dienstag, 27.08.2019<a name="27.08"></a>
-Einfügen eines Bildes eines auf der GitHub Seite. Fortsetzen des Tutorials und gleichzeitig anwenden auf der developer console.
+Heute haben wir unser erstes Bild auf der GitHub Seite eingefügt und den Stundenblog vervollständigt. Außerdem haben wir uns weiter mit den Tutorials beschäftigt und diese gleichzeitig auf der Amazon Developer Console angewendet.
+
 ### Mittwoch, 28.08.2019<a name="28.08"></a>
-Weitergearbteitet an dem Tutorial skill PetMAtch. Zurechtfinden im Code und in der developer console. Erstellen von eigener Eigenschaften namens slot type im Code.
+Um uns mit der Developer Console vertraut zu machen haben wir den Skill aus dem Tutorial PetMach nachgebaut. So konnten wir uns, in dem daraus entstandenen Code (JSON Editor) zurechtfinden und Eigenschaften wie der Slot type verstehen und diese auch eigenständig anwenden (sowohl über die Funktion in der Developer Console als auch im Code).
+***
 ![image](https://user-images.githubusercontent.com/54102142/63846130-73167700-c98b-11e9-877f-fd490657d40c.png)
+***
+
 ### Donnerstag, 29.08.2019<a name="29.08"></a>
 Was könnte man Alexa fragen?
 * Geographie
