@@ -79,14 +79,14 @@ Es besteht die Möglichkeit eine Spracherkennung auf einem Rasperry Pi zu bauen 
 
 https://tutorials-raspberrypi.de/raspberry-pi-sprachsteuerung-selbst-bauen/
 
-Diese könnte man aber auch mit Alexa realisieren und einen eigenen Skill programmieren. Dabei bietet Alexa mehrere Hilfen, wie z.B. die Amazon Developer Console oder deren Amazon Web Services (AWS). 
+Diese könnte man aber auch mit Alexa realisieren und einen eigenen Skill programmieren. Dabei bietet Alexa mehrere Hilfen, wie z.B. die Alexa Developer Console oder deren Amazon Web Services (AWS). 
 
 https://developer.amazon.com/de-DE/alexa/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln
 
 Die Anwesenheitskontrolle würden wir simulieren, indem wir jedem Schüler einen individuellen NFC-chips oder QR-Codes zuweisen. Auf den NFC-Chips oder QR-Codes ist der Name des Schülers gespeichert. 
 
 ### Dienstag, 20.08.2019<a name="20.08"></a>
-Wir haben uns nach weiteren Recherchen dazu entschieden, dass wir einen Alexa Skill bauen möchten. Zum einen, da wir das Thema rund um Spracherkennung sehr interessant finden. Zum anderen bietet Amazon eine benutzerfreundliche, übersichtliche Plattform (die Amazon Developer Console), die hoffentlich zur erfolgreichen Realisierung des Projektes beiträgt.
+Wir haben uns nach weiteren Recherchen dazu entschieden, dass wir einen Alexa Skill bauen möchten. Zum einen, da wir das Thema rund um Spracherkennung sehr interessant finden. Zum anderen bietet Amazon eine benutzerfreundliche, übersichtliche Plattform (die Alexa Developer Console), die hoffentlich zur erfolgreichen Realisierung des Projektes beiträgt.
 
 Bevor wir mit dem Entwickeln eines eigenen Skills anfangen können, müssen wir uns mit folgenden Fragen beschäftigen:
 
@@ -102,7 +102,7 @@ Recherche über Alexa Skill Kit:
   * Dieser Code kann dann Alexa beigebracht werden und abgefragt werden.
 
 ### Mittwoch, 21.08.2019<a name="21.08"></a>
-Der nächste Schritt ist die Erstellung eines Amazon Developer Accounts. Dabei mussten wir uns einen Amazon Account machen und haben somit jetzt Zugriff auf viele Amazon Services,unter anderem auch auf die Amazon Developer Console.
+Der nächste Schritt ist die Erstellung eines Alexa Developer Accounts. Dabei mussten wir uns einen Amazon Account machen und haben somit jetzt Zugriff auf viele Amazon Services,unter anderem auch auf die Alexa Developer Console.
 Außerdem haben wir uns mit GitHub beschäftigt, ein Inhaltsverzeichnis eingefügt und somit auch den Stundenblog strukturiert. 
 
 ### Donnerstag, 22.08.2019<a name="22.08"></a>
@@ -112,7 +112,7 @@ Um einen Überblick über die verschiedenen Funktionen zu bekommen haben wir uns
 ***
 
 ### Dienstag, 27.08.2019<a name="27.08"></a>
-Heute haben wir unser erstes Bild auf der GitHub Seite eingefügt und den Stundenblog vervollständigt. Außerdem haben wir uns weiter mit den Tutorials beschäftigt und diese gleichzeitig auf der Amazon Developer Console angewendet.
+Heute haben wir unser erstes Bild auf der GitHub Seite eingefügt und den Stundenblog vervollständigt. Außerdem haben wir uns weiter mit den Tutorials beschäftigt und diese gleichzeitig auf der Alexa Developer Console angewendet.
 
 ### Mittwoch, 28.08.2019<a name="28.08"></a>
 Um uns mit der Developer Console vertraut zu machen haben wir den Skill aus dem Tutorial PetMach nachgebaut. So konnten wir uns, in dem daraus entstandenen Code (JSON Editor) zurechtfinden und Eigenschaften wie der Slot type verstehen und diese auch eigenständig anwenden (sowohl über die Funktion in der Developer Console als auch im Code).
@@ -137,6 +137,7 @@ Um später einen eigenen Skill zu erstellen müssen wir uns mit der Frage besch�
   * Speiseplan der Cafeteria
   * Ferienzeiten
 
+Während der Arbeit mit der Alexa Developer Console ist uns aufgefallen, dass wir noch einen AWS-Account brauchen. 
 Recherche über die Ertsellung eines LAmbda Accounts. Möglichkeit zur Anmeldung ohne Kreditkartenhinterlegung?
 Planung der letzten beiden Schritte der Erstellung des Tutorial-Skills.
 * Code in AWS-Lamda zu einem Alexa kompatiblen Code umwandeln
