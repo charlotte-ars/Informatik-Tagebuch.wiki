@@ -154,22 +154,20 @@ Wenn wir dann den Account haben müssen wir unseren Code aus dem Jason Editor au
 
 ### Dienstag, 10.09.2019<a name="10.09"></a>
 Erstellen eines Lambda Accounts?!
+
 ### Mittwoch, 11.09.2019<a name="11.09"></a>
 ![image](https://user-images.githubusercontent.com/54102142/64688480-b6450f80-d48c-11e9-90a9-8ee7a3909ade.png)
 ![image](https://user-images.githubusercontent.com/54102142/64688648-18057980-d48d-11e9-9557-5236b8de25c7.png)
 An diesem Punkt scheitert es im Moment!!! Problemlösung wird aufs Wochenende verschoben 
+
 ### Donnerstag, 12.09.2019<a name="12.09"></a>
 
-### Dienstag, 17.09.2019<a name="17.09"></a>
-Auf Studienfahrt
-### Mittwoch, 18.09.2019<a name="18.09"></a>
-Studienfahrt
-### Donnerstag, 19.09.2019<a name="19.09"></a>
-Studienfahrt
 ### Dienstag, 24.09.2019<a name="24.09"></a>
 Nach der Studienfahrt haben wir heute an AWS Lambda weitergearbeitet. Wir haben alle Daten eingegeben und den Account fertig erstellt und verifiziert. Nun muss der Account nur noch freigeschalten werden. Dies kann laut der Internetseite bis zu 24 Stunden dauern. Wenn das stimmt, können  wir in der nächsten Stunde morgen das erste Mal unseren Code, in die für Alexa verständliche Sprache, umwandeln.
+
 ### Mittwoch, 25.09.2019<a name="25.09"></a>
-Heute haben wir das erste Mal uns aktiv mit der Funktion von AWS-Lambda beschäftigt. Wir haben eine AWS-Funktion erstellt, mit der es uns möglich war den Code für Alexa verständlich zu machen. In unseren Recherchen über den Alexa Skill, wurde oft der Blueprint code [...] genutzt. Dieser war für uns nicht verfügbar. Aus diesem Grund haben wir einen Serverlessfunktion benutzt. Das AWS-Lambda dient als API (Schnittstelle), die über einen Endpoint mit der Alexa Developer Console verknüpft wird. Am Ende der Stunde wurde der Endpoint jedoch nicht erkannt und uns wurde eine Fehlermeldung angezeigt.
+Heute haben wir das erste Mal uns aktiv mit der Funktion von AWS-Lambda beschäftigt. Wir haben eine AWS-Funktion erstellt, mit der es uns möglich war den Code für Alexa verständlich zu machen. In unseren Recherchen über den Alexa Skill, wurde oft der Blueprint code [...] genutzt. Dieser war für uns nicht verfügbar. Aus diesem Grund haben wir das Serverloses App-Repository durchsucht und dann den alexa-skills-kit-nodejs-factskill benutzt. Dieser wurde bereitgestellt von Alexa Skills Kit. Das AWS-Lambda dient als API (Schnittstelle), die über einen Endpoint mit der Alexa Developer Console verknüpft wird. Am Ende der Stunde wurde der Endpoint jedoch nicht erkannt und uns wurde eine Fehlermeldung angezeigt.
+
 ### Donnerstag, 26.09.2019<a name="26.09"></a>
 Wir haben unsere Fehlermeldung von letzter Stunde lösen können, indem wir unseren Standort von Frankfurt auf Irland verändert haben und somit eine Skill ID eintragen konnte womit sich die Alexa console und aws kennen.
 ### Dienstag, 01.10.2019<a name="01.10"></a>
