@@ -121,16 +121,21 @@ Um uns mit der Developer Console vertraut zu machen haben wir den Skill aus dem 
 ***
 
 ### Donnerstag, 29.08.2019<a name="29.08"></a>
-Was könnte man Alexa fragen?
+Um später einen eigenen Skill zu erstellen müssen wir uns mit der Frage beschäftigen, was wir Alexa fragen wollen, oder was unser Alexa Skill können soll:
+
 * Geographie
-  * **Etwas über eine Stadt z.B. Hamburg**
+  * Etwas über eine Stadt z.B. Hamburg
   * Eine Tatsache über mehrere Städte oder Länder (Hauptstädte, Straßen...)
 * Gastronomie
   * Speisekarte abfragen
   * Preise abfragen
 * Tiere etc
   * Welches Tier passt zu mir?
-* Stundenplan - Umsetzung möglich?
+* Schule
+  * Stundenplan
+  * Klausurtermine 
+  * Speiseplan der Cafeteria
+  * Ferienzeiten
 
 Recherche über die Ertsellung eines LAmbda Accounts. Möglichkeit zur Anmeldung ohne Kreditkartenhinterlegung?
 Planung der letzten beiden Schritte der Erstellung des Tutorial-Skills.
