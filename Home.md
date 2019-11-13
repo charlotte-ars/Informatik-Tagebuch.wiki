@@ -145,15 +145,12 @@ Die letzten beiden Schritte sind:
 
 ***
 ## September<a name="2"></a>
+
 ### Dienstag, 03.09.2019<a name="03.09"></a>
-Informatik-Unterricht ist ausgefallen.
-Zuhause weitere Recherche durchgeführt. Als Hilfestellung  ein Tutorial aus youtube. Dies versuche ich genau nachzuspielen aber dafür brauche ich einen Lambda Account. Erstellung eines Lambda Accounts nächste Informatik stunde. Dafür habe ich Die Schritte nach dem Erstellen des Lambda Accounts herausgearbeitet. Und man benötigt keine Kreditkartenhinterlegung zur Anmeldung.
-Den Skillinator wird genutzt um den Code aus dem Jason Editor in den Interactions MOdel Code für Lambda zu übersetzen. 
+Die Informatik-Stunde ist zwar ausgefallen, aber wir haben Zuhause weiter recherchiert. Als Hilfestellung diente uns ein weiteres YouTube Tutorial. Dies haben wir versuche so genau wie möglich nachzuspielen. Aber auch hier brauche wir einen AWS-Account. In der nächsten Unterrichtsstunde wollen wir uns gemeinsam einen Account erstellen. Bei AWS benötigen wir die Funktion Lambda. Das ist ein serverloser Datenverarbeitungsservice, der dann für Alexa den Code verarbeitet. 
+Wenn wir dann den Account haben müssen wir unseren Code aus dem Jason Editor auf der Webside https://skillinator.io/ in die für Lambda verständliche Codesprache JavaScript (Interactions Model Code) übersetzten.
+
 [https://www.youtube.com/watch?v=p9vC7Pt-Yno](https://www.youtube.com/watch?v=p9vC7Pt-Yno)
-### Mittwoch, 04.09.2019<a name="04.09"></a>
-Informatik-Unterricht ist ausgefallen.
-### Donnerstag, 05.09.2019<a name="04.09"></a>
-Informatik-Unterricht ist ausgefallen.
 
 ### Dienstag, 10.09.2019<a name="10.09"></a>
 Erstellen eines Lambda Accounts?!
