@@ -250,7 +250,7 @@ https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-s
 https://aws.amazon.com/de/lambda/pricing/
 https://developer.amazon.com/de/docs/devconsole/build-your-skill.html
 https://www.codecademy.com/learn/learn-alexa/modules/learn-alexa-skills-kit
-https://developer.amazon.com/de/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln !!!!!!
+https://developer.amazon.com/de/alexa-skills-kit/tutorials/den-ersten-alexa-skill-entwickeln 
 https://entwickler.de/online/iot/alexa-skill-579756370.html 
 
 https://youtu.be/BB3wwxgqPOU 
