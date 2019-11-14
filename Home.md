@@ -184,7 +184,13 @@ Mit der Änderung unseres Code Generators haben wir es geschafft. Nun haben wir 
 https://s3.amazonaws.com/webappvui/skillcode/v2/index.html#
 
 ### Herbstferien 
-Durch die Änderung des Generators können wir in den Herbstferien problemlos mit unserem Skill weitermachen. Wir können jetzt Skills erstellen und mit AWS Lambda verbinden und so Frage und Antworten programmieren. Parallel haben wir uns nach einer Funktion informiert, die den Speiseplan auf der Stormarnschulen Webseite abliest. Wir nehmen uns vor zu Hause an so einer Funktion zu arbeiten, die in Nodejs geschrieben wird. In der Schule arbeiten wir an unseren Antworten des Skills weiter.
+Durch die Änderung des Generators können wir in den Herbstferien problemlos mit unserem Skill weitermachen. Wir können jetzt Skills erstellen und mit AWS Lambda verbinden und so Frage und Antworten programmieren. Im Code konnten wir den Begrüßungssatz und den Hilfe- und Stopfunktion durch einen eigens gewählten Satz verändern. 
+
+Parallel haben wir uns nach einer Funktion informiert, die den Speiseplan auf der Stormarnschulen Webseite abliest. Wir nehmen uns vor zu Hause an so einer Funktion zu arbeiten, die in Nodejs geschrieben wird. Anders als bei unserem Kalender-Skill brauchen wir dafür eine Funktion, die auf eine Internetseite zugreift und uns bestimmte Textabschnitte des Speiseplans der Stormarnschule herausgibt.
+
+(Quelle: https://www.twilio.com/blog/2017/08/http-requests-in-node-js.html)
+
+In der Schule werden wir aber an unserem Kalender Skill weiterarbeiten und Zuhause uns mehr mit dem Ablesen von einer Webseite beschäftigen.
 
 ### Dienstag, 22.10.2019<a name="22.10"></a>
 Durch Computerkomplikationen konnten wir heute verspätet anfangen. Der Computer am dem wir arbeiten hatte keine Internetverbindung. Dieses Problem konnte nur durch das Herunterfahren gelöst werden. Wir haben uns über den Fortschritt in den Ferien gegenseitig informiert und dann die Basics, die unsere Skill schon kann, durch die Testfunktion in der Alexa Developer Console ausprobiert.
@@ -200,37 +206,27 @@ Heute haben wir im Code bei AWS Lambda weitergearbeitet. Wir wissen noch nicht w
 
 ### Freitag , 01.11.2019<a name="01.11"></a>
 Zuhause haben wir die Funktion für den Alexa Cafeteria Speiseplan Skill fertiggestellt. Mithilfe von NodeJS auf dem Computer haben wir die Funktion zum Ablesen des Speiseplans auf der Stormarnschule Webseite fertig programmiert und sie funktioniert. Jetzt können wir von Montag bis Sonntag fragen, was es zu Essen in der Cafeteria gibt.
-Jetzt müssen wir nur in den nächsten Informatikstunden noch an dem HelpIntent arbeiten (?) und ob man den Skill auch an anderen Geräten testen kann.
+Jetzt müssen wir nur in den nächsten Informatikstunden noch versuchen den HelpIntent zu reparieren und schauen, ob man den Skill auch an anderen Geräten testen kann.
 
 ### Dienstag, 05.11.2019<a name="05.11"></a>
 Heute haben wir unsere Planung für die letzten paar Stunden bis zur Abgabe gemacht. Dabei haben wir uns Lösungsansätze überlegt/beschäftigt, damit Herr Buhl auf unsere Funktionen und Skills zugreifen kann, da die Programme natürlich alle Passwort geschützt sind. Wir haben dann an dem Lehrercomputer im C1 unseren Account und die zugehörigen Passwörter gespeichert, damit wir bei der Abgabe nur Links und kleine Anmerkungen schicken müssen.
 
 ### Mittwoch, 06.11.2019<a name="06.11"></a>
-Wir haben uns noch einmal damit beschäftigt, wie man den Skill auch im Alltag nutzen könnte und nicht nur über die Testfunktion in der Alexa Developer Console. Es besteht eventuell die Möglichkeit den Alexa Skill über die Amazon Shopping App auf unser Handy zu laden(die App hat Alexa integriert), indem man sich mit dem Amazon Account einlogt, mit dem wir auch die Developer Console benutzen. (Quelle: https://www.youtube.com/watch?v=bBx91TJRx4k) 
+Wir haben uns noch einmal damit beschäftigt, wie man den Skill auch im Alltag nutzen könnte und nicht nur über die Testfunktion in der Alexa Developer Console. Es besteht eventuell die Möglichkeit den Alexa Skill über die Amazon Shopping App auf unser Handy zu laden(die App hat Alexa integriert), indem man sich mit dem Amazon Account einloggt, mit dem wir auch die Developer Console benutzen. (Quelle: https://www.youtube.com/watch?v=bBx91TJRx4k) 
 Als eine Alternative könnte man auch die App reverse ausprobieren.
 Das Problem dabei ist, dass die Alexa Skills dafür veröffentlicht werden müssten. Da wir aber Daten der Stormarnschule nutzen, sind wir hier ohne Zustimmung nicht berechtigt diese Daten zu nutzen und haben uns aus Vorsicht vor Datenschutzverletzung dazu entschieden dies nicht zu machen.
 
 ### Donnerstag, 07.11.2019<a name="07.11"></a>
-Heute haben wir uns wieder mit unserem Kalender Alexa Skill beschäftigt. Der Klausuren handler haben wir einschließlich Slots fertig gestellt. Jetzt fehlt nur noch die Fertigstellung des Ferien Handler und dann sind wir mit unserem zweiten Alexa Skill fertig. 
+Heute haben wir uns wieder mit unserem Kalender Alexa Skill beschäftigt. Der Klausuren Handler haben wir einschließlich Slots fertig gestellt. Jetzt fehlt nur noch die Fertigstellung des Ferien Handler und dann sind wir mit unserem zweiten Alexa Skill fertig. 
 Zuhause haben wir dann auch das Problem mit unserem Ferien Handler beseitigt und haben noch zusätzlich Kommentare in den Quelltext eingefügt um zu kennzeichen, wo wir Quelltext von anderen Programmieren übernommen haben. 
 
 ## FAZIT
 Alexa Cafeteria Speiseplan :+1: 
 Der Alexa Cafeteria Speiseplan gibt den Speiseplan auf der Stormarnschul Webseite wieder. 
-
+Nicht geschafft Help intent bei Speise plan zu korregieren
 Kalender:
 Zeigt..an. 
 
-## Gedankenstützen
-
-<details>
-<summary> To Do </summary> 
- Alexa App, Alexa Develop Mangager, Lambda, Tutorials,
- Git Hub in Ordnung bringen, Texte schreiben, Bilder einfügen
- Tutorial durcharbeiten
- Ideenfinden
-
- </details>  <hr>
 <details>
 <summary> Webseiten </summary> 
 
