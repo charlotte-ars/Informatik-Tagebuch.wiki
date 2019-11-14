@@ -35,6 +35,7 @@
 
   * [01.10.2019](#01.10)
   * [02.10.2019](#02.10)
+  * [Herbstferien](#Herbst)
   * [22.10.2019](#22.10)
   * [23.10.2019](#23.10)
   * [24.10.2019](#24.10)
@@ -181,7 +182,7 @@ Mit der Änderung unseres Code Generators haben wir es geschafft. Nun haben wir 
 
 https://s3.amazonaws.com/webappvui/skillcode/v2/index.html#
 
-### Herbstferien 
+### Herbstferien <a name="Herbst"></a>
 Durch die Änderung des Generators können wir in den Herbstferien problemlos mit unserem Skill weitermachen. Wir können jetzt Skills erstellen und mit AWS Lambda verbinden und so Frage und Antworten programmieren. Im Code konnten wir den Begrüßungssatz und den Hilfe- und Stopfunktion durch einen eigens gewählten Satz verändern. 
 
 Parallel haben wir uns nach einer Funktion informiert, die den Speiseplan auf der Stormarnschulen Webseite abliest. Wir nehmen uns vor zu Hause an so einer Funktion zu arbeiten, die in Nodejs geschrieben wird. Anders als bei unserem Kalender-Skill brauchen wir dafür eine Funktion, die auf eine Internetseite zugreift und uns bestimmte Textabschnitte des Speiseplans der Stormarnschule herausgibt.
