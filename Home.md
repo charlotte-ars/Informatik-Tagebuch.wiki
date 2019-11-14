@@ -183,6 +183,17 @@ Durch die Änderung des Generators können wir in den Herbstferien problemlos mi
 
 Parallel haben wir uns nach einer Funktion informiert, die den Speiseplan auf der Stormarnschulen Webseite abliest. Wir nehmen uns vor zu Hause an so einer Funktion zu arbeiten, die in Nodejs geschrieben wird. Anders als bei unserem Kalender-Skill brauchen wir dafür eine Funktion, die auf eine Internetseite zugreift und uns bestimmte Textabschnitte des Speiseplans der Stormarnschule herausgibt.
 
+Zum Programmieren des Codes zum Ablesen der Stormarnschul-Webseite:
+1. http request
+2. Node JS herunterladen
+3. Alexa Lambda Funktion herunterladen und im Node JS Ordner anbinden
+4. Am Computer mit der Funktion weiterarbeiten
+5. Herunterladen vom Node HTML Parser Modul
+6. Einbinden des http requests und HTML Parser Modul in unsere Funktion
+7. Bearbeiten des Essen Handlers und den Slots (if; else)
+8. Das Ablesen der Webseite und HTML Datenbeschaffung als extra Funktion unter leseSpeiseplan definieren
+9. Ausprobieren der Funktion und weitere Veränderungen und Recherchen vornehmen, wenn der Skill nicht funktioniert
+
 (Quelle: https://www.twilio.com/blog/2017/08/http-requests-in-node-js.html)
 
 In der Schule werden wir aber an unserem Kalender Skill weiterarbeiten und Zuhause uns mehr mit dem Ablesen von einer Webseite beschäftigen.
@@ -217,12 +228,17 @@ Zuhause haben wir dann auch das Problem mit unserem Ferien Handler beseitigt und
 ### Dienstag, 11.11.2019<a name="11.11"></a> 
 
 ### Donnerstag, 14.11.2019<a name="14.11"></a>
+In unserer aller letzten Informatik Stunde bevor wir unser Projekt abgeben müssen haben wir letzte Korrekturen vorgenommen und unsere Alexa Skills zum letzten Mal getestet.
+
 ## FAZIT
-Alexa Cafeteria Speiseplan :+1: 
-Der Alexa Cafeteria Speiseplan gibt den Speiseplan auf der Stormarnschul Webseite wieder. 
-Nicht geschafft Help intent bei Speise plan zu korregieren
-Kalender:
-Zeigt..an. 
+
+Alexa Cafeteria Speiseplan 🥇 
+
+Der Alexa Cafeteria Speiseplan mit dem Invocation Name stormarn speise ist unser fertiger Alexa Skill. Mithilfe von einer Spracherkennungssoftware von Amazon kann man Alexa nach dem Speiseplan der Cafeteria von Montag bis Sonntag fragen.
+
+Kalender:+1:
+
+Neben dem Alexa Cafeteria Speiseplan konnten wir parallel auch unseren zweiten Alexa Skill namens Kalender fertigstellen. Dem "schul kalender" kann man nach den Klausurenterminen und Ferienzeiten fragen. 
 
 <details>
 <summary> Webseiten </summary> 
