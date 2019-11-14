@@ -50,9 +50,7 @@
   * [06.11.2019](#06.11)
   * [07.11.2019](#07.11)
   * [12.11.2019](#12.11)
-  * [13.11.2019](#13.11)
   * [14.11.2019](#14.11)
-  * [15.11.2019](#15.11)
  </details>  <hr>
 
 ## August<a name="1"></a>
@@ -215,8 +213,10 @@ Das Problem dabei ist, dass die Alexa Skills dafür veröffentlicht werden müss
 
 ### Donnerstag, 07.11.2019<a name="07.11"></a>
 Heute haben wir uns wieder mit unserem Kalender Alexa Skill beschäftigt. Der Klausuren Handler haben wir einschließlich Slots fertig gestellt. Jetzt fehlt nur noch die Fertigstellung des Ferien Handler und dann sind wir mit unserem zweiten Alexa Skill fertig. 
-Zuhause haben wir dann auch das Problem mit unserem Ferien Handler beseitigt und haben noch zusätzlich Kommentare in den Quelltext eingefügt um zu kennzeichen, wo wir Quelltext von anderen Programmieren übernommen haben. 
+Zuhause haben wir dann auch das Problem mit unserem Ferien Handler beseitigt und haben noch zusätzlich Kommentare in den Quelltext eingefügt um zu kennzeichen, wo wir Quelltext von anderen Programmieren übernommen haben.
+### Dienstag, 11.11.2019<a name="11.11"></a> 
 
+### Donnerstag, 14.11.2019<a name="14.11"></a>
 ## FAZIT
 Alexa Cafeteria Speiseplan :+1: 
 Der Alexa Cafeteria Speiseplan gibt den Speiseplan auf der Stormarnschul Webseite wieder. 
