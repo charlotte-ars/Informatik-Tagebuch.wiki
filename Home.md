@@ -47,6 +47,7 @@
   * [05.11.2019](#05.11)
   * [06.11.2019](#06.11)
   * [07.11.2019](#07.11)
+  * [11.11.2019](#11.11)
   * [12.11.2019](#12.11)
   * [14.11.2019](#14.11)
  </details>  <hr>
@@ -217,7 +218,9 @@ Das Problem dabei ist, dass die Alexa Skills dafür veröffentlicht werden müss
 ### Donnerstag, 07.11.2019<a name="07.11"></a>
 Heute haben wir uns wieder mit unserem Kalender Alexa Skill beschäftigt. Der Klausuren Handler haben wir einschließlich Slots fertig gestellt. Jetzt fehlt nur noch die Fertigstellung des Ferien Handler und dann sind wir mit unserem zweiten Alexa Skill fertig. 
 Zuhause haben wir dann auch das Problem mit unserem Ferien Handler beseitigt und haben noch zusätzlich Kommentare in den Quelltext eingefügt um zu kennzeichen, wo wir Quelltext von anderen Programmieren übernommen haben.
+
 ### Dienstag, 11.11.2019<a name="11.11"></a> 
+Jetzt geht es nur noch um die Fertigstellung unserer zwei Github Seiten. Im Unterricht und in den Tagen bis zur Abgabe, müssen wir die Seiten Korrektur lesen und kleine Veränderungen vornehmen.
 
 ### Donnerstag, 14.11.2019<a name="14.11"></a>
 In unserer aller letzten Informatik Stunde bevor wir unser Projekt abgeben müssen haben wir letzte Korrekturen vorgenommen und unsere Alexa Skills zum letzten Mal getestet.
