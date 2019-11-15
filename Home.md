@@ -20,9 +20,6 @@
 
   * [03.09.2019](#03.09)
   * [11.09.2019](#11.09)
-  * [17.09.2019](#17.09)
-  * [18.09.2019](#18.09)
-  * [19.09.2019](#19.09)
   * [24.09.2019](#24.09)
   * [25.09.2019](#25.09)
   * [26.09.2019](#26.09)
@@ -162,7 +159,8 @@ Heute haben wir das erste Mal uns aktiv mit der Funktion von AWS-Lambda beschäf
 
 ### Donnerstag, 26.09.2019<a name="26.09"></a>
 Wir haben unsere Fehlermeldung von letzter Stunde lösen können, indem wir unseren Standort von Frankfurt auf Irland verändert haben und somit eine Skill-ID eintragen konnte womit sich die Alexa Console und AWS verbinden / verifizieren.
-
+***
+## Oktober<a name="3"></a>
 ### Dienstag, 01.10.2019<a name="01.10"></a>
 Wir haben den AWS-Endpoint in die Alexa Console eintragen können. Es gibt jedoch in der Console die Möglichkeit den Code zu ändern. Dabei wird dann anscheinend die Verbindung zu AWS unterbrochen.
 Außerdem müssen wir uns weiterhin mit dem Code beschäftigen, um Strukturen zu verstehen und dann in der Zukunft auch Veränderungen in diesem vornehmen zu können. Dann werden wir auch Alexa Antworten vorgeben können. Das wird ein langfristige Hausaufgabe, mit der wir uns in den nächsten Stunden und in den Herbstferien beschäftigen werden.
@@ -202,7 +200,8 @@ Heute wollen wir unseren neuen Skill in AWS Lambda einfügen. Dabei müssen wir 
 
 ### Dienstag , 29.10.2019<a name="29.10"></a>
 Heute haben wir im Code bei AWS Lambda weitergearbeitet. Wir wissen noch nicht wie wir bei Node JavaScript die Antworten für unsere einzelnen Slots festlegen können. Für Zuhause nehmen wir uns vor noch einmal zu recherchieren, um vielleicht so den Code besser zu verstehen und dann das Problem zu lösen.
-
+***
+## November<a name="3"></a>
 ### Freitag , 01.11.2019<a name="01.11"></a>
 Zuhause haben wir die Funktion für den Alexa Cafeteria Speiseplan Skill fertiggestellt. Mithilfe von NodeJS auf dem Computer haben wir die Funktion zum Ablesen des Speiseplans auf der Stormarnschule Webseite fertig programmiert und sie funktioniert. Jetzt können wir von Montag bis Sonntag fragen, was es zu Essen in der Cafeteria gibt.
 Jetzt müssen wir nur in den nächsten Informatikstunden noch versuchen den HelpIntent zu reparieren und schauen, ob man den Skill auch an anderen Geräten testen kann.
@@ -224,7 +223,7 @@ Jetzt geht es nur noch um die Fertigstellung unserer zwei Github Seiten. Im Unte
 
 ### Donnerstag, 14.11.2019<a name="14.11"></a>
 In unserer aller letzten Informatik Stunde bevor wir unser Projekt abgeben müssen haben wir letzte Korrekturen vorgenommen und unsere Alexa Skills zum letzten Mal getestet.
-
+***
 ## FAZIT
 
 Alexa Cafeteria Speiseplan 🥇 
