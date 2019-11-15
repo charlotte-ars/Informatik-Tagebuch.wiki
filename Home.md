@@ -19,9 +19,7 @@
 <summary> September </summary> 
 
   * [03.09.2019](#03.09)
-  * [10.09.2019](#10.09)
   * [11.09.2019](#11.09)
-  * [12.09.2019](#12.09)
   * [17.09.2019](#17.09)
   * [18.09.2019](#18.09)
   * [19.09.2019](#19.09)
@@ -147,9 +145,6 @@ Wenn wir dann den Account haben müssen wir unseren Code aus dem Jason Editor au
 
 [https://www.youtube.com/watch?v=p9vC7Pt-Yno](https://www.youtube.com/watch?v=p9vC7Pt-Yno)
 
-### Dienstag, 10.09.2019<a name="10.09"></a>
-Erstellen eines Lambda Accounts?!
-
 ### Mittwoch, 11.09.2019<a name="11.09"></a>
 ***
 ![image](https://user-images.githubusercontent.com/54102142/64688480-b6450f80-d48c-11e9-90a9-8ee7a3909ade.png)
@@ -157,8 +152,6 @@ Erstellen eines Lambda Accounts?!
 ![image](https://user-images.githubusercontent.com/54102142/64688648-18057980-d48d-11e9-9557-5236b8de25c7.png)
 ***
 An diesem Punkt scheitert wir im Moment!!! Wir versuchen das Problem am Wochenende oder in der nächsten Stunde zu lösen.
-
-### Donnerstag, 12.09.2019<a name="12.09"></a>
 
 ### Dienstag, 24.09.2019<a name="24.09"></a>
 Nach der Studienfahrt haben wir heute an AWS Lambda weitergearbeitet. Wir haben alle Daten eingegeben und den Account fertig erstellt und verifiziert. Nun muss der Account nur noch freigeschalten werden. Dies kann laut der Internetseite bis zu 24 Stunden dauern. Wenn das stimmt, können  wir in der nächsten Stunde morgen das erste Mal unseren Code, in die für Alexa verständliche Sprache, umwandeln.
