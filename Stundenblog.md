@@ -14,3 +14,8 @@
   
  </details>  <hr>
 
+### Mittwoch, 04.12.2019<a name="04.12"></a>
+
+Heute haben wir überlegt was für ein Projekt wir als nächstes machen möchten. Eine Idee von unserem ersten Brainstorming ist uns in Errinnerung geblieben. Wir hätten Lust ein ganz neues und anderes Projekt anzufangen. Dabei haben wir uns überlegt eine Anwesenheitskontrolle zu simulieren. Im genaueren möchten wir QR-Codes,wo die Namen der Schüler stehen nutzen und diese mit einem Lesegerät ablesen und auf einer Webseite darsdtellen,wer anwesend und wer nicht anwesend ist.
+
+
