@@ -31,5 +31,6 @@ Wir brauchen:
 Plan B:
 * eigene App erstellen und so Daten übertragen und verarbeiten: Android Studios
 
-Quellen der Recherche:
+## Quellen der Recherche:
+
 https://administrator.de/forum/qr-code-scannen-ergebnis-html-formular-weiter-verarbeiten-274827.html
