@@ -22,7 +22,7 @@ Heute haben wir überlegt, was für ein Projekt wir als nächstes machen möchte
 
 Auf Isurfstormarn bietet die Möglichkeit eine Webseite zu hosten. Unter den Dateien gibt es unter Homepage die index.html wo die Inhalte der Webseite stehen. Mit herunterladen der index.html kann man im Code Veränderungen vornehmen und mit HTML und CSS die Webseite zu gestalten.
 
-Wir haben weitere Recherchen und Überlegungen über unser neues Projekt angestellt. Um unsere Idee einer Anwesenheitskontrolle zu realisieren brauchen wir eine App die die QR-Codes abliest. Als nächstes müssen die Daten der App der Namen auf eine Datenbank übertragen werden, von wo wir jederzeit die Daten abrufen können und auf unsere Webseite bildlich darstellen können. Jetzt müssen wir nur noch klären ob es möglich ist die Daten der App auf eine Datenbank zu übertragen und wie unsere Webseite die Daten aus der Datenbank holen kann.
+Wir haben weitere Recherchen und Überlegungen über unser neues Projekt angestellt. Um unsere Idee einer Anwesenheitskontrolle zu realisieren brauchen wir eine App die die QR-Codes abliest. Als nächstes müssen die Daten der App (die Namen) auf eine Datenbank übertragen werden, von wo aus wir jederzeit die Daten abrufen können und auf unsere Webseite bildlich darstellen können. Jetzt müssen wir nur noch klären ob es möglich ist die Daten der App auf eine Datenbank zu übertragen und wie unsere Webseite die Daten aus der Datenbank holen kann.
 
 Wir brauchen:
 * Datenbank
@@ -34,3 +34,14 @@ Plan B:
 ## Quellen der Recherche:
 
 https://administrator.de/forum/qr-code-scannen-ergebnis-html-formular-weiter-verarbeiten-274827.html
+
+
+### Samstag, 07.12.2019<a name="07.12"></a>
+
+Bei weiteren Recherchen haben wir herausgefunden, dass wir für die Datenbank mindestens einen Webserver benötigen, an dem die Datenbank hängt. Dieser könnte genutzt werden, um über HTTP die Daten zu schreiben und zu lesen. Für die Darstellung der Anwesenheit brauchen wir zudem eine Webseite, bei der wir mit beispielsweise mit Javascript die Daten vom Datenserver ermitteln können. Isurf eignet sich hierfür nicht, da hier Javascript geblockt wird. Da wir selbst keinen Zugang zu einer Hosting Firma haben und uns ein Webserver Geld kosten würde haben wir uns gegen diese Idee entschieden.
+
+Deshalb würde ich zu Plan B zurückkehren eine App zu bauen als ganz neues Projekt und unabhängig von der Anwesenheitskontrolle. Wir haben beide noch nie eine App gebaut und hätten Lust uns an ein ganz neues Projekt zu wagen.
+
+Ideen für die App:
+* Memory
+
