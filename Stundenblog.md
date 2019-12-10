@@ -46,6 +46,26 @@ Ideen für die App:
 * Memory
 
 
-### Dienstag, 09.12.2019<a name="09.12"></a>
+### Dienstag, 10.12.2019<a name="10.12"></a>
 
-Heute haben wir Andriod Studios auf unseren Rechner heruntergeladen. Als nächstes wollen wir uns mit dem Programm auseinandersetzen und kennenlernen, um dann ein eigenes Projekt zu starten.
+Heute haben wir Andriod Studios auf unseren Rechner heruntergeladen. Als nächstes wollen wir uns mit dem Programm auseinandersetzen und kennenlernen, um dann ein eigenes Projekt zu starten. 
+
+
+### Mittwoch, 11.12.2019<a name="11.12"></a>
+
+
+
+### Donnerstag, 12.12.2019<a name="12.12"></a>
+
+### Dienstag, 17.12.2019<a name="17.12"></a>
+
+### Mittwoch, 18.12.2019<a name="18.12"></a>
+
+### Donnerstag, 19.12.2019<a name="19.12"></a>
+
+
+
+## Quellen
+
+* https://scotch.io/tutorials/how-to-build-a-memory-matching-game-in-javascript 
+* https://www.instructables.com/id/How-To-Create-An-Android-App-With-Android-Studio/
