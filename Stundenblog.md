@@ -45,3 +45,7 @@ Deshalb würde ich zu Plan B zurückkehren eine App zu bauen als ganz neues Proj
 Ideen für die App:
 * Memory
 
+
+### Dienstag, 09.12.2019<a name="09.12"></a>
+
+Heute haben wir Andriod Studios auf unseren Rechner heruntergeladen. Als nächstes wollen wir uns mit dem Programm auseinandersetzen und kennenlernen, um dann ein eigenes Projekt zu starten.
