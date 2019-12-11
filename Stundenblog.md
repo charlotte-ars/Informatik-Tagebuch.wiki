@@ -53,7 +53,7 @@ Heute haben wir Andriod Studios auf unseren Rechner heruntergeladen. Als nächst
 
 ### Mittwoch, 11.12.2019<a name="11.12"></a>
 
-
+Wir haben unser erstes Projekt erstellt und angefangen uns einzuarbeiten. Da wie leider Internetschwierigkeiten hatten, waren wir ein wenig eingeschränkt.
 
 ### Donnerstag, 12.12.2019<a name="12.12"></a>
 
