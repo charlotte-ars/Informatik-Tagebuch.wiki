@@ -57,6 +57,9 @@ Wir haben unser erstes Projekt erstellt und angefangen uns einzuarbeiten. Da wie
 
 ### Donnerstag, 12.12.2019<a name="12.12"></a>
 
+Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. Wodurch wir keine LAyouts oder Buttons in den Simulator einbinden können.
+
+
 ### Dienstag, 17.12.2019<a name="17.12"></a>
 
 ### Mittwoch, 18.12.2019<a name="18.12"></a>
@@ -69,3 +72,4 @@ Wir haben unser erstes Projekt erstellt und angefangen uns einzuarbeiten. Da wie
 
 * https://scotch.io/tutorials/how-to-build-a-memory-matching-game-in-javascript 
 * https://www.instructables.com/id/How-To-Create-An-Android-App-With-Android-Studio/
+* https://google-developer-training.github.io/android-developer-fundamentals-course-concepts/en/android-developer-fundamentals-course-concepts-en.pdf
