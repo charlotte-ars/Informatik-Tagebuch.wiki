@@ -57,7 +57,7 @@ Wir haben unser erstes Projekt erstellt und angefangen uns einzuarbeiten. Da wie
 
 ### Donnerstag, 12.12.2019<a name="12.12"></a>
 
-Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. Wodurch wir keine LAyouts oder Buttons in den Simulator einbinden können.
+Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. Wodurch wir keine Layouts oder Buttons in den Simulator einbinden können.
 
 
 ### Dienstag, 17.12.2019<a name="17.12"></a>
