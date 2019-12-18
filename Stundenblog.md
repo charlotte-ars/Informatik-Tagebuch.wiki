@@ -62,6 +62,9 @@ Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. 
 
 ### Dienstag, 17.12.2019<a name="17.12"></a>
 
+Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Andriod Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat die Andriod Studio perfekt funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
+
+
 ### Mittwoch, 18.12.2019<a name="18.12"></a>
 
 ### Donnerstag, 19.12.2019<a name="19.12"></a>
