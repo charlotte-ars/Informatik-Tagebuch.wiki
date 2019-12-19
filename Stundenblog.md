@@ -44,6 +44,7 @@ Deshalb würde ich zu Plan B zurückkehren eine App zu bauen als ganz neues Proj
 
 Ideen für die App:
 * Memory
+* To Do List
 
 
 ### Dienstag, 10.12.2019<a name="10.12"></a>
@@ -62,13 +63,16 @@ Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. 
 
 ### Dienstag, 17.12.2019<a name="17.12"></a>
 
-Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Andriod Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat die Andriod Studio perfekt funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
+(Stunde ausgefallen)
 
 
 ### Mittwoch, 18.12.2019<a name="18.12"></a>
 
+Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Andriod Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat die Andriod Studio perfekt funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
+
 ### Donnerstag, 19.12.2019<a name="19.12"></a>
 
+Wir probieren unterschiedliche Sachen aus, um das Programm Andriod Studio kennenzulernen, so wie ein Button und unterschiedliche Layouts einzufügen. Mit dem Ziel ein gutes Layout zu finden für eine To Do Liste.
 
 
 ## Quellen
@@ -76,3 +80,4 @@ Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es kön
 * https://scotch.io/tutorials/how-to-build-a-memory-matching-game-in-javascript 
 * https://www.instructables.com/id/How-To-Create-An-Android-App-With-Android-Studio/
 * https://google-developer-training.github.io/android-developer-fundamentals-course-concepts/en/android-developer-fundamentals-course-concepts-en.pdf
+* https://developer.android.com/studio/run
