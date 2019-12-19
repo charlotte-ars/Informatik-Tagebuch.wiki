@@ -54,11 +54,11 @@ Heute haben wir Andriod Studios auf unseren Rechner heruntergeladen. Als nächst
 
 ### Mittwoch, 11.12.2019<a name="11.12"></a>
 
-Wir haben unser erstes Projekt erstellt und angefangen uns einzuarbeiten. Da wie leider Internetschwierigkeiten hatten, waren wir ein wenig eingeschränkt.
+Wir haben unser erstes Projekt erstellt und angefangen uns einzuarbeiten. Da wir leider Internetschwierigkeiten hatten, waren wir ein wenig eingeschränkt.
 
 ### Donnerstag, 12.12.2019<a name="12.12"></a>
 
-Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. Wodurch wir keine Layouts oder Buttons in den Simulator einbinden können.
+Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. Wodurch wir keine Layouts oder Buttons in den Simulator einbinden können. (-> render problem) Im Internet gab es leider keine hilfreiche Informationen, um unser Problem schnell zu lösen.
 
 
 ### Dienstag, 17.12.2019<a name="17.12"></a>
@@ -68,11 +68,11 @@ Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. 
 
 ### Mittwoch, 18.12.2019<a name="18.12"></a>
 
-Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Andriod Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat die Andriod Studio perfekt funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
+Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Android Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat die Android Studio perfekt funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
 
 ### Donnerstag, 19.12.2019<a name="19.12"></a>
 
-Wir probieren unterschiedliche Sachen aus, um das Programm Andriod Studio kennenzulernen, so wie ein Button und unterschiedliche Layouts einzufügen. Mit dem Ziel ein gutes Layout zu finden für eine To Do Liste.
+Wir probieren unterschiedliche Sachen aus, um das Programm Android Studio kennenzulernen, so wie ein Button und unterschiedliche Layouts einzufügen. Mit dem Ziel ein gutes Layout zu finden für eine To Do Liste.
 
 
 ## Quellen
