@@ -14,6 +14,12 @@
   
  </details>  <hr>
 
+<details>
+<summary> Januar </summary> 
+
+ * [14.01.2020](#14.01) 
+ * [15.01.2020](#15.01) 
+ </details>  <hr>
 ### Mittwoch, 04.12.2019<a name="04.12"></a>
 
 Heute haben wir überlegt, was für ein Projekt wir als nächstes machen möchten. Eine Idee von unserem ersten Brainstorming ist uns in Erinnerung geblieben. Wir hätten Lust ein ganz neues und anderes Projekt anzufangen. Dabei haben wir uns überlegt eine Anwesenheitskontrolle zu simulieren. Im genaueren möchten wir QR-Codes,wo die Namen der Schüler stehen nutzen und diese mit einem Lesegerät ablesen und auf einer Webseite graphisch darstellen, wer anwesend und wer nicht anwesend ist.
@@ -74,6 +80,7 @@ Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es kön
 
 Wir probieren unterschiedliche Sachen aus, um das Programm Android Studio kennenzulernen, so wie ein Button und unterschiedliche Layouts einzufügen. Mit dem Ziel ein gutes Layout zu finden für eine To Do Liste.
 
+### Dienstag, 14.01.2020<a name="14.01"></a>
 
 ## Quellen
 
@@ -81,3 +88,4 @@ Wir probieren unterschiedliche Sachen aus, um das Programm Android Studio kennen
 * https://www.instructables.com/id/How-To-Create-An-Android-App-With-Android-Studio/
 * https://google-developer-training.github.io/android-developer-fundamentals-course-concepts/en/android-developer-fundamentals-course-concepts-en.pdf
 * https://developer.android.com/studio/run
+* https://www.heise.de/tipps-tricks/Android-ListView-fuer-Einsteiger-4264160.html#listview_androidstudio
