@@ -87,7 +87,7 @@ Wir probieren unterschiedliche Sachen aus, um das Programm Android Studio kennen
 In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es beim ersten herunterladen einen Fehler gab und wir z.B Button nicht im Layout modus auf den Bildschirm ziehen konnten. In der Stunde haben wir uns dann mit den ersten code abschnitten für eine ToDo Liste beschäftigt. Am Ende hatten wir dann Linien und konnten die ersten Items markieren.
 
 ### Mittwoch, 15.01.2020<a name="15.01"></a>
-
+https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
 ### Donnerstag, 16.01.2020<a name="16.01"></a>
 
 
