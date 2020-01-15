@@ -19,6 +19,8 @@
 
  * [14.01.2020](#14.01) 
  * [15.01.2020](#15.01) 
+ * [16.01.2020](#16.01) 
+ * [17.01.2020](#17.01) 
  </details>  <hr>
 
 ### Mittwoch, 04.12.2019<a name="04.12"></a>
@@ -82,6 +84,12 @@ Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es kön
 Wir probieren unterschiedliche Sachen aus, um das Programm Android Studio kennenzulernen, so wie ein Button und unterschiedliche Layouts einzufügen. Mit dem Ziel ein gutes Layout zu finden für eine To Do Liste.
 
 ### Dienstag, 14.01.2020<a name="14.01"></a>
+In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es beim ersten herunterladen einen Fehler gab und wir z.B Button nicht im Layout modus auf den Bildschirm ziehen konnten. In der Stunde haben wir uns dann mit den ersten code abschnitten für eine ToDo Liste beschäftigt. Am Ende hatten wir dann Linien und konnten die ersten Items markieren.
+
+### Mittwoch, 15.01.2020<a name="15.01"></a>
+
+### Donnerstag, 16.01.2020<a name="16.01"></a>
+
 
 ## Quellen
 
