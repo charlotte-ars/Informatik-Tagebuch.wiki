@@ -93,7 +93,7 @@ In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es b
 ### Mittwoch, 15.01.2020<a name="15.01"></a>
 https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
 ### Donnerstag, 16.01.2020<a name="16.01"></a>
-
+https://guides.codepath.com/android/Basic-Todo-App-Tutorial
 ### Mittwoch, 22.01.2020<a name="22.01"></a>
 ### Donnerstag, 23.01.2020<a name="23.01"></a>
 
