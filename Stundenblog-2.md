@@ -20,7 +20,11 @@
  * [14.01.2020](#14.01) 
  * [15.01.2020](#15.01) 
  * [16.01.2020](#16.01) 
- * [17.01.2020](#17.01) 
+ * [22.01.2020](#22.01) 
+ * [23.01.2020](#23.01) 
+ * [28.01.2020](#28.01) 
+ * [29.01.2020](#29.01) 
+ * [30.01.2020](#30.01) 
  </details>  <hr>
 
 ### Mittwoch, 04.12.2019<a name="04.12"></a>
@@ -90,7 +94,12 @@ In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es b
 https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
 ### Donnerstag, 16.01.2020<a name="16.01"></a>
 
+### Mittwoch, 22.01.2020<a name="22.01"></a>
+### Donnerstag, 23.01.2020<a name="23.01"></a>
 
+### Dienstag, 28.01.2019<a name="28.01"></a>
+### Mittwoch, 29.01.2020<a name="29.01"></a>
+### Donnerstag, 30.01.2020<a name="30.01"></a>
 ## Quellen
 
 * https://scotch.io/tutorials/how-to-build-a-memory-matching-game-in-javascript 
