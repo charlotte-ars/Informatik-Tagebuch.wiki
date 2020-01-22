@@ -95,6 +95,7 @@ https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
 ### Donnerstag, 16.01.2020<a name="16.01"></a>
 https://guides.codepath.com/android/Basic-Todo-App-Tutorial
 ### Mittwoch, 22.01.2020<a name="22.01"></a>
+weitere Recherche über die Erstellung einer ToDo Liste und erstellen eines Layouts. 
 ### Donnerstag, 23.01.2020<a name="23.01"></a>
 
 ### Dienstag, 28.01.2019<a name="28.01"></a>
