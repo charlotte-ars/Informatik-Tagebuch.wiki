@@ -117,3 +117,4 @@ Wir haben es geschafft eine Liste graphisch zu erstellen. Jetzt versuchen wir un
 * https://google-developer-training.github.io/android-developer-fundamentals-course-concepts/en/android-developer-fundamentals-course-concepts-en.pdf
 * https://developer.android.com/studio/run
 * https://www.heise.de/tipps-tricks/Android-ListView-fuer-Einsteiger-4264160.html#listview_androidstudio
+* http://dandroiddeveloper.github.io/list
