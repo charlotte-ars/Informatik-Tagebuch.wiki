@@ -109,6 +109,8 @@ weitere Recherche über die Erstellung einer ToDo Liste und erstellen eines Layo
 ### Donnerstag, 23.01.2020<a name="23.01"></a>
 Wir haben es geschafft eine Liste graphisch zu erstellen. Jetzt versuchen wir uns daran, dass wir Items hinzufügen und wieder löschen können.
 ### Dienstag, 28.01.2019<a name="28.01"></a>
+
+Wir haben mehrere Webseiten gefunden als Hilfestellung für unsere Liste. Sodass wir später Sachen zu unserer Liste hinzufügen und löschen können. Allerdings erschienen  mehrere Fehlermeldungen, die wir noch lösen müssen. 
 ### Mittwoch, 29.01.2020<a name="29.01"></a>
 ### Donnerstag, 30.01.2020<a name="30.01"></a>
 ## Quellen
