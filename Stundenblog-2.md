@@ -113,6 +113,7 @@ Wir haben es geschafft eine Liste graphisch zu erstellen. Jetzt versuchen wir un
 Wir haben mehrere Webseiten gefunden als Hilfestellung für unsere Liste. Sodass wir später Sachen zu unserer Liste hinzufügen und löschen können. Allerdings erschienen  mehrere Fehlermeldungen, die wir noch lösen müssen. 
 ### Mittwoch, 29.01.2020<a name="29.01"></a>
 ### Donnerstag, 30.01.2020<a name="30.01"></a>
+### Dienstag, 04.02.2019<a name="04.02"></a>
 ## Quellen
 
 * https://scotch.io/tutorials/how-to-build-a-memory-matching-game-in-javascript 
