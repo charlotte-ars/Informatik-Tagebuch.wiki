@@ -34,6 +34,8 @@
  * [03.02.2020](#03.02) 
  * [04.02.2020](#04.02) 
  * [05.02.2020](#05.02) 
+ * [06.02.2020](#06.02)
+
 
 </details>  <hr>
 
@@ -111,11 +113,21 @@ Wir haben es geschafft eine Liste graphisch zu erstellen. Jetzt versuchen wir un
 ### Dienstag, 28.01.2019<a name="28.01"></a>
 
 Wir haben mehrere Webseiten gefunden als Hilfestellung für unsere Liste. Sodass wir später Sachen zu unserer Liste hinzufügen und löschen können. Allerdings erschienen  mehrere Fehlermeldungen, die wir noch lösen müssen. 
+
 ### Mittwoch, 29.01.2020<a name="29.01"></a>
+
 ### Donnerstag, 30.01.2020<a name="30.01"></a>
+
 ### Dienstag, 04.02.2019<a name="04.02"></a>
 
+### Mittwoch, 05.02.2019<a name="05.02"></a>
 https://www.youtube.com/watch?v=YmRPIGFftp0
+
+Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout geschafft. Nächste stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen um die App noch komplexer zu machen. 
+
+### Donnerstag, 06.02.2019<a name="06.02"></a>
+
+
 
 
 ## Quellen
