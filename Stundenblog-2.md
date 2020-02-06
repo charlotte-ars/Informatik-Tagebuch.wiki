@@ -74,8 +74,7 @@ Ideen für die App:
 
 ### Dienstag, 10.12.2019<a name="10.12"></a>
 
-Heute haben wir Andriod Studios auf unseren Rechner heruntergeladen. Als nächstes wollen wir uns mit dem Programm auseinandersetzen und kennenlernen, um dann ein eigenes Projekt zu starten. 
-
+Heute haben wir Andriod Studios auf unseren Rechner heruntergeladen. Als nächstes wollen wir uns mit dem Programm auseinandersetzen, kennenlernen und dann ein eigenes Projekt starten. 
 
 ### Mittwoch, 11.12.2019<a name="11.12"></a>
 
@@ -85,25 +84,22 @@ Wir haben unser erstes Projekt erstellt und angefangen uns einzuarbeiten. Da wir
 
 Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. Wodurch wir keine Layouts oder Buttons in den Simulator einbinden können. (-> render problem) Im Internet gab es leider keine hilfreiche Informationen, um unser Problem schnell zu lösen.
 
-
-### Dienstag, 17.12.2019<a name="17.12"></a>
-
-(Stunde ausgefallen)
-
-
 ### Mittwoch, 18.12.2019<a name="18.12"></a>
 
-Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Android Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat die Android Studio perfekt funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
+Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Android Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat die Android Studio besser funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
 
 ### Donnerstag, 19.12.2019<a name="19.12"></a>
 
 Wir probieren unterschiedliche Sachen aus, um das Programm Android Studio kennenzulernen, so wie ein Button und unterschiedliche Layouts einzufügen. Mit dem Ziel ein gutes Layout zu finden für eine To Do Liste.
 
 ### Dienstag, 14.01.2020<a name="14.01"></a>
-In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es beim ersten herunterladen einen Fehler gab und wir z.B Button nicht im Layout modus auf den Bildschirm ziehen konnten. In der Stunde haben wir uns dann mit den ersten code abschnitten für eine ToDo Liste beschäftigt. Am Ende hatten wir dann Linien und konnten die ersten Items markieren.
+
+In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es beim ersten herunterladen einen Fehler gab und wir z.B Button nicht im Layout Modus auf den Bildschirm ziehen konnten. In der Stunde haben wir uns dann mit den ersten Code abschnitten für eine ToDo-Liste beschäftigt. Am Ende hatten wir dann Linien und konnten die ersten Items markieren.
 
 ### Mittwoch, 15.01.2020<a name="15.01"></a>
-https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
+
+Heute haben wir uns mit Java im generelle und dem strukturellen Aufbau von Android Studio beschäftigt. Wir haben uns mit den Bedeutungen von verschiedenen Fachbegriffen, wie z.B. die verschiedenen Attributes beschäftigt und uns mit diesen Vertraut gemacht.
+ 
 ### Donnerstag, 16.01.2020<a name="16.01"></a>
 https://guides.codepath.com/android/Basic-Todo-App-Tutorial
 ### Mittwoch, 22.01.2020<a name="22.01"></a>
@@ -132,6 +128,7 @@ Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout
 
 ## Quellen
 
+* https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
 * https://scotch.io/tutorials/how-to-build-a-memory-matching-game-in-javascript 
 * https://www.instructables.com/id/How-To-Create-An-Android-App-With-Android-Studio/
 * https://google-developer-training.github.io/android-developer-fundamentals-course-concepts/en/android-developer-fundamentals-course-concepts-en.pdf
