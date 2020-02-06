@@ -101,28 +101,40 @@ In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es b
 Heute haben wir uns mit Java im generelle und dem strukturellen Aufbau von Android Studio beschäftigt. Wir haben uns mit den Bedeutungen von verschiedenen Fachbegriffen, wie z.B. die verschiedenen Attributes beschäftigt und uns mit diesen Vertraut gemacht.
  
 ### Donnerstag, 16.01.2020<a name="16.01"></a>
+
+Heute haben wir verschiedene Wege gesucht um eine ToDo Listen App zu programmieren. Wir haben mit dem ersten Tutorial angefangen. Jedoch bekamen wir relativ schnell Fehlermeldungen angezeigt, bei denen wir ausgehen konnten, dass es einen Fehler im Text gibt und wir es nicht noch später erst definieren müssen.
 https://guides.codepath.com/android/Basic-Todo-App-Tutorial
+
 ### Mittwoch, 22.01.2020<a name="22.01"></a>
-weitere Recherche über die Erstellung einer ToDo Liste und erstellen eines Layouts. 
+
+Nach unseren Schwierigkeiten letzte Woche haben wir weiter recherchiert. Außerdem haben wir uns speziell mit der Erstellung eines Layouts beschäftigt. Bei Android Studio besteht die Möglichkeit das Layout im Quellcode oder in einem Editor zu verändern. Uns ist es wichtig, nicht "nur" einen Button im Editor auf das Bild zuziehen, sonder unser Ziel ist es die Komplexität des Programmes zu erkennen und zu verstehen.
+
 ### Donnerstag, 23.01.2020<a name="23.01"></a>
-Wir haben es geschafft eine Liste graphisch zu erstellen. Jetzt versuchen wir uns daran, dass wir Items hinzufügen und wieder löschen können.
+
+Wir haben es geschafft eine Liste graphisch zu erstellen. Unser nächstes Ziel wird es jetzt sein eine Funktion zu erstellen, damit wir Items hinzufügen und wieder löschen können. Hier lösen wir uns von der graphischen Ebene und müssen uns vermehrt mit der Funktion hinter der App beschäftigen und in der main Activity arbeiten.
+
 ### Dienstag, 28.01.2019<a name="28.01"></a>
 
 Wir haben mehrere Webseiten gefunden als Hilfestellung für unsere Liste. Sodass wir später Sachen zu unserer Liste hinzufügen und löschen können. Allerdings erschienen  mehrere Fehlermeldungen, die wir noch lösen müssen. 
 
 ### Mittwoch, 29.01.2020<a name="29.01"></a>
 
+Die Webseite erklärt manche Funktionen eher mangelhaft und deshalb ist es schwer zu Folgen. Wir haben aber jetzt auch eine neue Java class erstellt um unserer App auch mehr vorgeben zu können.
+
 ### Donnerstag, 30.01.2020<a name="30.01"></a>
+
+Es ist immer schwiriger der Website zu folgen und wir suchen neue Tutorials, bei denen mehr erklärt wird.
 
 ### Dienstag, 04.02.2019<a name="04.02"></a>
 
 ### Mittwoch, 05.02.2019<a name="05.02"></a>
+
 https://www.youtube.com/watch?v=YmRPIGFftp0
 
 Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout geschafft. Nächste stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen um die App noch komplexer zu machen. 
 
 ### Donnerstag, 06.02.2019<a name="06.02"></a>
-
+weiter an video gearbeitet. Problemlösung
 
 
 
