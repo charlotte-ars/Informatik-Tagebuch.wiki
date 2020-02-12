@@ -138,7 +138,7 @@ Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout
 weiter an video gearbeitet. Problemlösung
 
 ### Mittwoch, 12.02.2019<a name="12.02"></a>
-
+Fehlerbehebung im Quelltext
 
 ## Quellen
 
