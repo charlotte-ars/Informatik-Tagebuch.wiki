@@ -35,6 +35,7 @@
  * [04.02.2020](#04.02) 
  * [05.02.2020](#05.02) 
  * [06.02.2020](#06.02)
+ * [12.02.2020](#12.02)
 
 
 </details>  <hr>
@@ -136,6 +137,7 @@ Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout
 ### Donnerstag, 06.02.2019<a name="06.02"></a>
 weiter an video gearbeitet. Problemlösung
 
+### Mittwoch, 12.02.2019<a name="12.02"></a>
 
 
 ## Quellen
