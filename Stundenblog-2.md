@@ -36,6 +36,8 @@
  * [05.02.2020](#05.02) 
  * [06.02.2020](#06.02)
  * [12.02.2020](#12.02)
+ * [13.02.2020](#13.02)
+ * [14.02.2020](#14.02)
 
 
 </details>  <hr>
@@ -126,20 +128,23 @@ Die Webseite erklärt manche Funktionen eher mangelhaft und deshalb ist es schwe
 
 Es ist immer schwiriger der Website zu folgen und wir suchen neue Tutorials, bei denen mehr erklärt wird.
 
-### Dienstag, 04.02.2019<a name="04.02"></a>
+### Dienstag, 04.02.2020<a name="04.02"></a>
 
-### Mittwoch, 05.02.2019<a name="05.02"></a>
+### Mittwoch, 05.02.2020<a name="05.02"></a>
 
 https://www.youtube.com/watch?v=YmRPIGFftp0
 
 Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout geschafft. Nächste stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen um die App noch komplexer zu machen. 
 
-### Donnerstag, 06.02.2019<a name="06.02"></a>
+### Donnerstag, 06.02.2020<a name="06.02"></a>
 weiter an video gearbeitet. Problemlösung
 
-### Mittwoch, 12.02.2019<a name="12.02"></a>
+### Mittwoch, 12.02.2020<a name="12.02"></a>
 Fehlerbehebung im Quelltext
 
+### Donnerstag, 13.02.2020<a name="13.02"></a>
+Wir haben unseren Fehler gefunden, warum unser File Helper nicht gefunden werden konnte. Außerdem haben wir alle Fehlermeldungen behoben und konnten die App bauen. Dabei sind aber wieder drei Fehlermeldungen aufgetaucht. Alle befinden sich im Layout. Einmal mussten wir ein Button umbenennen. Außerdem haben wir den ERROR Input type gelöst.
+### Freitag, 14.02.2020<a name="14.02"></a>
 ## Quellen
 
 * https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
