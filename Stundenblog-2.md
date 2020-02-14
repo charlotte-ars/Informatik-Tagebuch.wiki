@@ -38,7 +38,9 @@
  * [12.02.2020](#12.02)
  * [13.02.2020](#13.02)
  * [14.02.2020](#14.02)
-
+ * [19.02.2020](#19.02)
+ * [20.02.2020](#20.02)
+ * [21.02.2020](#21.02)
 
 </details>  <hr>
 
@@ -149,6 +151,11 @@ Wir haben unseren Fehler gefunden, warum unser File Helper nicht gefunden werden
 Wir haben heute noch einmal den Versuch gestartet unsere App zu bauen. Wie erwartet haben wir neue Fehlermeldungen bekommen. Unter anderem kann wieder unsere File Helper Klasse nicht von unserer MainActivity gefunden werden.
 Wir hatten in der letzen Stunde eine Class gelöscht, weil wir dachten, dass es nicht wichtig ist. Heute haben wir versucht den Text wiederherzustellen und haben es auch in der Local History gefunden. Jetzt versuchen wir Unterschiede zu finden zwischen dem jetzigen Code und dem Damaligen.
 
+### Mittwoch, 19.02.2020<a name="19.02"></a>
+
+### Donnerstag, 20.02.2020<a name="20.02"></a>
+
+### Freitag, 21.02.2020<a name="21.02"></a>
 ## Quellen
 
 * https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
