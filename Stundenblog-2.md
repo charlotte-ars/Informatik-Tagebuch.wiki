@@ -137,10 +137,10 @@ https://www.youtube.com/watch?v=YmRPIGFftp0
 Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout geschafft. Nächste stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen um die App noch komplexer zu machen. 
 
 ### Donnerstag, 06.02.2020<a name="06.02"></a>
-weiter an video gearbeitet. Problemlösung
+Wir haben an unserer MainActivity gearbeitet und angefangen die Funktionen, die hinter dem Layout ablaufen zu programmieren. Außerdem haben wir gleichzeitig versucht die Fehler die uns angezeigt wurden zu beheben, was aber nur teilweise funktioniert hat.
 
 ### Mittwoch, 12.02.2020<a name="12.02"></a>
-Fehlerbehebung im Quelltext
+Wir haben jetzt soweit unseren Code fertig, aber trotzdem noch viele Error. Um diese zu ändern werden wir nur die nächsten Stunden brauchen.
 
 ### Donnerstag, 13.02.2020<a name="13.02"></a>
 Wir haben unseren Fehler gefunden, warum unser File Helper nicht gefunden werden konnte. Außerdem haben wir alle Fehlermeldungen behoben und konnten die App bauen. Dabei sind aber wieder drei Fehlermeldungen aufgetaucht. Alle befinden sich im Layout. Einmal mussten wir ein Button umbenennen. Außerdem haben wir den ERROR Input type gelöst.
