@@ -147,6 +147,8 @@ Wir haben unseren Fehler gefunden, warum unser File Helper nicht gefunden werden
 
 ### Freitag, 14.02.2020<a name="14.02"></a>
 Wir haben heute noch einmal den Versuch gestartet unsere App zu bauen. Wie erwartet haben wir neue Fehlermeldungen bekommen. Unter anderem kann wieder unsere File Helper Klasse nicht von unserer MainActivity gefunden werden.
+Wir hatten in der letzen Stunde eine Class gelöscht, weil wir dachten, dass es nicht wichtig ist. Heute haben wir versucht den Text wiederherzustellen und haben es auch in der Local History gefunden. Jetzt versuchen wir Unterschiede zu finden zwischen dem jetzigen Code und dem Damaligen.
+
 ## Quellen
 
 * https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
