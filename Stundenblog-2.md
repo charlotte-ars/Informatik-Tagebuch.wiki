@@ -145,6 +145,8 @@ Fehlerbehebung im Quelltext
 ### Donnerstag, 13.02.2020<a name="13.02"></a>
 Wir haben unseren Fehler gefunden, warum unser File Helper nicht gefunden werden konnte. Außerdem haben wir alle Fehlermeldungen behoben und konnten die App bauen. Dabei sind aber wieder drei Fehlermeldungen aufgetaucht. Alle befinden sich im Layout. Einmal mussten wir ein Button umbenennen. Außerdem haben wir den ERROR Input type gelöst.
 ### Freitag, 14.02.2020<a name="14.02"></a>
+
+
 ## Quellen
 
 * https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
