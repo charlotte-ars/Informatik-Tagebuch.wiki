@@ -152,7 +152,7 @@ Wir haben heute noch einmal den Versuch gestartet unsere App zu bauen. Wie erwar
 Wir hatten in der letzen Stunde eine Class gelöscht, weil wir dachten, dass es nicht wichtig ist. Heute haben wir versucht den Text wiederherzustellen und haben es auch in der Local History gefunden. Jetzt versuchen wir Unterschiede zu finden zwischen dem jetzigen Code und dem Damaligen.
 
 ### Mittwoch, 19.02.2020<a name="19.02"></a>
-
+Wir konnten heute unsere App das erste mal komplett bauen und auch ausprobieren. Wir haben jetzt uns eine Basis geschaffen. Ziel ist jetzt von hier aus, uns mehr mit den Strukturen von Java zu beschäftigen um unserer App mehr Features hinzuzufügen.
 ### Donnerstag, 20.02.2020<a name="20.02"></a>
 
 ### Freitag, 21.02.2020<a name="21.02"></a>
