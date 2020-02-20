@@ -155,6 +155,8 @@ Wir hatten in der letzen Stunde eine Class gelöscht, weil wir dachten, dass es 
 Wir konnten heute unsere App das erste mal komplett bauen und auch ausprobieren. Wir haben jetzt uns eine Basis geschaffen. Ziel ist jetzt von hier aus, uns mehr mit den Strukturen von Java zu beschäftigen um unserer App mehr Features hinzuzufügen.
 ### Donnerstag, 20.02.2020<a name="20.02"></a>
 Ab heute versuchen wir eine sogenannte Check-box hinzuzufügen. Es soll möglich sein seine erledigen ToDos anzuhaken.
+Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir ausversehen Elemente in der Grundstruktur verändern oder löschen :-)
+
 ### Freitag, 21.02.2020<a name="21.02"></a>
 ## Quellen
 
