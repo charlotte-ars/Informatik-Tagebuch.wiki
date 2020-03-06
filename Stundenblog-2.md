@@ -40,7 +40,9 @@
  * [14.02.2020](#14.02)
  * [19.02.2020](#19.02)
  * [20.02.2020](#20.02)
- * [21.02.2020](#21.02)
+<details>
+<summary> März </summary> 
+ * [06.03.2020](#06.03)
 
 </details>  <hr>
 
@@ -157,7 +159,7 @@ Wir konnten heute unsere App das erste mal komplett bauen und auch ausprobieren.
 Ab heute versuchen wir eine sogenannte Check-box hinzuzufügen. Es soll möglich sein seine erledigen ToDos anzuhaken.
 Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir ausversehen Elemente in der Grundstruktur verändern oder löschen :-)
 
-### Freitag, 21.02.2020<a name="21.02"></a>
+### Freitag, 06.03.2020<a name="06.03"></a>
 ## Quellen
 
 * https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
