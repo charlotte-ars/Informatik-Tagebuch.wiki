@@ -161,6 +161,11 @@ Ab heute versuchen wir eine sogenannte Check-box hinzuzufügen. Es soll möglich
 Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir ausversehen Elemente in der Grundstruktur verändern oder löschen :-)
 
 ### Freitag, 06.03.2020<a name="06.03"></a>
+
+### Mittwoch, 11.03.2020<a name="11.03"></a>
+
+https://www.youtube.com/watch?v=5Sx1d3Mtpw8
+
 ## Quellen
 
 * https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
