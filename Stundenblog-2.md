@@ -161,7 +161,7 @@ Ab heute versuchen wir eine sogenannte Check-box hinzuzufügen. Es soll möglich
 Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir ausversehen Elemente in der Grundstruktur verändern oder löschen :-)
 
 ### Freitag, 06.03.2020<a name="06.03"></a>
-
+In der Zeit, in der der Unterricht ausgefallen ist, haben wir an unseren Check-Boxen weitergearbeitet. Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
 ### Mittwoch, 11.03.2020<a name="11.03"></a>
 
 https://www.youtube.com/watch?v=5Sx1d3Mtpw8
