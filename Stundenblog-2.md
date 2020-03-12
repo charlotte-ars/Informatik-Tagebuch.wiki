@@ -188,7 +188,7 @@ Fertig gestelllt- als nächstes muss die Funktion definiert werden dafür list a
 
 
 ### Freitag, 06.03.2020<a name="06.03"></a>
-Arbeiten am list array adapter
+Arbeiten am list array adapter ps die file herlper wurde gelöscht brauchte man nicht
 
 (In der Zeit, in der der Unterricht ausgefallen ist, haben wir an unseren Check-Boxen weitergearbeitet. Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
 https://developer.android.com/guide/topics/ui/controls/checkbox
