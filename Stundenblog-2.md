@@ -167,31 +167,43 @@ https://developer.android.com/guide/topics/ui/controls/checkbox
 https://www.youtube.com/watch?v=5Sx1d3Mtpw8
 
 ### Mittwoch, 26.02.2020<a name="26.02"></a>
+
 Wir haben in dieser Stunde versucht den Code auf der Android Webseite bei uns einzufügen. Wir haben fehlermeldungen in unserem Layout bekommen, die wir aber beheben konnten, als wir unter den string.xml die Checkboxen definiert haben.
 https://developer.android.com/guide/topics/ui/controls/checkbox
-Als nächstes bereitete uns der Code für die MainActivity kopfschmerzen,da da wiederum Fehlermeldungen auftraten. Desweiteren war beim genaueren Hinschauen auch zu sehen,dass die Checkboxen auf der falschen Seite und über dem To Do Eintrag lag.
-Foto-> ?
+Als nächstes bereitete uns der Code für die MainActivity kopfschmerzen,da da wiederum Fehlermeldungen auftraten. Desweiteren war beim genaueren Hinschauen auch zu sehen,dass die Checkboxen auf der falschen Seite und unter den To Do Einträgen liegt..
+Foto->  ![image](https://user-images.githubusercontent.com/54152589/76541617-29533100-6484-11ea-8faf-4d02221d61c6.png)
+Wir haben versucht die Layouts sowie die Reihenfolge zu ändern aber ohne Erfolg.
 
 ### Donnerstag, 27.02.2020<a name="27.02"></a>
+ Neues eigenes layout erstellt namens list Item wo eine checkbox definiert ist
 
 ### Freitag, 28.02.2020<a name="28.02"></a>
+Dazu haben wir herausgefunden dass man die chackboxen definieren muss auf hken und nicht haken dafür haben wir eine neue activity erstellt und schon mal angefangen das zu definieren.
 
 ### Mittwoch, 04.03.2020<a name="04.03"></a>
+mit der definition sind wir fast fertig sollten wir nächste Stunde beendet haben.
 
 ### Donnerstag, 05.03.2020<a name="05.03"></a>
-
+Fertig gestelllt- als nächstes muss die Funktion definiert werden dafür list array adapter neue Klasse
 
 
 ### Freitag, 06.03.2020<a name="06.03"></a>
-In der Zeit, in der der Unterricht ausgefallen ist, haben wir an unseren Check-Boxen weitergearbeitet. Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
+Arbeiten am list array adapter
+
+(In der Zeit, in der der Unterricht ausgefallen ist, haben wir an unseren Check-Boxen weitergearbeitet. Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
 https://developer.android.com/guide/topics/ui/controls/checkbox
-https://www.youtube.com/watch?v=5Sx1d3Mtpw8
+https://www.youtube.com/watch?v=5Sx1d3Mtpw8 )
 
 ### Mittwoch, 11.03.2020<a name="11.03"></a>
+fertigstellung des list array adapter -> ausprobiert es hat funktioniert nur ein fehler ist uns aufgefallen.-> neues item hinzufüge-> haken löschen sich
 Wir haben in unserem Projekt ein neues Fenster eröffnet wo wir eine Checkbox definiert haben im Linear Layout
 https://abhiandroid.com/ui/listview
 
-### Donnerstag, 12.03.2020<a name="11.03"></a>
+### Donnerstag, 12.03.2020<a name="12.03"></a>
+Versucht eine Lösung online zu finden->> nicht einfach sehr schwierig. Recherchieren noch ein wenig weiter ansonsten fragen wir herrn buhl.
+
+### Freitag, 13.03.2020<a name="13.03"></a>
+
 
 
 ## Quellen
