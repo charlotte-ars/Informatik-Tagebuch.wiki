@@ -232,6 +232,9 @@ Versucht eine Lösung online zu finden->> nicht einfach sehr schwierig. Recherch
 
 ### Freitag, 13.03.2020<a name="13.03"></a>
 
+Wir haben keine Lösung zum Erhalten der checkboxen gefunden. in der zwischenzeit haben wir unsere App graphisch verschönnert, indem wir mit ein wenig farbe gespielt haben.
+zwischen den items haben wir sie farblich abgegrenzt. Genauso haben wir das schreibfeld farblich abgehoben vom Rest. Die Farbe können wir nach unseren belieben jederzeit ändern.
+https://abhiandroid.com/ui/listview
 
 
 ## Quellen
