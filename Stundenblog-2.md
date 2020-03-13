@@ -155,15 +155,20 @@ https://www.youtube.com/watch?v=YmRPIGFftp0
 
 Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout geschafft. Nächste stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen um die App noch komplexer zu machen. 
 
+![image](https://user-images.githubusercontent.com/54152589/76627138-bd7fcf80-653a-11ea-8b20-37a500d7acca.png)
+
 
 ### Donnerstag, 06.02.2020<a name="06.02"></a>
+
 Wir haben an unserer MainActivity gearbeitet und angefangen die Funktionen, die hinter dem Layout ablaufen zu programmieren. Außerdem haben wir gleichzeitig versucht die Fehler die uns angezeigt wurden zu beheben, was aber nur teilweise funktioniert hat.
 
 ### Mittwoch, 12.02.2020<a name="12.02"></a>
-Wir haben jetzt soweit unseren Code fertig, aber trotzdem noch viele Error. Um diese zu ändern werden wir nur die nächsten Stunden brauchen.
+
+Wir haben jetzt soweit unseren Code fertig, aber trotzdem noch viele Error. Um diese zu ändern werden wir nur die nächsten Stunden brauchen. Um die Fehlermeldungen zu beheben war die Webseite (stackoverflow) besonders hilfreich.
 
 ### Donnerstag, 13.02.2020<a name="13.02"></a>
 Wir haben unseren Fehler gefunden, warum unser File Helper nicht gefunden werden konnte. Außerdem haben wir alle Fehlermeldungen behoben und konnten die App bauen. Dabei sind aber wieder drei Fehlermeldungen aufgetaucht. Alle befinden sich im Layout. Einmal mussten wir ein Button umbenennen. Außerdem haben wir den ERROR Input type gelöst.
+(mithilfe: https://stackoverflow.com/questions/16970172/this-text-field-does-not-specify-an-inputtype-or-a-hint/20220960)
 
 ### Freitag, 14.02.2020<a name="14.02"></a>
 Wir haben heute noch einmal den Versuch gestartet unsere App zu bauen. Wie erwartet haben wir neue Fehlermeldungen bekommen. Unter anderem kann wieder unsere File Helper Klasse nicht von unserer MainActivity gefunden werden.
@@ -171,6 +176,7 @@ Wir hatten in der letzen Stunde eine Class gelöscht, weil wir dachten, dass es 
 
 ### Mittwoch, 19.02.2020<a name="19.02"></a>
 Wir konnten heute unsere App das erste mal komplett bauen und auch ausprobieren. Wir haben jetzt uns eine Basis geschaffen. Ziel ist jetzt von hier aus, uns mehr mit den Strukturen von Java zu beschäftigen um unserer App mehr Features hinzuzufügen.
+
 
 ### Donnerstag, 20.02.2020<a name="20.02"></a>
 Ab heute versuchen wir eine sogenannte Check-box hinzuzufügen. Es soll möglich sein seine erledigen ToDos anzuhaken.
