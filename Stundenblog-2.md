@@ -111,7 +111,9 @@ Wir probieren unterschiedliche Sachen aus, um das Programm Android Studio kennen
 
 ### Dienstag, 14.01.2020<a name="14.01"></a>
 
-In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es beim ersten herunterladen einen Fehler gab und wir z.B Buttons immer noch nicht im Layout Modus auf den Bildschirm ziehen konnten. In der Stunde haben wir uns dann mit den ersten Code abschnitten für eine To-Do-Liste beschäftigt. Am Ende haben wir schon mal eine Grundstruktur mithilfe eines ListViews erstellt.
+In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es beim ersten herunterladen einen Fehler gab und wir z.B Buttons immer noch nicht im Layout Modus auf den Bildschirm ziehen konnten. In der Stunde haben wir uns dann mit den ersten Code abschnitten für eine To-Do-Liste beschäftigt. Am Ende haben wir schon mal eine Grundstruktur.
+
+![image](https://user-images.githubusercontent.com/54152589/76626855-33d00200-653a-11ea-93eb-099e78930c83.png)
 
  (hatten wir dann Linien und konnten die ersten Items markieren.)
 
@@ -152,6 +154,7 @@ Es ist immer schwiriger der Website zu folgen und wir suchen neue Tutorials, bei
 https://www.youtube.com/watch?v=YmRPIGFftp0
 
 Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout geschafft. Nächste stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen um die App noch komplexer zu machen. 
+
 
 ### Donnerstag, 06.02.2020<a name="06.02"></a>
 Wir haben an unserer MainActivity gearbeitet und angefangen die Funktionen, die hinter dem Layout ablaufen zu programmieren. Außerdem haben wir gleichzeitig versucht die Fehler die uns angezeigt wurden zu beheben, was aber nur teilweise funktioniert hat.
