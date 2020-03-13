@@ -199,19 +199,22 @@ Wir haben versucht die Layouts sowie die Reihenfolge zu ändern aber ohne Erfolg
 ### Donnerstag, 27.02.2020<a name="27.02"></a>
 Neues eigenes Layout erstellt namens list Item wo eine checkbox definiert ist
 
+![image](https://user-images.githubusercontent.com/54152589/76628944-db026880-653d-11ea-93e4-27f8022dd659.png)
+
 
 ### Freitag, 28.02.2020<a name="28.02"></a>
 Dazu haben wir herausgefunden dass man die chackboxen definieren muss auf hken und nicht haken dafür haben wir eine neue activity erstellt und schon mal angefangen das zu definieren.
+
 
 ### Mittwoch, 04.03.2020<a name="04.03"></a>
 mit der definition sind wir fast fertig sollten wir nächste Stunde beendet haben.
 
 ### Donnerstag, 05.03.2020<a name="05.03"></a>
 Fertig gestelllt- als nächstes muss die Funktion definiert werden dafür list array adapter neue Klasse
-
+(https://abhiandroid.com/ui/listview)
 
 ### Freitag, 06.03.2020<a name="06.03"></a>
-Arbeiten am list array adapter ps die file herlper wurde gelöscht brauchte man nicht
+Arbeiten am list array adapter ps die file herlper wurde gelöscht da wir den nicht mehr brauchen.
 
 (In der Zeit, in der der Unterricht ausgefallen ist, haben wir an unseren Check-Boxen weitergearbeitet. Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
 https://developer.android.com/guide/topics/ui/controls/checkbox
