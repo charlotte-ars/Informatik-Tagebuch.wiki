@@ -176,11 +176,12 @@ Wir hatten in der letzen Stunde eine Class gelöscht, weil wir dachten, dass es 
 
 ### Mittwoch, 19.02.2020<a name="19.02"></a>
 Wir konnten heute unsere App das erste mal komplett bauen und auch ausprobieren. Wir haben jetzt uns eine Basis geschaffen. Ziel ist jetzt von hier aus, uns mehr mit den Strukturen von Java zu beschäftigen um unserer App mehr Features hinzuzufügen.
+![image](https://user-images.githubusercontent.com/54152589/76627814-fff5dc00-653b-11ea-87eb-9c2c30fd06e9.png)
 
 
 ### Donnerstag, 20.02.2020<a name="20.02"></a>
 Ab heute versuchen wir eine sogenannte Check-box hinzuzufügen. Es soll möglich sein seine erledigen ToDos anzuhaken.
-Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir ausversehen Elemente in der Grundstruktur verändern oder löschen :-)
+Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir aus Versehen Elemente in der Grundstruktur verändern oder löschen :-)
 
 ### Freitag, 21.02.2020<a name="21.02"></a>
 in der heutigen Stunde haben wir an unseren Check-Boxen weitergearbeitet. Wir haben uns aus verschiedenen Webseiten, etwas über die Checkboxen durchgelesen. 
@@ -189,14 +190,15 @@ https://www.youtube.com/watch?v=5Sx1d3Mtpw8
 
 ### Mittwoch, 26.02.2020<a name="26.02"></a>
 
-Wir haben in dieser Stunde versucht den Code auf der Android Webseite bei uns einzufügen. Wir haben fehlermeldungen in unserem Layout bekommen, die wir aber beheben konnten, als wir unter den string.xml die Checkboxen definiert haben.
+Wir haben in dieser Stunde versucht den Code auf der Android Webseite bei uns einzufügen. Wir haben Fehlermeldungen in unserem Layout bekommen, die wir aber beheben konnten, als wir unter den string.xml die Checkboxen definiert haben.
 https://developer.android.com/guide/topics/ui/controls/checkbox
-Als nächstes bereitete uns der Code für die MainActivity kopfschmerzen,da da wiederum Fehlermeldungen auftraten. Desweiteren war beim genaueren Hinschauen auch zu sehen,dass die Checkboxen auf der falschen Seite und unter den To Do Einträgen liegt..
+Als nächstes bereitete uns der Code für die MainActivity Kopfschmerzen,da da wiederum Fehlermeldungen auftraten. Desweiteren war beim genaueren Hinschauen auch zu sehen, dass die Checkboxen auf der falschen Seite und unter den To Do Einträgen liegt.
 Foto->  ![image](https://user-images.githubusercontent.com/54152589/76541617-29533100-6484-11ea-8faf-4d02221d61c6.png)
 Wir haben versucht die Layouts sowie die Reihenfolge zu ändern aber ohne Erfolg.
 
 ### Donnerstag, 27.02.2020<a name="27.02"></a>
- Neues eigenes layout erstellt namens list Item wo eine checkbox definiert ist
+Neues eigenes Layout erstellt namens list Item wo eine checkbox definiert ist
+
 
 ### Freitag, 28.02.2020<a name="28.02"></a>
 Dazu haben wir herausgefunden dass man die chackboxen definieren muss auf hken und nicht haken dafür haben wir eine neue activity erstellt und schon mal angefangen das zu definieren.
