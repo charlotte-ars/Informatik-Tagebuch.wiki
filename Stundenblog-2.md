@@ -91,6 +91,7 @@ Ideen für die App:
 ### Dienstag, 10.12.2019<a name="10.12"></a>
 
 Heute haben wir Andriod Studios auf unseren Rechner heruntergeladen. Als nächstes wollen wir uns mit dem Programm auseinandersetzen, kennenlernen und dann ein eigenes Projekt starten. 
+https://praxistipps.chip.de/android-studio-eigene-app-erstellen-so-gehts_50634
 
 ### Mittwoch, 11.12.2019<a name="11.12"></a>
 
@@ -98,11 +99,11 @@ Wir haben unser erstes Projekt erstellt und angefangen uns einzuarbeiten. Da wir
 
 ### Donnerstag, 12.12.2019<a name="12.12"></a>
 
-Heute haben wir unser Problem in der Designfunktion von Andriodstudio gefunden. Wodurch wir keine Layouts oder Buttons in den Simulator einbinden können. (-> render problem) Im Internet gab es leider keine hilfreiche Informationen, um unser Problem schnell zu lösen.
+Heute haben wir ein Problem in der Designfunktion von Andriodstudio gefunden. Wodurch wir keine Layouts oder Buttons in den Simulator einbinden können. (-> render problem) Im Internet gab es leider keine hilfreiche Informationen, um unser Problem schnell zu lösen.
 
 ### Mittwoch, 18.12.2019<a name="18.12"></a>
 
-Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Android Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat die Android Studio besser funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
+Die Designfunktion hat durch weitere Versuche nicht wieder funktioniert. Es könnte daran liegen, dass der Rechner über Linux Ubuntu läuft. Nachdem wir Android Studio auf einen anderen Rechner, der auf Windows läuft, heruntergeladen haben, hat Android Studio besser funktioniert, einschließlich der Designfunktion. Somit können wir jetzt wieder an unserem Projekt weiterarbeiten.
 
 ### Donnerstag, 19.12.2019<a name="19.12"></a>
 
@@ -110,24 +111,27 @@ Wir probieren unterschiedliche Sachen aus, um das Programm Android Studio kennen
 
 ### Dienstag, 14.01.2020<a name="14.01"></a>
 
-In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es beim ersten herunterladen einen Fehler gab und wir z.B Button nicht im Layout Modus auf den Bildschirm ziehen konnten. In der Stunde haben wir uns dann mit den ersten Code abschnitten für eine ToDo-Liste beschäftigt. Am Ende hatten wir dann Linien und konnten die ersten Items markieren.
+In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es beim ersten herunterladen einen Fehler gab und wir z.B Buttons immer noch nicht im Layout Modus auf den Bildschirm ziehen konnten. In der Stunde haben wir uns dann mit den ersten Code abschnitten für eine To-Do-Liste beschäftigt. Am Ende haben wir schon mal eine Grundstruktur mithilfe eines ListViews erstellt.
+
+ (hatten wir dann Linien und konnten die ersten Items markieren.)
 
 ### Mittwoch, 15.01.2020<a name="15.01"></a>
 
-Heute haben wir uns mit Java im generelle und dem strukturellen Aufbau von Android Studio beschäftigt. Wir haben uns mit den Bedeutungen von verschiedenen Fachbegriffen, wie z.B. die verschiedenen Attributes beschäftigt und uns mit diesen Vertraut gemacht.
+Heute haben wir uns mit Java im generelle und dem strukturellen Aufbau von Android Studio beschäftigt. Wir haben uns mit den Bedeutungen von verschiedenen Fachbegriffen, wie zum Beispiel die verschiedenen Attributes beschäftigt und uns mit diesen Vertraut gemacht.
+https://www.programmierenlernenhq.de/tutorial-android-struktur-des-android-studio-projekts/
  
 ### Donnerstag, 16.01.2020<a name="16.01"></a>
 
-Heute haben wir verschiedene Wege gesucht um eine ToDo Listen App zu programmieren. Wir haben mit dem ersten Tutorial angefangen. Jedoch bekamen wir relativ schnell Fehlermeldungen angezeigt, bei denen wir ausgehen konnten, dass es einen Fehler im Text gibt und wir es nicht noch später erst definieren müssen.
+Heute haben wir verschiedene Wege gesucht um eine To-Do Listen App zu programmieren. Wir haben mit dem ersten Tutorial angefangen. Jedoch bekamen wir relativ schnell Fehlermeldungen angezeigt, bei denen wir ausgehen konnten, dass es einen Fehler im Text gibt und wir es nicht noch später erst definieren müssen.
 https://guides.codepath.com/android/Basic-Todo-App-Tutorial
 
 ### Mittwoch, 22.01.2020<a name="22.01"></a>
 
-Nach unseren Schwierigkeiten letzte Woche haben wir weiter recherchiert. Außerdem haben wir uns speziell mit der Erstellung eines Layouts beschäftigt. Bei Android Studio besteht die Möglichkeit das Layout im Quellcode oder in einem Editor zu verändern. Uns ist es wichtig, nicht "nur" einen Button im Editor auf das Bild zuziehen, sonder unser Ziel ist es die Komplexität des Programmes zu erkennen und zu verstehen.
+Nach unseren Schwierigkeiten letzte Woche haben wir weiter recherchiert. Außerdem haben wir uns speziell mit der Erstellung eines Layouts beschäftigt. Bei Android Studio besteht die Möglichkeit das Layout im Quellcode oder in einem Editor zu verändern. Uns ist es wichtig, nicht "nur" einen Button im Editor auf das Bild zuziehen, sondern unser Ziel ist es die Komplexität des Programmes zu erkennen und zu verstehen.
 
 ### Donnerstag, 23.01.2020<a name="23.01"></a>
 
-Wir haben es geschafft eine Liste graphisch zu erstellen. Unser nächstes Ziel wird es jetzt sein eine Funktion zu erstellen, damit wir Items hinzufügen und wieder löschen können. Hier lösen wir uns von der graphischen Ebene und müssen uns vermehrt mit der Funktion hinter der App beschäftigen und in der main Activity arbeiten.
+Wir haben es geschafft eine Liste graphisch zu erstellen. Unser nächstes Ziel wird es jetzt sein eine Funktion zu erstellen, damit wir Items hinzufügen und wieder löschen können. Hier lösen wir uns von der graphischen Ebene und müssen uns vermehrt mit der Funktion hinter der App beschäftigen und in der Main Activity arbeiten.
 
 ### Dienstag, 28.01.2019<a name="28.01"></a>
 
