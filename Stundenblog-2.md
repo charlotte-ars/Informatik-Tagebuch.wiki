@@ -223,3 +223,4 @@ Versucht eine Lösung online zu finden->> nicht einfach sehr schwierig. Recherch
 * https://developer.android.com/studio/run
 * https://www.heise.de/tipps-tricks/Android-ListView-fuer-Einsteiger-4264160.html#listview_androidstudio
 * http://dandroiddeveloper.github.io/list
+*https://www.dev-insider.de/was-ist-android-studio-a-605428/
