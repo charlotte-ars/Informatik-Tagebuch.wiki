@@ -197,12 +197,14 @@ Foto->  ![image](https://user-images.githubusercontent.com/54152589/76541617-295
 Wir haben versucht die Layouts sowie die Reihenfolge zu ändern aber ohne Erfolg.
 
 ### Donnerstag, 27.02.2020<a name="27.02"></a>
-Neues eigenes Layout erstellt namens list Item wo eine checkbox definiert ist
+
+Heute haben wir ein neues Layout Rescource File neben unserem schon vorhandenen activity_main erstellt. Das neu erstellte Layout Rescource File namens list_item_layout, definiert eine Checkbox.
 
 ![image](https://user-images.githubusercontent.com/54152589/76628944-db026880-653d-11ea-93e4-27f8022dd659.png)
 
 
 ### Freitag, 28.02.2020<a name="28.02"></a>
+Bei unseren Recherchen haben wir herausgefunden,dass wir neben unserer Layout Rescource File list_item_layout eine neue java Class benötigen. In der neuen Java Class werden wir dann die Funktion der Checkbox beschreiben. Die Funktion definiert wann ein Haken und wann nicht gesetzt wird.
 Dazu haben wir herausgefunden dass man die chackboxen definieren muss auf hken und nicht haken dafür haben wir eine neue activity erstellt und schon mal angefangen das zu definieren.
 
 
