@@ -223,18 +223,25 @@ https://developer.android.com/guide/topics/ui/controls/checkbox
 https://www.youtube.com/watch?v=5Sx1d3Mtpw8 )
 
 ### Mittwoch, 11.03.2020<a name="11.03"></a>
-fertigstellung des list array adapter -> ausprobiert es hat funktioniert nur ein fehler ist uns aufgefallen.-> neues item hinzufüge-> haken löschen sich
-Wir haben in unserem Projekt ein neues Fenster eröffnet wo wir eine Checkbox definiert haben im Linear Layout
+In der heutigen Stunde haben wir den List Array Adapter fertiggestellt. Im Anschluss haben wir unsere neuen Veränderungen gleich ausprobiert mit dem Emulator. Zunächst einmal hat alles funktioniert. Wir konnten To Dos schreiben und abhaken. Als wir danach aber ein neues Item (To do) hinzufügt haben sind die Haken verschwunden. Die Haken löschen sich also selbständig sobald man ein neues To Do hinzufügt.
 https://abhiandroid.com/ui/listview
+Wir haben uns vorgenommen in der nächsten Stunde zu recherchieren und lösungen zu finden...
 
 ### Donnerstag, 12.03.2020<a name="12.03"></a>
-Versucht eine Lösung online zu finden->> nicht einfach sehr schwierig. Recherchieren noch ein wenig weiter ansonsten fragen wir herrn buhl.
+Versucht eine Lösung online zu finden->> nicht einfach sehr schwierig. Recherchieren noch ein wenig weiter ansonsten fragen wir Herrn Buhl.
+Bzw. einige Ansätze die wir Ausprobieren wollen.
 
 ### Freitag, 13.03.2020<a name="13.03"></a>
 
-Wir haben keine Lösung zum Erhalten der checkboxen gefunden. in der zwischenzeit haben wir unsere App graphisch verschönnert, indem wir mit ein wenig farbe gespielt haben.
-zwischen den items haben wir sie farblich abgegrenzt. Genauso haben wir das schreibfeld farblich abgehoben vom Rest. Die Farbe können wir nach unseren belieben jederzeit ändern.
+Wir haben keine Lösung zum Erhalten der checkboxen gefunden. In der Zwischenzeit haben wir unsere App graphisch verschönert, indem wir mit ein wenig Farbe gespielt haben.
+Zwischen den Items haben wir sie farblich abgegrenzt. Genauso haben wir das erste Item farblich abgehoben vom Rest. Die Farbe können wir nach unseren belieben jederzeit ändern.
 https://abhiandroid.com/ui/listview
+
+![image](https://user-images.githubusercontent.com/54152589/76630992-37b35280-6541-11ea-8ef5-67e8b0dbae84.png)
+
+### Samstag, 14.03.2020<a name="14.03"></a>
+
+
 
 
 ## Quellen
