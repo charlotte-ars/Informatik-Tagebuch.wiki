@@ -244,6 +244,11 @@ https://abhiandroid.com/ui/listview
 
 ### Samstag, 14.03.2020<a name="14.03"></a>
 
+Wir haben herausgefunden, dass wir für das Einbinden der Checkboxen den Aufbau der graphischen Elemente der Liste verändern müssen. Wir haben daher nach dem in dem Artikel ... aufgezeigten Prinzip zwei neue Dateien eingeführt:
+
+1. Die "list_item_layout.xml" beschreibt den Aufbau eines Listenelements der TODO-Liste. In einem relationalem Layout wird beschrieben, dass ein Eintrag aus einer Checkbox und einem Textfeld besteht. Durch das relationale Layout ist es möglich definieren, dass eine Checkbox ganz links angezeigt wird und direkt daneben der Text der Aufgabe.
+
+2. Das "ListItem.java" definiert in Java die zu dem Layout gehörige Datenstruktur einer Aufgabe aus der Liste. In ihr wird der Wert der Checkbox in einem boolschen-Wert (True, False) gespeichert und der Text in einem String hinterlegt.
 
 
 
