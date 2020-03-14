@@ -207,14 +207,15 @@ Heute haben wir ein neues Layout Rescource File neben unserem schon vorhandenen 
 
 ### Freitag, 28.02.2020<a name="28.02"></a>
 Bei unseren Recherchen haben wir herausgefunden,dass wir neben unserer Layout Rescource File list_item_layout eine neue java Class benötigen. In der neuen Java Class werden wir dann die Funktion der Checkbox beschreiben. Die Funktion definiert wann ein Haken und wann nicht gesetzt wird.
-Dazu haben wir herausgefunden dass man die chackboxen definieren muss auf hken und nicht haken dafür haben wir eine neue activity erstellt und schon mal angefangen das zu definieren.
+Dazu haben wir herausgefunden, dass man die Checkboxen definieren muss, wann ein Haken gesetzt wird und wann nicht. Dafür haben wir eine neue activity erstellt und mit der Definition angefangen.
+https://abhiandroid.com/ui/listview
 
 
 ### Mittwoch, 04.03.2020<a name="04.03"></a>
-mit der definition sind wir fast fertig sollten wir nächste Stunde beendet haben.
+Mit der Definition im List_Item Java Class sind wir fast fertig und werden wir nächste Stunde beendet haben.
 
 ### Donnerstag, 05.03.2020<a name="05.03"></a>
-Fertig gestelllt- als nächstes muss die Funktion definiert werden dafür list array adapter neue Klasse
+WIr haben es endlich geschaft die Definition Fertig gestelllt- als nächstes muss die Funktion definiert werden dafür list array adapter neue Klasse
 (https://abhiandroid.com/ui/listview)
 
 ### Freitag, 06.03.2020<a name="06.03"></a>
