@@ -250,6 +250,7 @@ Wir haben herausgefunden, dass wir für das Einbinden der Checkboxen den Aufbau 
 
 2. Das "ListItem.java" definiert in Java die zu dem Layout gehörige Datenstruktur einer Aufgabe aus der Liste. In ihr wird der Wert der Checkbox in einem boolschen-Wert (True, False) gespeichert und der Text in einem String hinterlegt.
 
+Darüber hinaus haben wir herausgefunden, dass Android einen Adapter zur Verfügung stellt, mit dem man in einer Liste eigens definierte Strukturen anzeigen kann. Der Adapter ermöglicht damit eine Steuerung des "ListViews". (https://developer.android.com/reference/android/widget/BaseAdapter) Der Adapter wird in der Klasse "BaseAdapter" von Android definiert. Wir müssen daher diese Klasse nutzen und erweitern, um eine Liste von Einträgen mit CheckBoxen und Texten zu definieren.
 
 
 ## Quellen
