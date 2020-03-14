@@ -63,7 +63,7 @@ Heute haben wir überlegt, was für ein Projekt wir als nächstes machen möchte
 
 Auf Isurfstormarn bietet die Möglichkeit eine Webseite zu hosten. Unter den Dateien gibt es unter Homepage die index.html wo die Inhalte der Webseite stehen. Mit herunterladen der index.html kann man im Code Veränderungen vornehmen und mit HTML und CSS die Webseite zu gestalten.
 
-Wir haben weitere Recherchen und Überlegungen über unser neues Projekt angestellt. Um unsere Idee einer Anwesenheitskontrolle zu realisieren brauchen wir eine App die die QR-Codes abliest. Als nächstes müssen die Daten der App (die Namen) auf eine Datenbank übertragen werden, von wo aus wir jederzeit die Daten abrufen können und auf unsere Webseite bildlich darstellen können. Jetzt müssen wir nur noch klären ob es möglich ist die Daten der App auf eine Datenbank zu übertragen und wie unsere Webseite die Daten aus der Datenbank holen kann.
+Wir haben weitere Recherchen und Überlegungen über unser neues Projekt angestellt. Um unsere Idee einer Anwesenheitskontrolle zu realisieren brauchen wir eine App, die die QR-Codes abliest. Als nächstes müssen die Daten der App (die Namen) auf eine Datenbank übertragen werden, von wo aus wir jederzeit die Daten abrufen können und auf unsere Webseite bildlich darstellen können. Jetzt müssen wir nur noch klären ob es möglich ist die Daten der App auf eine Datenbank zu übertragen und wie unsere Webseite die Daten aus der Datenbank holen kann.
 
 Wir brauchen:
 * Datenbank
@@ -79,7 +79,9 @@ https://administrator.de/forum/qr-code-scannen-ergebnis-html-formular-weiter-ver
 
 ### Samstag, 07.12.2019<a name="07.12"></a>
 
-Bei weiteren Recherchen haben wir herausgefunden, dass wir für die Datenbank mindestens einen Webserver benötigen, an dem die Datenbank hängt. Dieser könnte genutzt werden, um über HTTP die Daten zu schreiben und zu lesen. Für die Darstellung der Anwesenheit brauchen wir zudem eine Webseite, bei der wir mit beispielsweise mit Javascript die Daten vom Datenserver ermitteln können. Isurf eignet sich hierfür nicht, da hier Javascript geblockt wird. Da wir selbst keinen Zugang zu einer Hosting Firma haben und uns ein Webserver Geld kosten würde haben wir uns gegen diese Idee entschieden.
+Bei weiteren Recherchen haben wir herausgefunden, dass wir für die Datenbank mindestens einen Webserver benötigen, an dem die Datenbank hängt. Dieser könnte genutzt werden, um über HTTP die Daten zu schreiben und zu lesen. Für die Darstellung der Anwesenheit brauchen wir zudem eine Webseite, bei der wir mit beispielsweise mit Javascript die Daten vom Datenserver ermitteln können. Isurf eignet sich hierfür nicht, da hier Javascript geblockt wird. Da wir selbst keinen Zugang zu einer Hosting Firma haben und uns ein Webserver Geld kosten würde haben wir uns gegen diese Idee entschieden.`
+
+---
 
 Deshalb würde ich zu Plan B zurückkehren eine App zu bauen als ganz neues Projekt und unabhängig von der Anwesenheitskontrolle. Wir haben beide noch nie eine App gebaut und hätten Lust uns an ein ganz neues Projekt zu wagen.
 
@@ -119,12 +121,12 @@ In den Ferien haben wir das Programm Android Studio neu heruntergeladen, da es b
 
 ### Mittwoch, 15.01.2020<a name="15.01"></a>
 
-Heute haben wir uns mit Java im generelle und dem strukturellen Aufbau von Android Studio beschäftigt. Wir haben uns mit den Bedeutungen von verschiedenen Fachbegriffen, wie zum Beispiel die verschiedenen Attributes beschäftigt und uns mit diesen Vertraut gemacht.
+Heute haben wir uns mit Java im Generellen und dem strukturellen Aufbau von Android Studio beschäftigt. Wir haben uns mit den Bedeutungen von verschiedenen Fachbegriffen, wie zum Beispiel die verschiedenen Attributes beschäftigt und uns mit diesen Vertraut gemacht.
 https://www.programmierenlernenhq.de/tutorial-android-struktur-des-android-studio-projekts/
  
 ### Donnerstag, 16.01.2020<a name="16.01"></a>
 
-Heute haben wir verschiedene Wege gesucht um eine To-Do Listen App zu programmieren. Wir haben mit dem ersten Tutorial angefangen. Jedoch bekamen wir relativ schnell Fehlermeldungen angezeigt, bei denen wir ausgehen konnten, dass es einen Fehler im Text gibt und wir es nicht noch später erst definieren müssen.
+Heute haben wir verschiedene Wege gesucht, um eine To-Do Listen App zu programmieren. Wir haben mit dem ersten Tutorial angefangen. Jedoch bekamen wir relativ schnell Fehlermeldungen angezeigt, bei denen wir ausgehen konnten, dass es einen Fehler im Text gibt und wir es nicht noch später erst definieren müssen.
 https://guides.codepath.com/android/Basic-Todo-App-Tutorial
 
 ### Mittwoch, 22.01.2020<a name="22.01"></a>
@@ -137,7 +139,8 @@ Wir haben es geschafft eine Liste graphisch zu erstellen. Unser nächstes Ziel w
 
 ### Dienstag, 28.01.2019<a name="28.01"></a>
 
-Wir haben mehrere Webseiten gefunden als Hilfestellung für unsere Liste. Sodass wir später Sachen zu unserer Liste hinzufügen und löschen können. Allerdings erschienen  mehrere Fehlermeldungen, die wir noch lösen müssen. 
+Wir haben mehrere Webseiten gefunden als Hilfestellung für unsere Liste. Sodass wir später Sachen zu unserer Liste hinzufügen und löschen können. Allerdings erschienen mehrere Fehlermeldungen, die wir noch lösen müssen. 
+https://www.heise.de/tipps-tricks/Android-ListView-fuer-Einsteiger-4264160.html
 
 ### Mittwoch, 29.01.2020<a name="29.01"></a>
 
@@ -145,29 +148,28 @@ Die Webseite erklärt manche Funktionen eher mangelhaft und deshalb ist es schwe
 
 ### Donnerstag, 30.01.2020<a name="30.01"></a>
 
-Es ist immer schwiriger der Website zu folgen und wir suchen neue Tutorials, bei denen mehr erklärt wird.
+Es ist immer schwieriger der Website zu folgen und wir suchen uns neue Tutorials, bei denen mehr erklärt wird.
 
-### Dienstag, 04.02.2020<a name="04.02"></a>
 
 ### Mittwoch, 05.02.2020<a name="05.02"></a>
 
 https://www.youtube.com/watch?v=YmRPIGFftp0
 
-Einfache To Do Liste mithilfe des Youtube Videos erstellt. Bisher nur das Layout geschafft. Nächste stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen um die App noch komplexer zu machen. 
+Einfache To Do Liste mithilfe des Youtube Videos erstellt. - statt lesen - learning by doing - um ein besseres Verständnis für das Programm und die Programmiersprache zu bekommen. Bisher haben wir nur das Layout geschafft zu programmieren. Nächste Stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen, um die App noch komplexer zu machen. 
 
 ![image](https://user-images.githubusercontent.com/54152589/76627138-bd7fcf80-653a-11ea-8b20-37a500d7acca.png)
 
 
 ### Donnerstag, 06.02.2020<a name="06.02"></a>
 
-Wir haben an unserer MainActivity gearbeitet und angefangen die Funktionen, die hinter dem Layout ablaufen zu programmieren. Außerdem haben wir gleichzeitig versucht die Fehler die uns angezeigt wurden zu beheben, was aber nur teilweise funktioniert hat.
+Wir haben an unserer MainActivity weiter gearbeitet und angefangen die Funktionen, die hinter dem Layout ablaufen zu programmieren. Außerdem haben wir gleichzeitig versucht die Fehler, die uns angezeigt wurden zu beheben, was aber nur teilweise funktioniert hat.
 
 ### Mittwoch, 12.02.2020<a name="12.02"></a>
 
-Wir haben jetzt soweit unseren Code fertig, aber trotzdem noch viele Error. Um diese zu ändern werden wir nur die nächsten Stunden brauchen. Um die Fehlermeldungen zu beheben war die Webseite (stackoverflow) besonders hilfreich.
+Wir haben jetzt soweit unseren Code fertig, aber trotzdem noch viele Error. Um diese zu beheben werden wir noch die nächsten Stunden brauchen. Um die Fehlermeldungen zu beheben war die Webseite (stackoverflow) besonders hilfreich.
 
 ### Donnerstag, 13.02.2020<a name="13.02"></a>
-Wir haben unseren Fehler gefunden, warum unser File Helper nicht gefunden werden konnte. Außerdem haben wir alle Fehlermeldungen behoben und konnten die App bauen. Dabei sind aber wieder drei Fehlermeldungen aufgetaucht. Alle befinden sich im Layout. Einmal mussten wir ein Button umbenennen. Außerdem haben wir den ERROR Input type gelöst.
+Wir haben unseren Fehler gefunden, warum unser File Helper nicht gefunden werden konnte. Außerdem haben wir alle Fehlermeldungen behoben und konnten die App bauen. Dabei sind aber wieder drei Fehlermeldungen aufgetaucht. Alle befinden sich im Layout. Einmal mussten wir ein Button umbenennen, sowie als/unter string.xml definieren. Außerdem haben wir den ERROR Input type gelöst.
 (mithilfe: https://stackoverflow.com/questions/16970172/this-text-field-does-not-specify-an-inputtype-or-a-hint/20220960)
 
 ### Freitag, 14.02.2020<a name="14.02"></a>
@@ -180,11 +182,11 @@ Wir konnten heute unsere App das erste mal komplett bauen und auch ausprobieren.
 
 
 ### Donnerstag, 20.02.2020<a name="20.02"></a>
-Ab heute versuchen wir eine sogenannte Check-box hinzuzufügen. Es soll möglich sein seine erledigen ToDos anzuhaken.
+Ab heute versuchen wir eine sogenannte Check-boxen hinzuzufügen. Es soll möglich sein seine erledigenden ToDos anzuhaken.
 Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir aus Versehen Elemente in der Grundstruktur verändern oder löschen :-)
 
 ### Freitag, 21.02.2020<a name="21.02"></a>
-in der heutigen Stunde haben wir an unseren Check-Boxen weitergearbeitet. Wir haben uns aus verschiedenen Webseiten, etwas über die Checkboxen durchgelesen. 
+In der heutigen Stunde haben wir an unseren Check-Boxen weitergearbeitet. Wir haben uns aus verschiedenen Webseiten, etwas über die Checkboxen durchgelesen. 
 https://developer.android.com/guide/topics/ui/controls/checkbox
 https://www.youtube.com/watch?v=5Sx1d3Mtpw8
 
