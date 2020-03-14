@@ -228,24 +228,21 @@ Wir haben es geschafft die Java Class list_item fertig zu stellen. Als nächstes
 (https://abhiandroid.com/ui/listview)
 
 ### Freitag, 06.03.2020<a name="06.03"></a>
-Heute haben Wir weiter an unserem  List Array Adapter gearbeitet. Dabei haben wir gesehen, dass wir den FileHelper gar nicht mehr benötigen und haben diesen gelöscht.
-
-(In der Zeit, in der der Unterricht ausgefallen ist, haben wir an unseren Check-Boxen weitergearbeitet. Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
-https://developer.android.com/guide/topics/ui/controls/checkbox
-https://www.youtube.com/watch?v=5Sx1d3Mtpw8 )
+Zu dem List Array Adapter haben wir herausgefunden, dass Android einen Adapter zur Verfügung stellt, mit dem man in einer Liste eigens definierte Strukturen anzeigen kann. Der Adapter ermöglicht damit eine Steuerung des "ListViews". (https://developer.android.com/reference/android/widget/BaseAdapter) Der Adapter wird in der Klasse "BaseAdapter" von Android definiert. Wir müssen daher diese Klasse nutzen und erweitern, um eine Liste von Einträgen mit CheckBoxen und Texten zu definieren.
+Wir haben weiter an unserem  List Array Adapter gearbeitet. Dabei haben wir gesehen, dass wir den FileHelper gar nicht mehr benötigen und haben diesen gelöscht.
 
 ### Mittwoch, 11.03.2020<a name="11.03"></a>
 In der heutigen Stunde haben wir den List Array Adapter fertiggestellt. Im Anschluss haben wir unsere neuen Veränderungen gleich ausprobiert mit dem Emulator. Zunächst einmal hat alles funktioniert. Wir konnten To Dos schreiben und abhaken. Als wir danach aber ein neues Item (To do) hinzufügt haben sind die Haken verschwunden. Die Haken löschen sich also selbständig sobald man ein neues To Do hinzufügt.
 https://abhiandroid.com/ui/listview
-Wir haben uns vorgenommen in der nächsten Stunde zu recherchieren und lösungen zu finden...
+Wir haben uns vorgenommen in der nächsten Stunde zu recherchieren und Lösungen zu finden.
 
 ### Donnerstag, 12.03.2020<a name="12.03"></a>
-Versucht eine Lösung online zu finden->> nicht einfach sehr schwierig. Recherchieren noch ein wenig weiter ansonsten fragen wir Herrn Buhl.
+Wir haben heute die ganze Stunde versucht im Internet eine Lösung zu unserem "Häckchen-Problem" zu finden, aber leider erfolgslos.Wir haben uns vorgenommen nächste Stunde ein wenig weiter zu Recherchieren und ansonsten Herrn Buhl um Hilfe zu fragen.
 Bzw. einige Ansätze die wir Ausprobieren wollen.
 
 ### Freitag, 13.03.2020<a name="13.03"></a>
 
-Wir haben keine Lösung zum Erhalten der checkboxen gefunden. In der Zwischenzeit haben wir unsere App graphisch verschönert, indem wir mit ein wenig Farbe gespielt haben.
+Wir haben keine Lösung zum Erhalten der Checkboxen gefunden. In der Zwischenzeit haben wir unsere App graphisch verschönert, indem wir mit ein wenig Farbe gespielt haben.
 Zwischen den Items haben wir sie farblich abgegrenzt. Genauso haben wir das erste Item farblich abgehoben vom Rest. Die Farbe können wir nach unseren belieben jederzeit ändern.
 https://abhiandroid.com/ui/listview
 
@@ -253,13 +250,6 @@ https://abhiandroid.com/ui/listview
 
 ### Samstag, 14.03.2020<a name="14.03"></a>
 
-Wir haben herausgefunden, dass wir für das Einbinden der Checkboxen den Aufbau der graphischen Elemente der Liste verändern müssen. Wir haben daher nach dem in dem Artikel ... aufgezeigten Prinzip zwei neue Dateien eingeführt:
-
-1. Die "list_item_layout.xml" beschreibt den Aufbau eines Listenelements der TODO-Liste. In einem relationalem Layout wird beschrieben, dass ein Eintrag aus einer Checkbox und einem Textfeld besteht. Durch das relationale Layout ist es möglich zu definieren, dass eine Checkbox ganz links angezeigt wird und direkt daneben der Text der Aufgabe.
-
-2. Das "ListItem.java" definiert in Java die zu dem Layout gehörige Datenstruktur einer Aufgabe aus der Liste. In ihr wird der Wert der Checkbox in einem boolschen-Wert (True, False) gespeichert und der Text in einem String hinterlegt.
-
-Darüber hinaus haben wir herausgefunden, dass Android einen Adapter zur Verfügung stellt, mit dem man in einer Liste eigens definierte Strukturen anzeigen kann. Der Adapter ermöglicht damit eine Steuerung des "ListViews". (https://developer.android.com/reference/android/widget/BaseAdapter) Der Adapter wird in der Klasse "BaseAdapter" von Android definiert. Wir müssen daher diese Klasse nutzen und erweitern, um eine Liste von Einträgen mit CheckBoxen und Texten zu definieren.
 
 
 ## Quellen
