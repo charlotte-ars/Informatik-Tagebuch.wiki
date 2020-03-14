@@ -186,7 +186,9 @@ Ab heute versuchen wir eine sogenannte Check-boxen hinzuzufügen. Es soll mögli
 Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir aus Versehen Elemente in der Grundstruktur verändern oder löschen :-)
 
 ### Freitag, 21.02.2020<a name="21.02"></a>
-In der heutigen Stunde haben wir an unseren Check-Boxen weitergearbeitet. Wir haben uns aus verschiedenen Webseiten, etwas über die Checkboxen durchgelesen. 
+In der heutigen Stunde haben wir an unseren Check-Boxen weitergearbeitet. Wir haben uns aus verschiedenen Webseiten, etwas über die Checkboxen durchgelesen.  Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
+https://developer.android.com/guide/topics/ui/controls/checkbox
+https://www.youtube.com/watch?v=5Sx1d3Mtpw8 )
 https://developer.android.com/guide/topics/ui/controls/checkbox
 https://www.youtube.com/watch?v=5Sx1d3Mtpw8
 
@@ -200,26 +202,33 @@ Wir haben versucht die Layouts sowie die Reihenfolge zu ändern aber ohne Erfolg
 
 ### Donnerstag, 27.02.2020<a name="27.02"></a>
 
-Heute haben wir ein neues Layout Rescource File neben unserem schon vorhandenen activity_main erstellt. Das neu erstellte Layout Rescource File namens list_item_layout, definiert eine Checkbox.
+Wir haben herausgefunden, dass wir für das Einbinden der Checkboxen den Aufbau der graphischen Elemente der Liste verändern müssen. 
+Daher haben wir heute ein neues Layout Rescource File neben unserem schon vorhandenen activity_main erstellt. Das neu erstellte Layout Rescource File namens list_item_layout, definiert eine Checkbox. 
+Die "list_item_layout.xml" beschreibt den Aufbau eines Listenelements der TODO-Liste. In einem relationalem Layout wird beschrieben, dass ein Eintrag aus einer Checkbox und einem Textfeld besteht. Durch das relationale Layout ist es möglich zu definieren, dass eine Checkbox ganz links angezeigt wird und direkt daneben der Text der Aufgabe.
+https://abhiandroid.com/ui/listview
 
 ![image](https://user-images.githubusercontent.com/54152589/76628944-db026880-653d-11ea-93e4-27f8022dd659.png)
 
 
 ### Freitag, 28.02.2020<a name="28.02"></a>
-Bei unseren Recherchen haben wir herausgefunden,dass wir neben unserer Layout Rescource File list_item_layout eine neue java Class benötigen. In der neuen Java Class werden wir dann die Funktion der Checkbox beschreiben. Die Funktion definiert wann ein Haken und wann nicht gesetzt wird.
-Dazu haben wir herausgefunden, dass man die Checkboxen definieren muss, wann ein Haken gesetzt wird und wann nicht. Dafür haben wir eine neue activity erstellt und mit der Definition angefangen.
+
+Bei unseren Recherchen haben wir herausgefunden, dass wir neben unserer Layout Rescource File list_item_layout eine neue ListItem Java Class benötigen. In der neuen Java Class werden wir dann die Funktion der Checkbox beschreiben. Die Funktion definiert wann ein Haken und wann nicht (True, False) gesetzt wird. Dazu haben wir eine neue Java Class erstellt und mit der Definition angefangen.
 https://abhiandroid.com/ui/listview
 
 
 ### Mittwoch, 04.03.2020<a name="04.03"></a>
-Mit der Definition im List_Item Java Class sind wir fast fertig und werden wir nächste Stunde beendet haben.
+
+Mit der Definition im List_Item Java Class haben wir weiterbearbeitet/gemacht und sind fast fertig geworden, sodass wir in der nächsten Stunde noch ein bisschen daran arbeiten müssen, sollten es dann aber auch fertigstellen können.
+
+https://abhiandroid.com/ui/checkbox
 
 ### Donnerstag, 05.03.2020<a name="05.03"></a>
-WIr haben es endlich geschaft die Definition Fertig gestelllt- als nächstes muss die Funktion definiert werden dafür list array adapter neue Klasse
+Wir haben es geschafft die Java Class list_item fertig zu stellen. Als nächstes planen wir einen List Array adapter mit einzuführen wie es auf der Webseite beschrieben ist, um die Daten in einem ListView zu füllen. Listenelemente werden automatisch in eine Liste eingefügt, wobei ein Adapter verwendet wird, der den Inhalt aus einer Quelle wie einer Arrayliste, einem Array oder einer Datenbank bezieht.
+ Dafür muss die Funktion definiert werden wofür wir wiederum eine Java Klasse namen List Array Adapter erstellt haben.
 (https://abhiandroid.com/ui/listview)
 
 ### Freitag, 06.03.2020<a name="06.03"></a>
-Arbeiten am list array adapter ps die file herlper wurde gelöscht da wir den nicht mehr brauchen.
+Heute haben Wir weiter an unserem  List Array Adapter gearbeitet. Dabei haben wir gesehen, dass wir den FileHelper gar nicht mehr benötigen und haben diesen gelöscht.
 
 (In der Zeit, in der der Unterricht ausgefallen ist, haben wir an unseren Check-Boxen weitergearbeitet. Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
 https://developer.android.com/guide/topics/ui/controls/checkbox
@@ -246,7 +255,7 @@ https://abhiandroid.com/ui/listview
 
 Wir haben herausgefunden, dass wir für das Einbinden der Checkboxen den Aufbau der graphischen Elemente der Liste verändern müssen. Wir haben daher nach dem in dem Artikel ... aufgezeigten Prinzip zwei neue Dateien eingeführt:
 
-1. Die "list_item_layout.xml" beschreibt den Aufbau eines Listenelements der TODO-Liste. In einem relationalem Layout wird beschrieben, dass ein Eintrag aus einer Checkbox und einem Textfeld besteht. Durch das relationale Layout ist es möglich definieren, dass eine Checkbox ganz links angezeigt wird und direkt daneben der Text der Aufgabe.
+1. Die "list_item_layout.xml" beschreibt den Aufbau eines Listenelements der TODO-Liste. In einem relationalem Layout wird beschrieben, dass ein Eintrag aus einer Checkbox und einem Textfeld besteht. Durch das relationale Layout ist es möglich zu definieren, dass eine Checkbox ganz links angezeigt wird und direkt daneben der Text der Aufgabe.
 
 2. Das "ListItem.java" definiert in Java die zu dem Layout gehörige Datenstruktur einer Aufgabe aus der Liste. In ihr wird der Wert der Checkbox in einem boolschen-Wert (True, False) gespeichert und der Text in einem String hinterlegt.
 
