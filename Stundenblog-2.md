@@ -232,8 +232,9 @@ Zu dem List Array Adapter haben wir herausgefunden, dass Android einen Adapter z
 Wir haben weiter an unserem  List Array Adapter gearbeitet. Dabei haben wir gesehen, dass wir den FileHelper gar nicht mehr benötigen und haben diesen gelöscht.
 
 ### Mittwoch, 11.03.2020<a name="11.03"></a>
-In der heutigen Stunde haben wir den List Array Adapter fertiggestellt. Im Anschluss haben wir unsere neuen Veränderungen gleich ausprobiert mit dem Emulator. Zunächst einmal hat alles funktioniert. Wir konnten To Dos schreiben und abhaken. Als wir danach aber ein neues Item (To do) hinzufügt haben sind die Haken verschwunden. Die Haken löschen sich also selbständig sobald man ein neues To Do hinzufügt.
+In der heutigen Stunde haben wir den List Array Adapter fertiggestellt. Im Anschluss haben wir unsere neuen Veränderungen gleich ausprobiert mit dem Emulator. Zunächst einmal hat alles funktioniert. Wir konnten To Dos schreiben und abhaken. Als wir danach aber ein neues Item (To do) hinzufügt haben sind die Haken verschwunden. Die Haken löschen sich also selbständig sobald man ein neues To Do hinzufügt. Desweiteren können wir unsere items auch nicht mehr mit einem Klick löschen.
 https://abhiandroid.com/ui/listview
+Es gibt also noch diese zwei Fehler wiederherzustellen.
 Wir haben uns vorgenommen in der nächsten Stunde zu recherchieren und Lösungen zu finden.
 
 ### Donnerstag, 12.03.2020<a name="12.03"></a>
@@ -248,7 +249,13 @@ https://abhiandroid.com/ui/listview
 
 ![image](https://user-images.githubusercontent.com/54152589/76630992-37b35280-6541-11ea-8ef5-67e8b0dbae84.png)
 
-### Samstag, 14.03.2020<a name="14.03"></a>
+### Montag, 16.03.2020<a name="16.03"></a>
+
+Heute haben wir eine Lösung zu unserem „Lösch“-Problem gefunden. Es war uns ja leider nicht mehr möglich mit einem Klick ein Item zu löschen, als wir mit dem Emulator die App gestartet haben. Am Ende fehlte nur ein Attribut im list_item_layout. Eine große Hilfe beim Lösen des Problems war stackoverlow.com . 
+
+(http://stackoverflow.com/questions/7645880/listview-with-onitemclicklistener)
+
+
 
 
 
