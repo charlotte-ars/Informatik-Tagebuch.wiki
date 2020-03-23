@@ -64,7 +64,7 @@ Heute haben wir überlegt, was für ein Projekt wir als nächstes machen möchte
 
 ### Donnerstag, 05.12.2019<a name="05.12"></a>
 
-Wir haben weitere Recherchen und Überlegungen über unser neues Projekt angestellt. Um unsere Idee einer Anwesenheitskontrolle zu realisieren brauchen wir eine App, die die QR-Codes abliest. Als nächstes müssen die Daten der App (die Namen) auf eine Datenbank übertragen werden, von wo aus wir jederzeit die Daten abrufen können und auf unsere Webseite bildlich darstellen können. Jetzt müssen wir nur noch klären ob es möglich ist die Daten der App auf eine Datenbank zu übertragen und wie unsere Webseite die Daten aus der Datenbank holen kann.
+Wir haben weitere Recherchen und Überlegungen über unser neues Projekt angestellt. Um unsere Idee einer Anwesenheitskontrolle zu realisieren brauchen wir eine App, die die QR-Codes abliest. Als nächstes müssen die Daten der App (die Namen) auf eine Datenbank übertragen werden, von wo aus wir jederzeit die Daten abrufen können und auf unsere Webseite bildlich darstellen können. Jetzt müssen wir nur noch klären ob es möglich ist die Daten der App auf eine Datenbank zu übertragen und wie unsere Webseite die Daten aus der Datenbank holen kann. ( https://administrator.de/forum/qr-code-scannen-ergebnis-html-formular-weiter-verarbeiten-274827.html)
 
 Auf Isurfstormarn gibt die Möglichkeit eine Webseite zu hosten. Unter den Dateien gibt es unter Homepage die index.html wo die Inhalte der Webseite stehen. Mit herunterladen der index.html kann man im Code Veränderungen vornehmen und mit HTML und CSS die Webseite zu gestalten.
 
@@ -257,7 +257,6 @@ Heute haben wir eine Lösung zu unserem „Lösch“-Problem gefunden. Es war un
 
 
 ## Quellen
-* https://administrator.de/forum/qr-code-scannen-ergebnis-html-formular-weiter-verarbeiten-274827.html (Qelle der anfäglichen Recherche über den QR-Code)
 * https://www.uni-trier.de/fileadmin/urt/doku/android/android.pdf
 * https://scotch.io/tutorials/how-to-build-a-memory-matching-game-in-javascript 
 * https://www.instructables.com/id/How-To-Create-An-Android-App-With-Android-Studio/
