@@ -81,7 +81,7 @@ Bei weiteren Recherchen haben wir herausgefunden, dass wir für die Datenbank mi
 
 ---
 
-Deshalb würde ich zu Plan B zurückkehren eine App zu bauen als ganz neues Projekt und unabhängig von der Anwesenheitskontrolle. Wir haben beide noch nie eine App gebaut und hätten Lust uns an ein ganz neues Projekt zu wagen.
+Deshalb würden wir zu Plan B zurückkehren und eine App zu bauen, als ganz neues Projekt und unabhängig von der Anwesenheitskontrolle. Wir haben beide noch nie eine App gebaut und hätten Lust uns an ein ganz neues Projekt zu wagen.
 
 Ideen für die App:
 * Memory
