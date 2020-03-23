@@ -219,7 +219,7 @@ Mit der Definition im List_Item Java Class haben wir weiterbearbeitet/gemacht un
 https://abhiandroid.com/ui/checkbox
 
 ### Donnerstag, 05.03.2020<a name="05.03"></a>
-Wir haben es geschafft die Java Class list_item fertig zu stellen. Als nächstes planen wir einen List Array adapter mit einzuführen wie es auf der Webseite beschrieben ist, um die Daten in einem ListView zu füllen. Listenelemente werden automatisch in eine Liste eingefügt, wobei ein Adapter verwendet wird, der den Inhalt aus einer Quelle wie einer Arrayliste, einem Array oder einer Datenbank bezieht.
+Wir haben es geschafft die Java Class list_item fertig zu stellen. Als Nächstes planen wir einen List Array adapter mit einzuführen wie es auf der Webseite beschrieben ist, um die Daten in einem ListView zu füllen. Listenelemente werden automatisch in eine Liste eingefügt, wobei ein Adapter verwendet wird, der den Inhalt aus einer Quelle wie einer Arrayliste, einem Array oder einer Datenbank bezieht.
  Dafür muss die Funktion definiert werden wofür wir wiederum eine Java Klasse namen List Array Adapter erstellt haben.
 (https://abhiandroid.com/ui/listview)
 
@@ -234,7 +234,7 @@ Es gibt also noch diese zwei Fehler wiederherzustellen.
 Wir haben uns vorgenommen in der nächsten Stunde zu recherchieren und Lösungen zu finden.
 
 ### Donnerstag, 12.03.2020<a name="12.03"></a>
-Wir haben heute die ganze Stunde versucht im Internet eine Lösung zu unserem "Häckchen-Problem" zu finden, aber leider erfolgslos.Wir haben uns vorgenommen nächste Stunde ein wenig weiter zu Recherchieren und ansonsten Herrn Buhl um Hilfe zu fragen.
+Wir haben heute die ganze Stunde versucht im Internet eine Lösung zu unserem "Häckchen-Problem" zu finden, aber leider erfolgslos. Wir haben uns vorgenommen nächste Stunde ein wenig weiter zu Recherchieren und ansonsten Herrn Buhl um Hilfe zu fragen.
 Bzw. einige Ansätze die wir Ausprobieren wollen.
 
 ### Freitag, 13.03.2020<a name="13.03"></a>
