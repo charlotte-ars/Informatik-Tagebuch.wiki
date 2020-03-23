@@ -252,6 +252,15 @@ Heute haben wir eine Lösung zu unserem „Lösch“-Problem gefunden. Es war un
 
 (http://stackoverflow.com/questions/7645880/listview-with-onitemclicklistener)
 
+### Freitag, 20.03.2020<a name="20.03"></a>
+
+Idee zur lösung des problems mit den haken
+
+### Sonntag, 21.03.2020<a name="21.03"></a>
+
+Plan für die nächsten wochen ... das und das zu programmieren um die checkboxen zum laufen zu bringen bis wir das Projekt abgeben müssen ist das hoffentlich geschafft.
+
+
 
 
 
