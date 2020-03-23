@@ -151,7 +151,7 @@ Es ist immer schwieriger der Website zu folgen und wir suchen uns neue Tutorials
 
 https://www.youtube.com/watch?v=YmRPIGFftp0
 
-Einfache To Do Liste mithilfe des Youtube Videos erstellt. - statt lesen - learning by doing - um ein besseres Verständnis für das Programm und die Programmiersprache zu bekommen. Bisher haben wir nur das Layout geschafft zu programmieren. Nächste Stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen, um die App noch komplexer zu machen. 
+Nach den letzten Stunden wollten wir heute anfangen eine einfache To Do Liste mithilfe des Youtube Videos erstellt. - statt lesen - learning by doing - damit wir ein besseres Verständnis für das Programm und die Programmiersprache bekommen. Bisher haben wir nur das Layout geschafft zu programmieren. Nächste Stunde kommt dann die MainActivity dran. Danach wollen wir diese App als Baustein nehmen, um die App noch komplexer zu machen. 
 
 ![image](https://user-images.githubusercontent.com/54152589/76627138-bd7fcf80-653a-11ea-8b20-37a500d7acca.png)
 
@@ -178,22 +178,22 @@ Wir konnten heute unsere App das erste mal komplett bauen und auch ausprobieren.
 
 
 ### Donnerstag, 20.02.2020<a name="20.02"></a>
-Ab heute versuchen wir eine sogenannte Check-boxen hinzuzufügen. Es soll möglich sein seine erledigenden ToDos anzuhaken.
+Ab heute versuchen wir eine sogenannte Check-box hinzuzufügen. Es soll möglich sein seine erledigenden ToDos anzuhaken.
 Außerdem haben wir eine Sicherheitskopie unserer App erstellt, falls in den nächsten Stunden wir aus Versehen Elemente in der Grundstruktur verändern oder löschen :-)
 
 ### Freitag, 21.02.2020<a name="21.02"></a>
 In der heutigen Stunde haben wir an unseren Check-Boxen weitergearbeitet. Wir haben uns aus verschiedenen Webseiten, etwas über die Checkboxen durchgelesen.  Wir haben verschiedene Wege ausprobiert, bei den es aber immer wieder Fehlermeldungen gab.
-https://developer.android.com/guide/topics/ui/controls/checkbox
-https://www.youtube.com/watch?v=5Sx1d3Mtpw8 )
-https://developer.android.com/guide/topics/ui/controls/checkbox
-https://www.youtube.com/watch?v=5Sx1d3Mtpw8
+* https://developer.android.com/guide/topics/ui/controls/checkbox
+* https://www.youtube.com/watch?v=5Sx1d3Mtpw8 
+* https://developer.android.com/guide/topics/ui/controls/checkbox
+* https://www.youtube.com/watch?v=5Sx1d3Mtpw8
 
 ### Mittwoch, 26.02.2020<a name="26.02"></a>
 
-Wir haben in dieser Stunde versucht den Code auf der Android Webseite bei uns einzufügen. Wir haben Fehlermeldungen in unserem Layout bekommen, die wir aber beheben konnten, als wir unter den string.xml die Checkboxen definiert haben.
+Wir haben in dieser Stunde versucht den Code auf der Android Webseite bei uns einzufügen. Wir haben Fehlermeldungen in unserem Layout bekommen, die wir aber beheben konnten, als wir unter string.xml die Checkboxen definiert haben.
 https://developer.android.com/guide/topics/ui/controls/checkbox
 Als nächstes bereitete uns der Code für die MainActivity Kopfschmerzen,da da wiederum Fehlermeldungen auftraten. Desweiteren war beim genaueren Hinschauen auch zu sehen, dass die Checkboxen auf der falschen Seite und unter den To Do Einträgen liegt.
-Foto->  ![image](https://user-images.githubusercontent.com/54152589/76541617-29533100-6484-11ea-8faf-4d02221d61c6.png)
+ ![image](https://user-images.githubusercontent.com/54152589/76541617-29533100-6484-11ea-8faf-4d02221d61c6.png)
 Wir haben versucht die Layouts sowie die Reihenfolge zu ändern aber ohne Erfolg.
 
 ### Donnerstag, 27.02.2020<a name="27.02"></a>
