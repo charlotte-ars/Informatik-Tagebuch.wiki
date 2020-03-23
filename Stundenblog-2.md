@@ -263,7 +263,7 @@ https://www.tutlane.com/tutorial/android/android-checkbox-with-examples
 ### Montag, 23.03.2020<a name="23.03"></a>
 
 Da wir den Blog morgen abgeben müssen und wir somit unsere weiteren Fortschritte nicht weiter in dieser Form dokumentieren werden, haben wir uns vorgenommen uns ein Ziel zu setzen, was wir bis zur Abgabe unserer To-Do-Liste App noch machen möchten.
-Unser Plan für die nächsten Wochen ist unser "Häckchen-Problem" zu lösen, sodass das fertig angezeigte Item auch nicht verschwindet, sobald man ein neues Items hinzufügt.
+Unser Plan für die nächsten Wochen ist unser "Häckchen-Problem" zu lösen, sodass das fertig angezeigte Item auch nicht verschwindet, sobald man ein neues Item hinzufügt.
 
 
 
