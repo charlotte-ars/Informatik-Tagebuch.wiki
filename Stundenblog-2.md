@@ -256,7 +256,9 @@ Heute haben wir eine Lösung zu unserem „Lösch“-Problem gefunden. Es war un
 ### Freitag, 20.03.2020<a name="20.03"></a>
 
 Um Lösungen zu unserem "Häckchen-Problem zu finden, haben wir uns mit unserem Code auseinandergesetzt. Von der MainActivity zum listitem Layout zum List Array Adapter und checkbox.xml. Dabei ist uns aufgefallen, dass wir die checkbox.xml Layout File und checkboxx.xml layout File, die wir zuvor erstellt haben, um eine Checkbox zu definieren, gar nicht mehr brauchen. 
-Desweiteren haben wir unserem Code gesehen, dass wir zwar 
+Desweiteren haben wir unserem Code gesehen, dass wir in der Java Klasse eine Checkbox definiert haben, wann ein Haken und wann nicht (True, False) gesetzt wird. Da haben wir uns gedacht, dass dies aber nicht eingehalten wird, wenn wir ein neues Item hinzufügen. Daher glauben wir, dass wir ein Callback in unseren Code hinzuzufügen müssen.
+
+https://www.tutlane.com/tutorial/android/android-checkbox-with-examples
 
 ### Montag, 23.03.2020<a name="23.03"></a>
 
